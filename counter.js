@@ -1,0 +1,10 @@
+/* Anonymous visit counter. No cookies, no personal data stored by this site. */
+(function(){try{
+if(navigator.doNotTrack==='1'||location.hostname!=='openlearn-eg26.github.io')return;
+var B='https://abacus.jasoncameron.dev/hit/oln-bl-ed5f3abf2eb1/';
+function hit(k){try{fetch(B+k,{mode:'cors',keepalive:true}).catch(function(){});}catch(e){}}
+var slug=(location.pathname.replace(/^\/blender\//,'').replace(/\.html$/,'')||'home').replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'').toLowerCase().slice(0,40)||'home';
+hit('p-'+slug);
+var first=false;try{if(!sessionStorage.getItem('oln_v')){sessionStorage.setItem('oln_v','1');first=true;}}catch(e){first=true;}
+if(first){var d=new Date().toISOString().slice(0,10).replace(/-/g,'');hit('visits');hit('d-'+d);}
+}catch(e){}})();
