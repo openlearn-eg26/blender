@@ -1,0 +1,26 @@
+<!doctype html><html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bonus Lesson: Lattice Modifier in Blender | Learn Blender from Scratch</title><meta name="description" content="Lattice Modifier in Blender 4.5 deforms an object according to the shape of a Lattice object."><link rel="canonical" href="https://openlearn-eg26.github.io/blender/lessons/lattice.html"><meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:title" content="Bonus Lesson: Lattice Modifier in Blender | Learn Blender from Scratch"><meta property="og:description" content="Lattice Modifier in Blender 4.5 deforms an object according to the shape of a Lattice object."><meta property="og:url" content="https://openlearn-eg26.github.io/blender/lessons/lattice.html"><meta property="og:image" content="https://openlearn-eg26.github.io/blender/img/l85-after.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="../style.css"></head><body>
+<header><div class="w"><p class="logo">Learn Blender from Scratch</p><nav><a href="../index.html">Home</a><a href="../shortcuts.html">Shortcuts</a><a href="../glossary.html">Glossary</a><a href="../troubleshooting.html">Troubleshooting</a><a href="../practice.html">Practice</a><a href="../about.html">About</a></nav></div></header><main><div class="w"><p class="prog">Bonus lesson</p><h1>Lattice Modifier</h1><p>The manual says the Lattice modifier deforms the base object according to the shape of a Lattice object. The objects to deform can be meshes, curves, surfaces, text, lattices and even particles.</p>
+<style>.tri{display:flex;flex-wrap:wrap;gap:12px;margin:1em 0}.tri div{flex:1 1 220px;min-width:0;max-width:540px}.tri img{display:block;width:100%;height:auto;border-radius:8px}.tri b{display:block;margin:6px 0 2px}</style><figure><div class="tri"><div><b>1. A subdivided cube</b><img src="../img/l85-before.jpg" alt="A blue cube covered in a grid of small squares" loading="lazy" width="540" height="432"></div><div><b>2. Deformed by a lattice</b><img src="../img/l85-after.jpg" alt="The same cube with a rounded, narrower top" loading="lazy" width="540" height="432"></div></div><figcaption>A subdivided cube before and after a Lattice modifier. In a script, we moved some points of a 3x3x3 lattice around the cube. Rendered in Blender 4.5.17 with thin lines drawn over the faces. It only illustrates the result and is not a screenshot of the modifier panel.</figcaption></figure>
+<h2>Options</h2>
+<ul>
+<li><b>Object:</b> the Lattice object used to deform the base object.</li>
+<li><b>Vertex Group:</b> an optional vertex group name that limits the effect to a part of the base mesh.</li>
+<li><b>Invert:</b> inverts the influence of the vertex group, so the group holds the vertices that will not be deformed. It reverses the weight values of the group.</li>
+<li><b>Strength:</b> a factor that blends between the original and the deformed vertex positions.</li>
+</ul>
+<h2>Why use a lattice</h2>
+<p>The manual gives these reasons to use a lattice instead of deforming the mesh in Edit Mode:</p>
+<ul>
+<li>With many vertices, editing parts quickly in Edit Mode is hard. A lattice lets you deform large portions efficiently.</li>
+<li>The smooth deformation from a Lattice modifier can be hard to get by hand.</li>
+<li>Several objects can use the same lattice, so you can edit them all at once.</li>
+<li>Like all modifiers, it is non-destructive. You can still edit the original geometry.</li>
+<li>A lattice does not affect the texture coordinates of a mesh surface.</li>
+</ul>
+<h2>Good to know</h2>
+<p>The manual has a tip: a Lattice modifier can quickly be added to selected objects by parenting them with the Lattice Deform option. It also notes that when deforming particles, the Lattice modifier must come after the Particle System modifier in the stack.</p>
+<p>Read the manual page: <a href="https://docs.blender.org/manual/en/4.5/modeling/modifiers/deform/lattice.html">Lattice Modifier</a>.</p>
+<h2>Try it</h2><p>This exercise is our own suggestion and has not been run step by step in the GUI. Add a cube and subdivide it a few times. Add a Lattice object around it, then add a Lattice modifier to the cube and pick the lattice as its Object. Then edit the lattice points in Edit Mode and watch the cube follow.</p><div class="nav"><a href="cast.html">&#8592; Previous bonus lesson</a><a href="../shortcuts.html">Shortcuts table &#8594;</a></div></main>
+<footer><div class="w">Lessons written from scratch for beginners. Blender is free, open-source software from <a href="https://www.blender.org/">blender.org</a>, and this site is not affiliated with the Blender Foundation. Steps and screenshots are from Blender 4.5 LTS with default settings. Visits are counted anonymously, without cookies.</div></footer><script src="https://openlearn-eg26.github.io/blender/counter.js" defer></script></body></html>
