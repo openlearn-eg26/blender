@@ -1,0 +1,31 @@
+<!doctype html><html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bonus Lesson: Wave Modifier in Blender | Learn Blender from Scratch</title><meta name="description" content="Wave Modifier in Blender 4.5 adds a ripple-like motion to an object geometry."><link rel="canonical" href="https://openlearn-eg26.github.io/blender/lessons/wave.html"><meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:title" content="Bonus Lesson: Wave Modifier in Blender | Learn Blender from Scratch"><meta property="og:description" content="Wave Modifier in Blender 4.5 adds a ripple-like motion to an object geometry."><meta property="og:url" content="https://openlearn-eg26.github.io/blender/lessons/wave.html"><meta property="og:image" content="https://openlearn-eg26.github.io/blender/img/l89-after.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="../style.css"></head><body>
+<header><div class="w"><p class="logo">Learn Blender from Scratch</p><nav><a href="../index.html">Home</a><a href="../shortcuts.html">Shortcuts</a><a href="../glossary.html">Glossary</a><a href="../troubleshooting.html">Troubleshooting</a><a href="../practice.html">Practice</a><a href="../about.html">About</a></nav></div></header><main><div class="w"><p class="prog">Bonus lesson</p><h1>Wave Modifier</h1><p>The manual says the Wave modifier adds a ripple-like motion to an object's geometry. It is available for meshes, lattices, curves, surfaces and texts.</p>
+<style>.tri{display:flex;flex-wrap:wrap;gap:12px;margin:1em 0}.tri div{flex:1 1 220px;min-width:0;max-width:540px}.tri img{display:block;width:100%;height:auto;border-radius:8px}.tri b{display:block;margin:6px 0 2px}</style><figure><div class="tri"><div><b>1. A flat grid</b><img src="../img/l89-before.jpg" alt="A flat blue grid seen from above at an angle" loading="lazy" width="540" height="432"></div><div><b>2. With a Wave modifier</b><img src="../img/l89-after.jpg" alt="The same grid with soft ripples rising and falling" loading="lazy" width="540" height="432"></div></div><figcaption>A flat, finely subdivided grid before and after a Wave modifier with Cyclic on, Height 0.25, Width 1.0, Narrowness 2.0, Time Offset -30 and Speed 0.25, shown at frame 1. Rendered in Blender 4.5.17 from a script that adds the modifier, with thin lines drawn over the faces. It is not a screenshot of the modifier panel.</figcaption></figure>
+<h2>Options</h2>
+<ul>
+<li><b>Motion:</b> the wave moves vertices in the Z direction, starting from a given point. With both X and Y on, the wave fronts are circular. With only one axis on, they are straight and run parallel to the axis of the button that is on.</li>
+<li><b>Cyclic:</b> repeats the waves, instead of a single pulse.</li>
+<li><b>Along Normals:</b> for meshes only. It displaces the mesh along the surface normals instead of the object's Z axis. The X, Y and Z buttons restrict the displacement to the selected local axes.</li>
+<li><b>Falloff:</b> how fast the waves fade out as they travel away from the starting point.</li>
+<li><b>Height:</b> the height, or amplitude, of the ripple.</li>
+<li><b>Width:</b> half of the width between the tops of two ripples when Cyclic is on. It has an indirect effect on the amplitude. If the pulses are too close, the wave may not reach zero, so Blender lowers the whole wave and the maximum is lower than the Height you set.</li>
+<li><b>Narrowness:</b> the actual width of each pulse. The higher the value, the narrower the pulse. The area in which one pulse is visible is 4 divided by Narrowness, so Narrowness 1 gives a pulse 4 units wide and Narrowness 4 gives 1 unit.</li>
+<li><b>Vertex Group</b> and <b>Invert:</b> limit the effect to a group of vertices. Invert makes the group hold the vertices that are not deformed.</li>
+</ul>
+<p>The manual says all these values are in local object space, so you must multiply them by the object's Scale to get the real size.</p>
+<h2>Start Position, Time and Texture</h2>
+<ul>
+<li><b>Start Position:</b> pick an Object to be the starting point of the wave, which you can animate to move the wave's origin over time. Or set Start Position X and Y, the center of the waves in the object's local space.</li>
+<li><b>Time Offset:</b> the frame at which the wave begins, if Speed is positive. A negative frame number pre-starts the waves.</li>
+<li><b>Life:</b> how many frames the animation lasts. At zero, it loops forever.</li>
+<li><b>Damping:</b> extra frames in which the wave slowly fades from the Height to zero after Life is over.</li>
+<li><b>Speed:</b> how far the ripple moves per frame.</li>
+<li><b>Texture:</b> a texture lets you control finely which vertices are affected and by how much.</li>
+</ul>
+<h2>Good to know</h2>
+<p>For a wave close to the sinusoidal waves of the sea, the manual says to make the distance between ripples equal to the ripple width. That means Narrowness equals 2 divided by Width. For example, with Width 1, set Narrowness to 2.</p>
+<p>Read the manual page: <a href="https://docs.blender.org/manual/en/4.5/modeling/modifiers/deform/wave.html">Wave Modifier</a>.</p>
+<h2>Try it</h2><p>This exercise is our own suggestion and has not been run step by step in the GUI. Add a Grid or a plane and subdivide it many times. Add a Wave modifier and change Height, Width and Narrowness. Then change the current frame to see the wave move.</p><div class="nav"><a href="shrinkwrap.html">&#8592; Previous bonus lesson</a><a href="../shortcuts.html">Shortcuts table &#8594;</a></div></main>
+<footer><div class="w">Lessons written from scratch for beginners. Blender is free, open-source software from <a href="https://www.blender.org/">blender.org</a>, and this site is not affiliated with the Blender Foundation. Steps and screenshots are from Blender 4.5 LTS with default settings. Visits are counted anonymously, without cookies.</div></footer><script src="https://openlearn-eg26.github.io/blender/counter.js" defer></script></body></html>
