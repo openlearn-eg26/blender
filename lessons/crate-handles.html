@@ -1,0 +1,24 @@
+<!doctype html><html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Handle Holes: Blender 4.5 | Learn Blender from Scratch</title><meta name="description" content="Finish the crate in Blender 4.5: two Boolean handle holes, a bevel, and a Cycles render on a workbench."><link rel="canonical" href="https://openlearn-eg26.github.io/blender/lessons/crate-handles.html"><meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:title" content="Handle Holes | Learn Blender from Scratch"><meta property="og:description" content="Two cuts through the end walls, then light it."><meta property="og:url" content="https://openlearn-eg26.github.io/blender/lessons/crate-handles.html"><meta property="og:image" content="https://openlearn-eg26.github.io/blender/img/l159-render.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="../style.css"></head><body>
+<header><div class="w"><p class="logo">Learn Blender from Scratch</p><nav><a href="../index.html">Home</a><a href="../shortcuts.html">Shortcuts</a><a href="../glossary.html">Glossary</a><a href="../troubleshooting.html">Troubleshooting</a><a href="../practice.html">Practice</a><a href="../about.html">About</a></nav></div></header><main><div class="w"><p class="prog">Project 12, lesson 2</p><h1>Handle Holes</h1>
+<p>A crate you cannot lift is a box. This lesson cuts two handle holes through the short sides, then lights and renders the result.</p>
+<h2>1. Apply the Boolean</h2>
+<p>Select the crate and apply the <strong>Boolean</strong> modifier. Until you apply it the hollow shape is a rule, not geometry, and the next cuts have to work on real faces.</p>
+<h2>2. Two handle holes</h2>
+<p>Add a cylinder with <strong>Vertices</strong> <code dir="ltr">32</code>, <strong>Radius</strong> <code dir="ltr">0.015</code> and <strong>Depth</strong> <code dir="ltr">0.100</code>, and rotate it 90 degrees on <strong>Y</strong> so it lies along the <strong>X</strong> axis. Move it to <strong>X</strong> <code dir="ltr">-0.115</code> and <strong>Z</strong> <code dir="ltr">0.085</code>.</p>
+<p>That puts a 3 cm hole through the left end wall, near the top where a hand goes. Add a second <strong>Boolean</strong> modifier to the crate with this cylinder as the object, apply it, then hide the cylinder.</p>
+<p>Repeat on the other side: duplicate the cylinder, move it to <strong>X</strong> <code dir="ltr">0.115</code>, cut again. The hole has to go all the way through the wall, so check the cylinder is longer than the wall is thick: 10 cm of cylinder against a 5 mm wall is plenty.</p>
+<h2>3. Bevel and join nothing</h2>
+<p>Add a <strong>Bevel</strong> modifier at <strong>Amount</strong> 1.5 mm with <strong>Segments</strong> 2 and <strong>Shade Smooth</strong>. The crate is already one mesh, so there is nothing to join; the Boolean did that work for you.</p>
+<img src="../img/l160-crate-handles.jpg" alt="A wooden crate in Blender with two round handle holes cut through the end walls" width="700" height="438">
+<h2>4. Bench, camera, render</h2>
+<p>Add a plane under the crate as a workbench surface, then a camera and look through it with <strong>Numpad 0</strong>. Place it a little above the rim so you can see into the crate and still read the handle holes on the near end.</p>
+<p>Two area lights: about 9 W from the front left and about 3 W from the right. Cycles, 32 samples with denoising, 900 by 600, then <strong>F12</strong>.</p>
+<img src="../img/l159-render.jpg" alt="A Cycles render of a wooden crate with two handle holes on a pale bench" width="700" height="467">
+<h2>Exercise</h2>
+<p>Make the handle holes 4 cm across instead of 3 and see how quickly the end wall stops looking solid. Then try moving them down to <strong>Z</strong> <code dir="ltr">0.060</code> and watch the crate start to look like a fruit box instead of a tool crate.</p>
+<h2>Where to read more</h2>
+<p>The manual covers the <a href="https://docs.blender.org/manual/en/4.5/modeling/modifiers/boolean.html">Boolean modifier</a> and <a href="https://docs.blender.org/manual/en/4.5/render/cycles/render_settings/sampling.html">Cycles sampling</a>.</p>
+<div class="nav"><a href="crate.html">&#8592; Previous: The crate</a><a href="../index.html">All lessons &#8594;</a></div></div></main>
+<footer><div class="w">Lessons written from scratch for beginners. Blender is free, open-source software from <a href="https://www.blender.org/">blender.org</a>, and this site is not affiliated with the Blender Foundation. Steps and screenshots are from Blender 4.5 LTS with default settings. Visits are counted anonymously, without cookies.</div></footer><script src="https://openlearn-eg26.github.io/blender/counter.js" defer></script></body></html>
