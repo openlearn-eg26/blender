@@ -1,0 +1,25 @@
+<!doctype html><html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Mirrored Pair: Blender 4.5 | Learn Blender from Scratch</title><meta name="description" content="Finish the bookends in Blender 4.5: a Mirror modifier around an empty, three books, two area lights and a Cycles render."><link rel="canonical" href="https://openlearn-eg26.github.io/blender/lessons/bookend-pair.html"><meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:title" content="A Mirrored Pair | Learn Blender from Scratch"><meta property="og:description" content="One bookend, mirrored around an empty."><meta property="og:url" content="https://openlearn-eg26.github.io/blender/lessons/bookend-pair.html"><meta property="og:image" content="https://openlearn-eg26.github.io/blender/img/l154-render.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="../style.css"></head><body>
+<header><div class="w"><p class="logo">Learn Blender from Scratch</p><nav><a href="../index.html">Home</a><a href="../shortcuts.html">Shortcuts</a><a href="../glossary.html">Glossary</a><a href="../troubleshooting.html">Troubleshooting</a><a href="../practice.html">Practice</a><a href="../about.html">About</a></nav></div></header><main><div class="w"><p class="prog">Project 9, lesson 2</p><h1>A Mirrored Pair</h1>
+<p>One bookend holds nothing. You need two facing each other, and they have to be exact mirror images, so this lesson uses a modifier that builds the second one from the first.</p>
+<h2>1. An empty to mirror around</h2>
+<p>Add an <strong>Empty</strong> (<strong>Shift</strong> + <strong>A</strong> &gt; <strong>Empty</strong> &gt; <strong>Plain Axes</strong>) and leave it at the world origin, <strong>X</strong> 0, <strong>Y</strong> 0, <strong>Z</strong> 0. It renders as nothing; it exists to be a point of reference.</p>
+<p>Then move the bookend to <strong>X</strong> <code dir="ltr">-0.100</code> so it stands 10 cm to the left of that empty.</p>
+<h2>2. Mirror about the empty</h2>
+<p>With the bookend selected, add a <strong>Mirror</strong> modifier. Turn on the <strong>X</strong> axis and set <strong>Mirror Object</strong> to the empty you just made.</p>
+<p>A second bookend appears 10 cm to the right, flipped, facing the first one. The Mirror Object is the part people miss: without it the modifier mirrors around the object's own origin, which for this shape produces a copy sitting on top of the original. Pointing the mirror at an empty in the middle is what makes the pair.</p>
+<img src="../img/l154-bookend-pair.jpg" alt="Two bookends mirrored around an empty in Blender, with the Mirror modifier panel open" width="700" height="438">
+<h2>3. Books, so the pair means something</h2>
+<p>Add a cube between them, scale it to <strong>X</strong> <code dir="ltr">0.020</code>, <strong>Y</strong> <code dir="ltr">0.070</code> and <strong>Z</strong> <code dir="ltr">0.100</code>, and apply the scale. Move it so it stands on the base plate at <strong>Z</strong> <code dir="ltr">0.050</code>. Duplicate it twice with <strong>Shift</strong> + <strong>D</strong> and move each copy about 2.4 cm along <strong>X</strong>, then give them different dark colours.</p>
+<p>Three books are enough to show the pair working. They also give the render a sense of scale that a bare bookend never has.</p>
+<h2>4. Floor, camera, render</h2>
+<p>Add a plane under everything as a shelf surface, then a camera and look through it with <strong>Numpad 0</strong>. A 50 mm lens from the front left, slightly above the books, shows the inside faces of both bookends.</p>
+<p>Two area lights: about 13 W from the front left and about 4 W from the right. Then set Cycles, 32 samples with denoising, 900 by 600, and press <strong>F12</strong>.</p>
+<img src="../img/l154-render.jpg" alt="A Cycles render of two steel bookends holding three books on a pale shelf" width="700" height="467">
+<h2>Exercise</h2>
+<p>Move the empty to <strong>X</strong> <code dir="ltr">-0.150</code> and watch both bookends slide apart, still mirrored. The empty is not a modelling trick you throw away at the end; it is how you keep the pair symmetric while you adjust the gap.</p>
+<h2>Where to read more</h2>
+<p>The manual covers the <a href="https://docs.blender.org/manual/en/4.5/modeling/modifiers/generate/mirror.html">Mirror modifier</a> and <a href="https://docs.blender.org/manual/en/4.5/render/cycles/render_settings/sampling.html">Cycles sampling</a>.</p>
+<div class="nav"><a href="bookend.html">&#8592; Previous: The bookend</a><a href="../index.html">All lessons &#8594;</a></div></div></main>
+<footer><div class="w">Lessons written from scratch for beginners. Blender is free, open-source software from <a href="https://www.blender.org/">blender.org</a>, and this site is not affiliated with the Blender Foundation. Steps and screenshots are from Blender 4.5 LTS with default settings. Visits are counted anonymously, without cookies.</div></footer><script src="https://openlearn-eg26.github.io/blender/counter.js" defer></script></body></html>
