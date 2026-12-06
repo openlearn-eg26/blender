@@ -1,0 +1,24 @@
+<!doctype html><html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Candle Finish: Blender 4.5 | Learn Blender from Scratch</title><meta name="description" content="Finish a Blender 4.5 tea light holder with an oak material, metal tea lights, a high key light and a Cycles render."><link rel="canonical" href="https://openlearn-eg26.github.io/blender/lessons/candle-finish.html"><meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:title" content="The Candle Finish | Learn Blender from Scratch"><meta property="og:description" content="Oak, metal tea lights, a render."><meta property="og:url" content="https://openlearn-eg26.github.io/blender/lessons/candle-finish.html"><meta property="og:image" content="https://openlearn-eg26.github.io/blender/img/l197-render.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="../style.css"></head><body>
+<header><div class="w"><p class="logo">Learn Blender from Scratch</p><nav><a href="../index.html">Home</a><a href="../shortcuts.html">Shortcuts</a><a href="../glossary.html">Glossary</a><a href="../troubleshooting.html">Troubleshooting</a><a href="../practice.html">Practice</a><a href="../about.html">About</a></nav></div></header><main><div class="w"><p class="prog">Project 22, lesson 2</p><h1>The Candle Finish</h1>
+<p>The block is cut and needs finishing: an oak material, the tea lights themselves, and light that shows the holes are holes.</p>
+<h2>1. Oak</h2>
+<p>Make a material called <strong>Oak</strong> with <strong>Base Color</strong> around <strong>R</strong> <code dir="ltr">0.185</code>, <strong>G</strong> <code dir="ltr">0.105</code>, <strong>B</strong> <code dir="ltr">0.052</code> and <strong>Roughness</strong> <code dir="ltr">0.52</code>.</p>
+<p>Oak is a mid brown, warmer than walnut and darker than beech. Roughness around 0.5 is what an oiled block looks like; a polished block at 0.2 reads as plastic at this size.</p>
+<img src="../img/l196-oak.jpg" alt="The cut block with an oak material in the material preview, showing the warm brown colour and the three recesses" width="700" height="393">
+<h2>2. The tea lights</h2>
+<p>Add a <strong>Cylinder</strong> with <strong>Radius</strong> <code dir="ltr">0.019</code> and <strong>Depth</strong> <code dir="ltr">0.014</code>, and drop it into the first hole. Copy it into the other two with <strong>Shift</strong> + <strong>D</strong>.</p>
+<p>Give them a metal material: <strong>Base Color</strong> around <code dir="ltr">0.60</code> grey, <strong>Metallic</strong> <code dir="ltr">0.85</code>, <strong>Roughness</strong> <code dir="ltr">0.32</code>. A tea light is a thin aluminium cup, and metal is what makes it read as one instead of a white disc.</p>
+<p>Check the height. The top of each cup should sit just below the top face of the block, so the block still looks like a block and not a plinth.</p>
+<h2>3. Light it</h2>
+<p>Add a plane under the block as a table, then one area light in front and to the left at about <code dir="ltr">2.2</code> W with <strong>Size</strong> <code dir="ltr">0.8</code> m, and a fill on the right at <code dir="ltr">0.8</code> W.</p>
+<p>The key has to be high enough to shine into the recesses. A light level with the block fills them with shadow and the holes disappear; that is the same problem a photograph of a real tea light holder has.</p>
+<p>Render with <strong>Cycles</strong> at <code dir="ltr">32</code> samples with denoising on.</p>
+<img src="../img/l197-render.jpg" alt="A finished oak tea light holder with three metal tea lights rendered in Cycles on a grey table" width="700" height="466">
+<h2>Exercise</h2>
+<p>Change the Boolean to <strong>Union</strong> with the same three cylinders and look at the result. Union fuses the shapes instead of cutting them, and on a stack like this it is how you would add a raised rim around each hole.</p>
+<h2>Where to read more</h2>
+<p>The manual covers the <a href="https://docs.blender.org/manual/en/4.5/modeling/modifiers/generate/booleans.html">Boolean modifier</a> and <a href="https://docs.blender.org/manual/en/4.5/render/cycles/index.html">Cycles rendering</a>.</p>
+<div class="nav"><a href="candle-block.html">&#8592; Previous: The candle block</a><a href="../index.html">All lessons &#8594;</a></div></div></main>
+<footer><div class="w">Lessons written from scratch for beginners. Blender is free, open-source software from <a href="https://www.blender.org/">blender.org</a>, and this site is not affiliated with the Blender Foundation. Steps and screenshots are from Blender 4.5 LTS with default settings. Visits are counted anonymously, without cookies.</div></footer><script src="https://openlearn-eg26.github.io/blender/counter.js" defer></script></body></html>
