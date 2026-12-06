@@ -1,0 +1,24 @@
+<!doctype html><html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Shade Body: Blender 4.5 | Learn Blender from Scratch</title><meta name="description" content="Model a pendant lampshade in Blender 4.5 from an open cone, give the cloth a real thickness with the Solidify modifier, and smooth it."><link rel="canonical" href="https://openlearn-eg26.github.io/blender/lessons/shade-body.html"><meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:title" content="The Shade Body | Learn Blender from Scratch"><meta property="og:description" content="An open cone, solidified, smoothed."><meta property="og:url" content="https://openlearn-eg26.github.io/blender/lessons/shade-body.html"><meta property="og:image" content="https://openlearn-eg26.github.io/blender/img/l209-shade-body.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="../style.css"></head><body>
+<header><div class="w"><p class="logo">Learn Blender from Scratch</p><nav><a href="../index.html">Home</a><a href="../shortcuts.html">Shortcuts</a><a href="../glossary.html">Glossary</a><a href="../troubleshooting.html">Troubleshooting</a><a href="../practice.html">Practice</a><a href="../about.html">About</a></nav></div></header><main><div class="w"><p class="prog">Project 26, lesson 1</p><h1>The Shade Body</h1>
+<p>A lampshade is a cone with the ends left open, and the one thing that makes it look wrong at first is that a cone is a single surface. Real fabric has a thickness, and so does a shade.</p>
+<h2>1. A cone with no ends</h2>
+<p>Press <strong>Shift</strong> + <strong>A</strong> &gt; <strong>Mesh</strong> &gt; <strong>Cone</strong>. In the operator panel set <strong>Vertices</strong> to <code dir="ltr">64</code>, <strong>Radius 1</strong> to <code dir="ltr">0.145</code> m, <strong>Radius 2</strong> to <code dir="ltr">0.095</code> m, <strong>Depth</strong> to <code dir="ltr">0.20</code> m and <strong>End Fill Type</strong> to <strong>Nothing</strong>.</p>
+<p>Radius 1 is the bottom and Radius 2 is the top. A shade that tapers the other way is a cone standing on its point, which is a different lamp.</p>
+<p>Nothing means no caps: you get the sloping wall only. Move the cone up to <code dir="ltr">0.30</code> m on <strong>Z</strong> so it hangs above the table rather than sitting on it.</p>
+<h2>2. Give it a thickness</h2>
+<p>Add a <strong>Solidify</strong> modifier: <strong>Add Modifier</strong> &gt; <strong>Generate</strong> &gt; <strong>Solidify</strong>. Set <strong>Thickness</strong> to <code dir="ltr">0.0025</code> m and <strong>Offset</strong> to <code dir="ltr">0</code>.</p>
+<p>Solidify pushes a copy of the surface inward and joins the two at the rims. A thickness of 2.5 mm is cotton over a wire frame; below about 1 mm the rim becomes a knife edge that catches light in a way cloth never does.</p>
+<p>Offset 0 grows the thickness evenly on both sides. With the default offset the shade grows inward only, and the outside diameter you set in step one is no longer the diameter you get.</p>
+<img src="../img/l209-shade-body.jpg" alt="A cone with open ends in the viewport, with the Solidify modifier set to 2.5 mm and offset zero" width="700" height="393">
+<h2>3. Smooth it</h2>
+<p>Right click the shade and choose <strong>Shade Smooth</strong>. With 64 sides the cone is already round in silhouette; smooth shading is what removes the facets across the surface.</p>
+<p>Leave the rim sharp. If you want a crisper edge, open <strong>Shade Auto Smooth</strong> from the same right click menu, or add an <strong>Edge Split</strong> modifier and let it split at 30 degrees.</p>
+<h2>Exercise</h2>
+<p>Change <strong>Radius 2</strong> to <code dir="ltr">0.145</code>, the same as the bottom, and the shade becomes a cylinder drum. Set it to <code dir="ltr">0.040</code> and it becomes a narrow cone. Every shade in a shop is a pair of radii and a depth.</p>
+<h2>Where to read more</h2>
+<p>The manual covers the <a href="https://docs.blender.org/manual/en/4.5/modeling/modifiers/generate/solidify.html">Solidify modifier</a> and the <a href="https://docs.blender.org/manual/en/4.5/modeling/meshes/primitives.html">cone primitive</a>.</p>
+<div class="nav"><a href="basket-rim.html">&#8592; Previous: The basket rim</a><a href="shade-light.html">Next: The shade light &#8594;</a></div></div></main>
+<footer><div class="w">Lessons written from scratch for beginners. Blender is free, open-source software from <a href="https://www.blender.org/">blender.org</a>, and this site is not affiliated with the Blender Foundation. Steps and screenshots are from Blender 4.5 LTS with default settings. Visits are counted anonymously, without cookies.</div></footer><script src="https://openlearn-eg26.github.io/blender/counter.js" defer></script></body></html>
+'''
