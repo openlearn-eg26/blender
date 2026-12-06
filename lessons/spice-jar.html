@@ -9,12 +9,12 @@
 <h2>2. Open the top</h2>
 <p>Press <strong>Tab</strong> for Edit Mode, <strong>3</strong> for face select, orbit until you are looking down into the cylinder, click the top cap, then press <strong>X</strong> &gt; <strong>Faces</strong>. The cylinder is now an open tube with a floor.</p>
 <p>Look from straight above with <strong>Numpad 7</strong> before you delete. The cap and the floor are the same shape from a low angle, and deleting the floor instead gives you a tube open at both ends.</p>
-<img src="../img/l224-jar-body.png" alt="A 48-sided cylinder with the top face deleted, the Solidify modifier set to 3 mm and Offset minus one, and the Rim Fill box ticked" width="700" height="394">
+<img src="../img/l224-jar-body.jpg" alt="A 48-sided cylinder with the top face deleted, the Solidify modifier set to 3 mm and Offset minus one, and the Rim Fill box ticked" width="700" height="394">
 <h2>3. Give it a wall</h2>
 <p>Back in Object Mode, add <strong>Modifier</strong> &gt; <strong>Generate</strong> &gt; <strong>Solidify</strong>. Set <strong>Thickness</strong> to <code dir="ltr">0.003</code> m and <strong>Offset</strong> to <code dir="ltr">-1.000</code>.</p>
 <p>Solidify builds a second surface three millimetres inside the first, so the open tube becomes a shell and the rim becomes a 3 mm ring you can see at the top. Offset decides which side the new surface goes: at -1 the wall grows inwards and the outside diameter stays at 6.4 cm.</p>
 <p>Leave <strong>Rim</strong> &gt; <strong>Fill</strong> ticked. Without it the two surfaces are never joined along the top edge and the rim renders as a paper cut instead of a thickness.</p>
-<img src="../img/l225-jar-glass.png" alt="The top rim of the jar in wireframe, showing the outer and inner wall three millimetres apart, with the Glass material open in the properties panel" width="700" height="394">
+<img src="../img/l225-jar-glass.jpg" alt="The top rim of the jar in wireframe, showing the outer and inner wall three millimetres apart, with the Glass material open in the properties panel" width="700" height="394">
 <h2>4. The glass</h2>
 <p>In <strong>Material Properties</strong> press <strong>New</strong> and name it <code dir="ltr">Glass</code>. Set <strong>Base Color</strong> to a very pale green-white, <strong>Roughness</strong> to <code dir="ltr">0.340</code> and <strong>IOR</strong> to <code dir="ltr">1.450</code>. Open the <strong>Transmission</strong> panel and set <strong>Weight</strong> to <code dir="ltr">1.000</code>.</p>
 <p>Weight 1.0 is what makes it glass rather than grey plastic: the surface stops reflecting light and starts passing it through, bent by the IOR.</p>
