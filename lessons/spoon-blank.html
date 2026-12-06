@@ -1,0 +1,33 @@
+<!doctype html><html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Spoon Blank: Blender 4.5 | Learn Blender from Scratch</title><meta name="description" content="Model a wooden cooking spoon in Blender 4.5 by cutting a bar into rings, scaling each ring into the spoon outline, and smoothing it with Subdivision Surface."><link rel="canonical" href="https://openlearn-eg26.github.io/blender/lessons/spoon-blank.html"><meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:title" content="The Spoon Blank | Learn Blender from Scratch"><meta property="og:description" content="One bar, thirteen rings, a Subdivision Surface."><meta property="og:url" content="https://openlearn-eg26.github.io/blender/lessons/spoon-blank.html"><meta property="og:image" content="https://openlearn-eg26.github.io/blender/img/l188-spoon-rings.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="../style.css"></head><body>
+<header><div class="w"><p class="logo">Learn Blender from Scratch</p><nav><a href="../index.html">Home</a><a href="../shortcuts.html">Shortcuts</a><a href="../glossary.html">Glossary</a><a href="../troubleshooting.html">Troubleshooting</a><a href="../practice.html">Practice</a><a href="../about.html">About</a></nav></div></header><main><div class="w"><p class="prog">Project 21, lesson 1</p><h1>The Spoon Blank</h1>
+<p>A wooden spoon looks hand carved, and the trick to modelling one is that it is a bar with its rings scaled. One loop after another gets wider, then narrower, and a Subdivision Surface rounds the whole thing off.</p>
+<h2>1. Start with a bar the length of the spoon</h2>
+<p>Press <strong>Shift</strong> + <strong>A</strong> &gt; <strong>Mesh</strong> &gt; <strong>Cube</strong>, then open the <strong>Item</strong> panel with <strong>N</strong> and set <strong>Dimensions</strong> to <code dir="ltr">0.318</code> by <code dir="ltr">0.026</code> by <code dir="ltr">0.018</code> m. Apply the scale with <strong>Ctrl</strong> + <strong>A</strong> &gt; <strong>Scale</strong>.</p>
+<p>A cooking spoon is about 32 cm long, 26 mm across the handle and 18 mm thick. Those three numbers are the whole object; everything after this is shaping.</p>
+<h2>2. Cut the bar into rings</h2>
+<p>Press <strong>Tab</strong> for Edit Mode, then <strong>Ctrl</strong> + <strong>R</strong> and hover over the bar until the yellow cut line runs across its width, not along it. Scroll up until the header reads <code dir="ltr">12</code> and click, then right-click to leave the cuts where they are.</p>
+<p>You now have thirteen rings along the bar. Each ring is a cross section of the spoon, and moving one changes the spoon at that point and nowhere else. This is the whole modelling method: the outline is decided by how wide each ring is.</p>
+<img src="../img/l188-spoon-rings.jpg" alt="A long bar with loop cuts along its length, with the modifier panel open and no modifiers yet added" width="700" height="393">
+<h2>3. Scale the rings into a spoon</h2>
+<p>Turn on <strong>X-Ray</strong> with <strong>Alt</strong> + <strong>Z</strong> so you can select the rings at the back of the bar too. Then work from the handle end forwards, selecting one ring at a time with <strong>Alt</strong> + click on its edge loop:</p>
+<ul>
+<li>Leave the first four rings alone. That is the handle, 26 mm across.</li>
+<li>Ring five: <strong>S</strong>, <strong>Y</strong>, <code dir="ltr">1.4</code>, <strong>Enter</strong>.</li>
+<li>Ring six: <code dir="ltr">1.9</code>. Ring seven: <code dir="ltr">2.3</code>. Ring eight: <code dir="ltr">2.5</code>.</li>
+<li>Ring nine: <code dir="ltr">2.4</code>. Ring ten: <code dir="ltr">2.0</code>. Ring eleven: <code dir="ltr">1.4</code>.</li>
+<li>Ring twelve: <code dir="ltr">0.8</code>. The last ring: <code dir="ltr">0.35</code>, which rounds the tip.</li>
+</ul>
+<p>Scale only on <strong>Y</strong>. Scaling on <strong>Z</strong> as well would make the bowl as thick as it is wide, and a spoon's bowl is a shallow lens, not a ball.</p>
+<h2>4. Subdivision and smooth shading</h2>
+<p>Back in Object Mode, add a <strong>Subdivision Surface</strong> modifier with <strong>Levels</strong> <code dir="ltr">2</code>, then right-click the spoon and choose <strong>Shade Smooth</strong>.</p>
+<p>Two levels is enough here. The rings you placed by hand already describe the outline, so the modifier only has to round the corners between them; four levels adds polygons nobody will see.</p>
+<img src="../img/l189-spoon-subsurf.jpg" alt="The scaled bar with a Subdivision Surface modifier at two levels, showing the smooth spoon shape with a narrow handle and wide bowl" width="700" height="393">
+<p>Look at the spoon from the side before going on. The profile should be one continuous line that thickens slightly where the handle meets the bowl. A step there means one ring was scaled on <strong>Z</strong> as well as <strong>Y</strong>.</p>
+<h2>Exercise</h2>
+<p>Add one more ring in the middle of the handle and move it up with <strong>G</strong>, <strong>Z</strong>. A spoon with a gentle curve in the handle sits in the hand better than a straight one, and one moved ring is all it takes.</p>
+<h2>Where to read more</h2>
+<p>The manual covers <a href="https://docs.blender.org/manual/en/4.5/modeling/meshes/editing/edge/loop_cut.html">Loop Cut and Slide</a> and the <a href="https://docs.blender.org/manual/en/4.5/modeling/modifiers/generate/subdivision_surface.html">Subdivision Surface modifier</a>.</p>
+<div class="nav"><a href="frame-back.html">&#8592; Previous: The frame back</a><a href="spoon-bowl.html">Next: The spoon bowl &#8594;</a></div></div></main>
+<footer><div class="w">Lessons written from scratch for beginners. Blender is free, open-source software from <a href="https://www.blender.org/">blender.org</a>, and this site is not affiliated with the Blender Foundation. Steps and screenshots are from Blender 4.5 LTS with default settings. Visits are counted anonymously, without cookies.</div></footer><script src="https://openlearn-eg26.github.io/blender/counter.js" defer></script></body></html>
