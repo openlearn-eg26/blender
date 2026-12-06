@@ -1,0 +1,27 @@
+<!doctype html><html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Dish Body: Blender 4.5 | Learn Blender from Scratch</title><meta name="description" content="Model a ceramic soap dish in Blender 4.5: a block at real size, a tray scooped with Inset Faces, and a Bevel modifier that rounds the rim."><link rel="canonical" href="https://openlearn-eg26.github.io/blender/lessons/soap-dish.html"><meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:title" content="The Dish Body | Learn Blender from Scratch"><meta property="og:description" content="A block, a tray, a bevel."><meta property="og:url" content="https://openlearn-eg26.github.io/blender/lessons/soap-dish.html"><meta property="og:image" content="https://openlearn-eg26.github.io/blender/img/l220-soap-body.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="../style.css"></head><body>
+<header><div class="w"><p class="logo">Learn Blender from Scratch</p><nav><a href="../index.html">Home</a><a href="../shortcuts.html">Shortcuts</a><a href="../glossary.html">Glossary</a><a href="../troubleshooting.html">Troubleshooting</a><a href="../practice.html">Practice</a><a href="../about.html">About</a></nav></div></header><main><div class="w"><p class="prog">Project 29, lesson 1</p><h1>The Dish Body</h1>
+<p>A soap dish is a block with a shallow tray scooped out of the top and slots in the floor so the water leaves. It is small, it is useful, and it is the cleanest place to learn that the order of a few operations decides whether a shape looks made or melted.</p>
+<h2>1. The block</h2>
+<p>Press <strong>Shift</strong> + <strong>A</strong> &gt; <strong>Mesh</strong> &gt; <strong>Cube</strong>. In <strong>Item</strong> &gt; <strong>Transform</strong> set <strong>Dimensions</strong> to <code dir="ltr">0.12</code>, <code dir="ltr">0.09</code> and <code dir="ltr">0.022</code> m, then apply the scale with <strong>Ctrl</strong> + <strong>A</strong> &gt; <strong>Scale</strong>.</p>
+<p>A 12 cm dish, 9 cm deep and 22 mm tall. Soap dishes are shallow: the tray floor sits about 6 mm below the rim, and anything deeper holds water instead of draining it.</p>
+<h2>2. Scoop the tray</h2>
+<p>Press <strong>Tab</strong> for Edit Mode, switch to <strong>Face</strong> select with <strong>3</strong>, and click the top face. Press <strong>I</strong> for <strong>Inset Faces</strong> and drag in, or type <code dir="ltr">0.012</code> and press <strong>Enter</strong>.</p>
+<p>You now have a 12 mm rim around the outside and a face in the middle. That rim is what a real dish has: the soap sits in the tray and does not touch the edge.</p>
+<p>With that inner face still selected, press <strong>G</strong>, then <strong>Z</strong>, then type <code dir="ltr">-0.006</code> and press <strong>Enter</strong>. The face drops 6 mm and the tray appears.</p>
+<p>Press <strong>Tab</strong> to leave Edit Mode. Work in the front or side view for the drop step; in a perspective view it is easy to push the face sideways instead of down.</p>
+<h2>3. Round the edges</h2>
+<p>Add a <strong>Bevel</strong> modifier: <strong>Amount</strong> <code dir="ltr">0.004</code> m, <strong>Segments</strong> <code dir="ltr">3</code>, <strong>Limit Method</strong> <strong>Angle</strong>.</p>
+<p>Four millimetres is the difference between a piece of clay and a piece of plastic. Ceramic is never sharp: the glaze pulls away from a hard edge and leaves it pale and chipped-looking.</p>
+<p>Leave the shading flat. Smooth shading on a dish this shape rounds the corners in the shading without moving them, and the result looks like a bar of soap instead of the thing the soap sits on.</p>
+<img src="../img/l220-soap-body.jpg" alt="A teal soap dish in the viewport with the tray scooped out and the Bevel modifier set to 4 mm and 3 segments" width="700" height="393">
+<h2>4. Why the order matters</h2>
+<p>The stack reads <strong>Bevel</strong> at the top, and the tray was cut into the mesh before the modifier ran. That is the order that gives you a rounded rim around a tray that is already there.</p>
+<p>If you bevel first and inset afterwards, the inset runs on the beveled surface and the rim comes out uneven, because the inset measures from edges that are no longer straight.</p>
+<h2>Exercise</h2>
+<p>Change the inset to <code dir="ltr">0.006</code> m. The rim halves in width and the tray grows. Then set the drop to <code dir="ltr">-0.004</code> and compare: a shallow dish is a different object from a deep one, and only the two numbers changed.</p>
+<h2>Where to read more</h2>
+<p>The manual covers <a href="https://docs.blender.org/manual/en/4.5/modeling/meshes/editing/face/inset_faces.html">Inset Faces</a> and the <a href="https://docs.blender.org/manual/en/4.5/modeling/modifiers/generate/bevel.html">Bevel modifier</a>.</p>
+<div class="nav"><a href="clock-hands.html">&#8592; Previous: The clock hands</a><a href="soap-slots.html">Next: The dish slots &#8594;</a></div></div></main>
+<footer><div class="w">Lessons written from scratch for beginners. Blender is free, open-source software from <a href="https://www.blender.org/">blender.org</a>, and this site is not affiliated with the Blender Foundation. Steps and screenshots are from Blender 4.5 LTS with default settings. Visits are counted anonymously, without cookies.</div></footer><script src="https://openlearn-eg26.github.io/blender/counter.js" defer></script></body></html>
