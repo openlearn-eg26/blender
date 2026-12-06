@@ -1,0 +1,27 @@
+<!doctype html><html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Frame Back: Blender 4.5 | Learn Blender from Scratch</title><meta name="description" content="Finish a Blender 4.5 picture frame with a plywood back panel, a print, a walnut material and a Cycles render."><link rel="canonical" href="https://openlearn-eg26.github.io/blender/lessons/frame-back.html"><meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:title" content="The Frame Back | Learn Blender from Scratch"><meta property="og:description" content="A back panel, a print, a render."><meta property="og:url" content="https://openlearn-eg26.github.io/blender/lessons/frame-back.html"><meta property="og:image" content="https://openlearn-eg26.github.io/blender/img/l187-render.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="../style.css"></head><body>
+<header><div class="w"><p class="logo">Learn Blender from Scratch</p><nav><a href="../index.html">Home</a><a href="../shortcuts.html">Shortcuts</a><a href="../glossary.html">Glossary</a><a href="../troubleshooting.html">Troubleshooting</a><a href="../practice.html">Practice</a><a href="../about.html">About</a></nav></div></header><main><div class="w"><p class="prog">Project 20, lesson 2</p><h1>The Frame Back</h1>
+<p>Four bars make the shape of a frame but nothing to hold a picture. This lesson adds the back panel and the print, gives the walnut a material, and lights it so the frame reads as a finished object.</p>
+<h2>1. Walnut</h2>
+<p>Make a material called <strong>Walnut</strong> with <strong>Base Color</strong> around <strong>R</strong> <code dir="ltr">0.15</code>, <strong>G</strong> <code dir="ltr">0.070</code>, <strong>B</strong> <code dir="ltr">0.034</code> and <strong>Roughness</strong> <code dir="ltr">0.45</code>. Assign it to the bar; all four copies take it, because they are one object.</p>
+<p>Walnut is dark, so the colour that looks almost black in the picker comes back as brown wood under a light. Roughness below 0.4 starts to look like plastic at this size.</p>
+<img src="../img/l185-frame-material.jpg" alt="The four frame bars with a walnut material in the material preview, forming a square frame" width="700" height="393">
+<h2>2. The back panel</h2>
+<p>Add a <strong>Cube</strong> and set <strong>Dimensions</strong> to <code dir="ltr">0.236</code> by <code dir="ltr">0.236</code> by <code dir="ltr">0.004</code> m: a 4 mm plywood back, slightly smaller than the outside of the frame. Move it back along <strong>Z</strong> until it sits inside the frame, level with the back edge of the bars.</p>
+<p>Give the back a paler wood material. A dark frame against a dark back loses its depth; a pale back catches the shadow of the frame and separates the two.</p>
+<h2>3. The print</h2>
+<p>Add a <strong>Plane</strong>, scale it to about <code dir="ltr">0.20</code> m, and place it just in front of the back panel. Give it a light grey, matte material.</p>
+<p>The print sits behind the frame opening, so check it from an angle: if any of it shows outside the bars, it is too big. A 20 cm print inside a 24 cm frame leaves a 2 cm border, which is roughly what a mount looks like.</p>
+<img src="../img/l186-frame-back.jpg" alt="The frame with a plywood back panel and a light print plane inside it, seen from above" width="700" height="393">
+<h2>4. Light and render</h2>
+<p>Add one area light above and in front of the frame at about <code dir="ltr">2</code> W with <strong>Size</strong> <code dir="ltr">1</code> m, and a fill on the right at <code dir="ltr">0.6</code> W. Keep the world background dim, around <code dir="ltr">0.45</code> strength, so the frame does not flatten out.</p>
+<p>A frame is a shallow object, so the camera has to be above it. From straight on, the bars hide their own bevels and the whole thing looks like a flat drawing.</p>
+<p>Render with <strong>Cycles</strong> at <code dir="ltr">32</code> samples with denoising on.</p>
+<img src="../img/l187-render.jpg" alt="A finished walnut picture frame with a light print, rendered in Cycles on a grey background" width="700" height="466">
+<h2>Exercise</h2>
+<p>Change the empty's rotation to <code dir="ltr">60</code> and the count to <code dir="ltr">6</code>, and the same bar becomes a hexagonal frame. Then try <code dir="ltr">8</code> and <code dir="ltr">45</code> for an octagon.</p>
+<h2>Where to read more</h2>
+<p>The manual covers the <a href="https://docs.blender.org/manual/en/4.5/modeling/modifiers/generate/array.html">Array modifier</a> and <a href="https://docs.blender.org/manual/en/4.5/render/cycles/index.html">Cycles rendering</a>.</p>
+<div class="nav"><a href="frame-array.html">&#8592; Previous: The frame bar</a><a href="../index.html">All lessons &#8594;</a></div></div></main>
+<footer><div class="w">Lessons written from scratch for beginners. Blender is free, open-source software from <a href="https://www.blender.org/">blender.org</a>, and this site is not affiliated with the Blender Foundation. Steps and screenshots are from Blender 4.5 LTS with default settings. Visits are counted anonymously, without cookies.</div></footer><script src="https://openlearn-eg26.github.io/blender/counter.js" defer></script></body></html>
