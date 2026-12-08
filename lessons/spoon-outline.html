@@ -17,7 +17,7 @@
 <p><strong>Add Modifier</strong> &gt; <strong>Generate</strong> &gt; <strong>Subdivision Surface</strong>, <strong>Levels</strong> <code dir="ltr">2</code>. Then <strong>Object</strong> &gt; <strong>Shade Smooth</strong>.</p>
 <p>Two levels of Catmull-Clark takes the 16-gon outline and turns every corner into a curve: the handle becomes a soft taper, the bowl becomes an oval and the tip rounds off. It is the single modifier that makes a low-poly blockout look like a carved object, and it does it by averaging - which is also the catch.</p>
 <p>Averaging shrinks. The spoon that comes out is a millimetre or two smaller than the outline you drew, the corners pull in most, and a shape that is only two vertices wide in places (the neck between handle and bowl) thins out further than you expect. If the neck looks too spindly after subdividing, the fix is one more vertex in the outline, not a bigger modifier.</p>
-<p>Levels 2 turns 1 face into roughly 250, and each further level multiplies by four. Level 2 is smooth at this size; level 3 is for a close-up.</p>
+<p>Levels 2 turns the flat plate into a couple of hundred faces, and each further level multiplies that by four. Level 2 is smooth at this size; level 3 is for a close-up.</p>
 <img src="../img/l285-spoon-outline.jpg" alt="The 16 vertex spoon outline in Blender Edit Mode seen from above, a single n-gon face with the handle, the wide bowl and the pointed tip" width="700" height="394">
 <h2>Exercise</h2>
 <p>Set <strong>Levels</strong> to <code dir="ltr">0</code> and the spoon snaps back to a flat 16-sided plate - a good way to see exactly what the modifier is doing. Then go to <code dir="ltr">3</code> and compare the file size of the two renders.</p>
