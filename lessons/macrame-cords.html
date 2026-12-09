@@ -1,0 +1,26 @@
+<!doctype html><html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Ring and Four Cords: Blender 4.5 | Learn Blender from Scratch</title><meta name="description" content="Start a macrame plant hanger in Blender 4.5: a 64 mm ring and four Bezier cords with automatic handles and a 3.5 mm bevel, three points each, splaying from the ring to the pot rim."><link rel="canonical" href="https://openlearn-eg26.github.io/blender/lessons/macrame-cords.html"><meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:title" content="A Ring and Four Cords | Learn Blender from Scratch"><meta property="og:description" content="Curves, not meshes."><meta property="og:url" content="https://openlearn-eg26.github.io/blender/lessons/macrame-cords.html"><meta property="og:image" content="https://openlearn-eg26.github.io/blender/img/l373-hanger-cords.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="../style.css"></head><body>
+<header><div class="w"><p class="logo">Learn Blender from Scratch</p><nav><a href="../index.html">Home</a><a href="../shortcuts.html">Shortcuts</a><a href="../glossary.html">Glossary</a><a href="../troubleshooting.html">Troubleshooting</a><a href="../practice.html">Practice</a><a href="../about.html">About</a></nav></div></header><main><div class="w"><p class="prog">Project 79, lesson 1</p><h1>A Ring and Four Cords</h1>
+<p>A macrame plant hanger is four cords and a ring. The cords are curves, not meshes, because a curve with a bevel has a thickness you can change in one number, and the shape stays editable after the fact.</p>
+<h2>1. The ring</h2>
+<p><strong>Add</strong> &gt; <strong>Mesh</strong> &gt; <strong>Torus</strong>, <strong>Major Radius</strong> <code dir="ltr">0.032</code>, <strong>Minor Radius</strong> <code dir="ltr">0.0045</code>, at <strong>Z</strong> <code dir="ltr">0.600</code>, major segments 48 and minor 14. Shade Smooth. This is the part that hangs from a ceiling hook, so everything below it hangs from here.</p>
+<h2>2. One cord</h2>
+<p><strong>Add</strong> &gt; <strong>Curve</strong> &gt; <strong>Bezier</strong>. In <strong>Edit Mode</strong> you get two points and two handles; delete one point so a single point is left, then <strong>E</strong> twice to extrude two more, giving three points on one curve.</p>
+<p>Place them at:</p>
+<p><code dir="ltr">0.030 cos a, 0.030 sin a, 0.596</code><br>
+<code dir="ltr">0.062 cos a, 0.062 sin a, 0.430</code><br>
+<code dir="ltr">0.078 cos a, 0.078 sin a, 0.286</code></p>
+<p>with <code dir="ltr">a</code> the angle of that cord. Set every point's handles to <strong>Automatic</strong>: the curve then finds its own tangent, which is what makes a cord hang in a smooth arc instead of bending at each point.</p>
+<h2>3. Give the curve a thickness</h2>
+<p>In <strong>Curve Properties</strong> &gt; <strong>Geometry</strong> &gt; <strong>Bevel</strong>, <strong>Depth</strong> <code dir="ltr">0.0035</code> and <strong>Resolution</strong> <code dir="ltr">4</code>. The curve is now a 7 mm cord, and the resolution is the roundness of that cord: at 2 it is a square section, at 4 it reads as rope.</p>
+<p>Bevel Depth is the whole reason to use a curve here. Changing the cord from 7 mm to 4 mm is one number on four objects, where the same change on a mesh is a scale-and-rebuild.</p>
+<h2>4. The other three</h2>
+<p><strong>Shift+D</strong> the cord three times and rotate each copy <code dir="ltr">90</code> degrees about <strong>Z</strong>. Four cords at the quarters, and the hanger has its frame.</p>
+<img src="../img/l373-hanger-cords.jpg" alt="A ring with four bevelled Bezier cords splaying downwards, in the Blender viewport" width="700" height="1133">
+<h2>Exercise</h2>
+<p>Set the bevel resolution to 1 and the cords become flat ribbons; the hanger still holds a pot but it reads as plastic strapping. The number is small and the effect is the whole character of the object.</p>
+<h2>Where to read more</h2>
+<p>The manual covers <a href="https://docs.blender.org/manual/en/4.5/modeling/curves/introduction.html">curves</a> and <a href="https://docs.blender.org/manual/en/4.5/modeling/meshes/primitives.html">mesh primitives</a>.</p>
+<div class="nav"><a href="towel-arm.html">&#8592; Previous: The arm and the roll</a><a href="macrame-pot.html">Next: The pot and the plant &#8594;</a></div></div></main>
+<footer><div class="w">Lessons written from scratch for beginners. Blender is free, open-source software from <a href="https://www.blender.org/">blender.org</a>, and this site is not affiliated with the Blender Foundation. Steps and screenshots are from Blender 4.5 LTS with default settings. Visits are counted anonymously, without cookies.</div></footer><script src="https://openlearn-eg26.github.io/blender/counter.js" defer></script></body></html>
