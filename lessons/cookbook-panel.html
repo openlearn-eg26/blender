@@ -11,7 +11,7 @@
 <p>That is the whole lesson. Blender rotates around the object's origin, and the origin is not glued to the middle of the object. Put it on the edge you want to hinge on and a rotation becomes a hinge.</p>
 <h2>3. What 15 degrees costs</h2>
 <p>The panel is 220 mm tall. At 15 degrees its top edge moves back by 220 x sin 15, which is 57 mm, and its height drops to 220 x cos 15, which is 213 mm. Those two numbers decide where the base has to end and how tall a book the stand will take.</p>
-<img src="../img/l393-cookbook-frame.jpg" alt="A cookbook stand back panel leaning 15 degrees, hinged on its bottom edge in the Blender viewport" width="700" height="892">
+<img src="../img/l393-cookbook-frame.jpg" alt="A cookbook stand back panel leaning 15 degrees, hinged on its bottom edge in the Blender viewport" width="700" height="940">
 <h2>4. Why the origin trick and not a manual move</h2>
 <p>You could rotate and then nudge the panel back into place, and on one object you would get away with it. Do it on ten and every one is a millimetre off in a different direction. Moving the origin takes one extra step and gives an exact answer, and if you later change the angle to 20 degrees the hinge still holds.</p>
 <h2>Exercise</h2>
