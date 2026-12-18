@@ -2,21 +2,23 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 260 projects, 530 lessons.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 261 projects, 532 lessons.
 
 ## How a project ships
 
 - Two lessons per project, English only, original prose, real Blender 4.5 LTS Cycles renders at 700x473 with a written alt under the h1.
-- One commit per project. A missed step is fixed immediately in its own commit with a note saying so.
+- One commit per project where the tool allows it. The GitHub web upload takes its directory from the page it is used on, so a project with files in the root, img/ and lessons/ takes three commits: upload each group from its own directory page. Uploading everything from /upload/main drops the directory and lands the files at the root.
+- A missed step is fixed immediately in its own commit with a note saying so.
 - Topic rule: grep the sitemap and index for every related slug before choosing a topic. Drop a candidate only when the same part, or a mechanism teaching nothing new, is already covered.
-- Publish only through the GitHub web upload. The upload page takes the directory from the page it is used on, so files for img/ go up from /upload/main/img and files for lessons/ from /upload/main/lessons. Uploading from /upload/main drops the directory and lands the file at the root.
 - Every lesson page carries its render as an img in the body, not only as og:image. QA at 390 px on both new pages and the index card at 1280 before the commit.
+- The index ItemList must gain the new project in the same commit as the card; project 260 was missed at ship and backfilled with 261.
 - No IndexNow submissions since 13 Dec. No Netlify. No analytics, cookie banners or anything needing an account. No docs.blender.org manual links except the pinned 4.5 manual.
 
 ## Corrections worth keeping
 
 - Project 259: the 528 figure was re-cut twice. A dimension only teaches when the reader can locate it in the machine, so the camera pulls back until the part is identifiable and the measured feature is still the largest thing on screen.
 - Project 260: the first upload dropped the directory paths and put seven files at the root; they were re-uploaded from the img/ and lessons/ pages and the stray root copies deleted in their own commits. Lesson 530's velocity formula was rewritten with an explicit times sign so it cannot be misread.
+- Project 261: a three-quarter view could not show gear teeth meshing; a plan view from directly above could, so lesson 532 uses the top view and lesson 531 keeps the three-quarter view that shows the carrier.
 
 ## Project 1: The plant pot
 
@@ -1072,3 +1074,10 @@ A Hooke's joint in Blender 4.5 Cycles: two steel yokes on shafts set thirty degr
 
 - Lesson 529: The Cross: https://openlearn-eg26.github.io/blender/lessons/hooke-cross.html
 - Lesson 530: Ninety Degrees Out: https://openlearn-eg26.github.io/blender/lessons/hooke-phase.html
+
+## Project 261: A planetary gear set
+
+A planetary gear set in Blender 4.5 Cycles: a twelve tooth sun, three twelve tooth planets and a thirty six tooth ring with its teeth cut inside, all held by a brass carrier, so that holding any one member gives a fixed ratio and holding the ring gives four turns of the sun to one of the carrier.
+
+- Lesson 531: The Carrier: https://openlearn-eg26.github.io/blender/lessons/planet-carrier.html
+- Lesson 532: Teeth That Add Up: https://openlearn-eg26.github.io/blender/lessons/planet-teeth.html
