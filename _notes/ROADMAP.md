@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 261 projects, 532 lessons.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 262 projects, 659 lesson pages.
 
 ## How a project ships
 
@@ -10,8 +10,9 @@ What each project taught, in ship order. Generated from the site index and kept 
 - One commit per project where the tool allows it. The GitHub web upload takes its directory from the page it is used on, so a project with files in the root, img/ and lessons/ takes three commits: upload each group from its own directory page. Uploading everything from /upload/main drops the directory and lands the files at the root.
 - A missed step is fixed immediately in its own commit with a note saying so.
 - Topic rule: grep the sitemap and index for every related slug before choosing a topic. Drop a candidate only when the same part, or a mechanism teaching nothing new, is already covered.
-- Every lesson page carries its render as an img in the body, not only as og:image. QA at 390 px on both new pages and the index card at 1280 before the commit.
-- The index ItemList must gain the new project in the same commit as the card; project 260 was missed at ship and backfilled with 261.
+- Every lesson page carries its render as an img in the body, not only as og:image. QA at 390 px on both new pages before the commit.
+- The ship ends with a metadata pass against the actual tree: the project card, the ItemList entry, the lesson grid entry, the two counters and the two sitemap locs. Both the ItemList (project 260) and the grid (projects 259-261) had been missed before that pass existed.
+- The counters on the index mean every lesson page the site serves, and are set from the count, not incremented.
 - No IndexNow submissions since 13 Dec. No Netlify. No analytics, cookie banners or anything needing an account. No docs.blender.org manual links except the pinned 4.5 manual.
 
 ## Corrections worth keeping
@@ -19,6 +20,7 @@ What each project taught, in ship order. Generated from the site index and kept 
 - Project 259: the 528 figure was re-cut twice. A dimension only teaches when the reader can locate it in the machine, so the camera pulls back until the part is identifiable and the measured feature is still the largest thing on screen.
 - Project 260: the first upload dropped the directory paths and put seven files at the root; they were re-uploaded from the img/ and lessons/ pages and the stray root copies deleted in their own commits. Lesson 530's velocity formula was rewritten with an explicit times sign so it cannot be misread.
 - Project 261: a three-quarter view could not show gear teeth meshing; a plan view from directly above could, so lesson 532 uses the top view and lesson 531 keeps the three-quarter view that shows the carrier.
+- Project 262: sprags modelled as plain pins rather than figure-of-eight cams; the lesson says so rather than pretending otherwise. A 7 degree tilt barely reads at 800 px, so the close view leans on the prose for the angle.
 
 ## Project 1: The plant pot
 
@@ -1081,3 +1083,10 @@ A planetary gear set in Blender 4.5 Cycles: a twelve tooth sun, three twelve too
 
 - Lesson 531: The Carrier: https://openlearn-eg26.github.io/blender/lessons/planet-carrier.html
 - Lesson 532: Teeth That Add Up: https://openlearn-eg26.github.io/blender/lessons/planet-teeth.html
+
+## Project 262: An overrunning clutch
+
+An overrunning clutch in Blender 4.5 Cycles: a dark inner race inside a steel outer race with eight brass sprags lying across the gap, tilted a few degrees off the radius so that turning one way jams them and locks the two races together, while turning the other way lets them fall back and the clutch free runs.
+
+- Lesson 533: The Wedge: https://openlearn-eg26.github.io/blender/lessons/sprag-wedge.html
+- Lesson 534: The Angle That Grips: https://openlearn-eg26.github.io/blender/lessons/sprag-angle.html
