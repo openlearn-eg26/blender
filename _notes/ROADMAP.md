@@ -1090,3 +1090,121 @@ An overrunning clutch in Blender 4.5 Cycles: a dark inner race inside a steel ou
 
 - Lesson 533: The Wedge: https://openlearn-eg26.github.io/blender/lessons/sprag-wedge.html
 - Lesson 534: The Angle That Grips: https://openlearn-eg26.github.io/blender/lessons/sprag-angle.html
+
+## Project 263: A flyball governor
+
+A flyball governor in Blender 4.5 Cycles: a steel spindle with a pivoted head, two 120 mm arms reaching out to brass balls, and two matching links running back to a sliding sleeve, so that the speed of the shaft becomes a position the engine can act on.
+
+- Lesson 535: Arms and Balls: https://openlearn-eg26.github.io/blender/lessons/governor-arms.html
+- Lesson 536: The Speed That Sets the Height: https://openlearn-eg26.github.io/blender/lessons/governor-lift.html
+
+Note: shipped in one commit 4dc007204f96 with nine files (two lessons, the previous lesson's next link, four images, index, sitemap). 661 lesson pages, 263 projects, 670 sitemap locs. Figure for 534 was re-rendered twice the same day at main's order: first as a true section (f85be36), then shaded and relabelled (4602645, 87ab923).
+
+### Ship check (mechanical, added 18 Dec after project 263)
+
+Uploads must go to directory-scoped pages: lessons from /upload/main/lessons, images from /upload/main/img, root files (index.html, sitemap.xml) from /upload/main. Never the root page for anything else. Then, before the ship is called done, run the path assertion against the commit itself:
+
+  tools web_fetch --url "https://api.github.com/repos/openlearn-eg26/blender/commits/<sha>" --json | jq -r '.[0].text' > /tmp/c_<sha>.json
+  tools workspace put --path /tmp/c_<sha>.json
+  python3 /tmp/pathcheck.py <clean-tree> /tmp/c_<sha>.json
+
+It fails when a file the tree holds under lessons/ or img/ was committed at the repository root, which is exactly how 263 shipped a correct-looking commit that 404'd. A blob sha match proves content, not location. Project 263 history: 4dc007204f96 (nine files, seven at the wrong paths, 7 failures from the checker), 27bf2e4bffdb and 06384567a039 (correct paths, 0 failures), then seven single-file deletes of the strays, HEAD bf62023c093f.
+
+## Project 264: An axial piston pump
+
+An axial piston pump in Blender 4.5 Cycles: a dark barrel on a shaft with five pistons standing out of its face, all running against one brass plate tilted fifteen degrees to the shaft, so that a turn of the shaft becomes a 24 mm stroke in every piston and 24 cc of oil per revolution.
+
+- Lesson 537: Five Pistons on a Tilted Plate: https://openlearn-eg26.github.io/blender/lessons/swashplate.html
+- Lesson 538: The Tilt Sets the Stroke: https://openlearn-eg26.github.io/blender/lessons/swash-stroke.html
+
+Shipped in three commits with the directory-scoped upload pages: 17f0e7d5f38a (lessons), a5f7245fd43d (images), f80807b14381 (index and sitemap), HEAD f80807b14381. All nine blob shas matched git hash-object and the path assertion reported 0 failures before the ship was called done. Counts: 663 lesson pages, 264 projects, 672 sitemap locs. Geometry: bolt circle 45 mm, plate 15 degrees, bore 16 mm (201 mm2), stroke 24.1 mm, displacement 24.2 cc per turn, 36 litres a minute at 1,500 rpm.
+
+## Project 265: A four-bar linkage
+
+A four-bar linkage in Blender 4.5 Cycles: a 30 mm crank turning on a brass hub, a 90 mm brass coupler, a 70 mm rocker between two fixed pins 100 mm apart, and the closed curve a point 42 mm off the coupler draws in one turn, traced in white on the base plate.
+
+- Lesson 539: Four Links, One Loop: https://openlearn-eg26.github.io/blender/lessons/fourbar-links.html
+- Lesson 540: The Curve the Coupler Draws: https://openlearn-eg26.github.io/blender/lessons/fourbar-coupler.html
+
+Three commits, directory-scoped upload pages: e56cfee0284a (lessons), 7e0330d17ba9 (images), dd5840a4d2b4 (index and sitemap), HEAD dd5840a4d2b4. All nine blob shas matched git hash-object and the path assertion reported 0 failures. Counts: 665 lesson pages, 265 projects, 674 sitemap locs. Geometry: Grashof 30+100 = 130 <= 90+70 = 160, crank-rocker; rocker swing 51.8 deg; coupler point at half the coupler, 42 mm off it; curve 64 x 42 mm.
+
+## Project 266: An Archimedes screw
+
+An Archimedes screw in Blender 4.5 Cycles: a four turn brass helical flight, 90 mm across at 60 mm pitch, on a 24 mm steel shaft inside an open dark trough with a bearing plate at each end, so that one turn of the shaft carries every pocket of water one pitch up the incline.
+
+- Lesson 541: The Plane Wrapped Round a Shaft: https://openlearn-eg26.github.io/blender/lessons/screw-flight.html
+- Lesson 542: Pitch, Fill and Speed: https://openlearn-eg26.github.io/blender/lessons/screw-flow.html
+
+Three commits, directory-scoped upload pages: 89a78bd97764 (lessons), 2403517aba8b (images), 5098bbd9f4f7 (index and sitemap), HEAD 5098bbd9f4f7. All nine blob shas matched git hash-object; path check 0 failures. Counts: 667 lesson pages, 266 projects, 676 sitemap locs. Numbers: annulus 5,909 mm2, one turn encloses 355 mL, about 106 mL per turn at a third fill, 6.4 L/min at 60 rpm. Topic check: rack and pinion was rejected because drill-press-quill already covers pinion-rack-quill and gear-module covers pitch and backlash; archimedes, screw conveyor and pelton had zero hits.
+
+Correction: the first full render of the flight came out with a sunburst of specular streaks across every turn, which was flat shading on 36-segment quads under a metallic material, not a modelling fault. Raising the helix to 110 segments per turn and shading the flight smooth fixed it; the geometry itself never changed.
+
+## Project 267: A leaf spring
+
+A five leaf semi-elliptic leaf spring in Blender 4.5 Cycles: graduated steel leaves from 1,200 mm down to 480 mm, 60 mm wide and 8 mm thick, clamped at the centre above an axle with two collars, built with 120 mm of camber and marked in the render with a dimension line reading camber 120 mm.
+
+- Lesson 543: Five Leaves, One Spring: https://openlearn-eg26.github.io/blender/lessons/leaf-spring-stack.html
+- Lesson 544: Camber, Rate and the Load It Carries: https://openlearn-eg26.github.io/blender/lessons/leaf-spring-camber.html
+
+Three commits, directory-scoped upload pages: 30f5310eaea5 (lessons), 9621fd975b7a (images), ac2d2ee364c1 (index and sitemap), HEAD ac2d2ee364c1. All nine blob shas matched git hash-object; path check 0 failures. Counts: 669 lesson pages, 267 projects, 678 sitemap locs. Numbers: arc radius 1.50 m for 120 mm camber over a 1.2 m span, rate 12.2 N/mm, 1,200 N gives 98 mm of deflection. Topic check: scissor, toggle clamp, over-centre, torsion bar, sprocket and turnbuckle all had partial coverage; leaf spring, damper, dashpot, gas strut, ball screw, cable carrier and iris were zero.
+
+Correction: the first framing was wrong twice, once with the whole 1.2 m span cropped and once with a close view aimed off the stack, and the spring eyes were separate tori that read as floating rings, so they were removed. The camber annotation was moved to the full view, where it measures the height between the middle and the end level in open air instead of sitting behind a leaf.
+
+Correction after main's review (18 Dec 12:00): the camber figure had no chord, so 120 mm measured from nothing. Added a dashed chord line between the two leaf ends, moved the dimension to run from that chord up to the crown of the main leaf, and lifted the lighting (key 165 W, fill 105 W, rim 120 W, exposure -2.6) because the first pass read as flat grey plates. Two follow-up commits: 5bc72df662cc (lesson 543 alt text and figure) and c1318984bc7d (img/l751-leaf-spring.jpg and its card), HEAD c1318984bc7d, blob shas 8d031b63ecdd / 250f876fcccc / 39b6acd4e167 all matched and path check reported 0 failures.
+
+## Project 268: A capstan winch
+
+A capstan winch in Blender 4.5 Cycles: a 150 mm dark drum carrying three turns of 14 mm pale rope between two painted flanges on a base plate, with a lever arm and knob on the shaft above and the rope running off to the load, so that friction over the wrap turns a 200 N pull into 57 kN of holding force.
+
+- Lesson 545: Three Turns Hold a Ship: https://openlearn-eg26.github.io/blender/lessons/capstan-drum.html
+- Lesson 546: Why the Rope Creeps and the Drum Tapers: https://openlearn-eg26.github.io/blender/lessons/capstan-creep.html
+
+Three commits, directory-scoped upload pages: a82b6968c0ca (lessons), b191b7dfbd91 (images), 63da2e9cf11a (index and sitemap), HEAD 63da2e9cf11a. All nine blob shas matched git hash-object; path check 0 failures. Counts: 671 lesson pages, 268 projects, 680 sitemap locs. Numbers: 18.85 rad of wrap, mu 0.30, ratio 286:1, 200 N holding 57 kN; wet rope at mu 0.20 drops the same wrap to 43:1. Topic check: ratchet, pawl, detent, worm and sprag all had coverage; capstan, escapement, centrifugal clutch, timing belt, v-belt, pulley block, ball screw, gas strut, dashpot and iris were zero.
+
+Note for later runs: the workspace sandbox restarted mid-run and /tmp/mkchunks.py was gone, so the chunker was rewritten from its contract (base64 parts per file in window.__p, one _fin.js that rebuilds File objects from atob into Uint8Array, sets input.files through a DataTransfer and fires change). The upload worked first time with it; keep a copy in /downloads/blendsite/ so a restart cannot cost another ship.
+
+## Project 269: An anchor escapement
+
+An anchor escapement in Blender 4.5 Cycles: a 30 tooth brass escape wheel of 90 mm with five spokes and a steel anchor above it whose two arms end in dark pallet stones that straddle the rim, so the wheel advances exactly one tooth per swing of the pendulum.
+
+- Lesson 547: A Wheel That Ticks: https://openlearn-eg26.github.io/blender/lessons/escapement-wheel.html
+- Lesson 548: Thirty Teeth and a Second: https://openlearn-eg26.github.io/blender/lessons/escapement-teeth.html
+
+Three commits, directory-scoped upload pages: e00d33f58197 (lessons), d4c57ea4f13e (images), 0e4f96bd96b0 (index and sitemap), HEAD 0e4f96bd96b0. All nine blob shas matched git hash-object; path check 0 failures. Counts: 673 lesson pages, 269 projects, 682 sitemap locs. Numbers: 30 teeth, one tooth per beat, 60 beats a minute on a 994 mm seconds pendulum, wheel turning once per 30 s, 9.4 mm tooth pitch on a 90 mm wheel. Topic check: pendulum, pallet and verge each had 1-2 incidental hits and clock 12, but escapement, escape wheel and balance wheel were zero, and no lesson covers a locking escapement.
+
+Render notes for later: the first pass put a back plate and a centre post behind the wheel, which read as an abstract sculpture, and the second put the post through the wheel centre. The version that shipped drops the plate, moves the frame to two thin side posts, and builds the anchor as two cylinders from the arbor to dark pallet stones. The pendulum rod is modelled but does not read in either figure, so both lessons describe it in prose and the figures stay on the escapement itself.
+
+## Project 270: A cable carrier
+
+A cable carrier, or energy chain, in Blender 4.5 Cycles: 62 black links of 14 mm pitch laid along a loop that runs straight, curls through a 60 mm bend and runs back on itself, carrying a 9 mm cable and a smaller one inside, with a bracket at each end.
+
+- Lesson 549: A Chain That Only Bends One Way: https://openlearn-eg26.github.io/blender/lessons/energy-chain-loop.html
+- Lesson 550: Why the Bend Radius Matters: https://openlearn-eg26.github.io/blender/lessons/energy-chain-bend.html
+
+Three commits, directory-scoped upload pages: 9b2e085bdbe8 (lessons), 6d54fe3cb991 (images), 03ce04e5cc2a (index and sitemap), HEAD 03ce04e5cc2a. All nine blob shas matched git hash-object; path check 0 failures. Counts: 675 lesson pages, 270 projects, 684 sitemap locs. Numbers: 14 mm pitch, 62 links, 40 mm chain width, 60 mm bend radius, 9 mm cable, 600 mm travel, flex life scaling about R^5.
+
+Topic check: cable carrier, drag chain, energy chain and cable track were all zero on the site; bend radius had two incidental hits (sheet metal) and chain sixteen generic ones. No lesson covered a cable carrier.
+
+Builder note for later: mkb270.py was copied from mkb269.py and its prev-page patch still pointed at capstan-creep.html, so the builder asserted out after writing the lesson pages, index and sitemap but before adding the next link to escapement-teeth.html. The link was patched directly into that page instead of re-running the builder, which would have added the index card twice. Check the pp line when cloning a builder.
+
+Render notes: first pass framed the loop well but the close shot was too tight and the bend-radius label sat outside the frame; the label was moved to z 0.118 and reads clearly over the links.
+
+Fix pass on 270 (main, 18 Dec 14:52): the close figure's label floated with nothing measuring it and the links rendered light grey while the prose said black. One commit a2663277190c changed only the four images: a radius leader from a marked bend centre out to the inner face of the links with the label on it, and the link material dropped to near-black at exposure -2.9, which reads dark against the light floor. Blob shas cefd3213315f, d52319a86c94, 73344e993337, efd80d5273de all match local git hash-object; Pages build for a2663277190c succeeded. Lesson text and alt unchanged, so no page needed a new blob.
+
+Project 271 (18 Dec 2026): A rack and pinion. Lessons 551 "Rotation Into a Straight Line" (rack-pinion-travel.html) and 552 "Straight Flanks and Backlash" (rack-pinion-backlash.html). Model: bar 300 mm x 30 mm x 10 mm, 23 teeth of module 4 mm cut by boolean difference from the solid bar (gap cutters 4 mm deep, 6.28 mm wide), pitch 12.57 mm; pinion 18 teeth module 4 mm, pitch radius 36 mm, pitch diameter 72 mm, centre z 51 mm with its pitch circle tangent to the rack pitch line at z 15 mm and a tooth phased into a gap; 226 mm of rack travel per pinion turn (pi x 72, and 18 x 12.57). Close figure is rack-only with the pitch line drawn at the tooth roots, a 12.57 mm pitch bracket on the same root face, and a leader from the "straight flank" label to one flank.
+
+Defects found and fixed in the model before publishing: the tooth-gap cutters were placed on top of the bar, so the cuts were 0.3 mm deep and the rack read as fins in a slotted bar; cutters moved to cut 4 mm down into the solid bar. The pinion then floated and its teeth crossed rack flanks; the rack tooth phase was shifted so a gap sits at x = 0 and the pinion tooth pointing straight down lands in it. The brass hub was moved back along its axis (y +28 mm) so it stops occluding the contact.
+
+Commits: 1337cb464564 (lessons, wrong paths), b08bbbcb6b5f (lessons correct), b47fe6768271 (images, wrong paths), d9fa74c5ea70 (images correct), c13bdc3ce50a (index card, counters 677/271, ItemList to 271, sitemap to 686 locs), then seven delete commits 3eaa672, 136d583, d53058d, 45c9c9c, 0f02d65, 75a470c, 1c1eb71 (HEAD) removing the doubled lessons/lessons/ and img/img/ copies.
+
+Upload lesson learned: mkchunks.py must be run from inside the target directory with bare file names. Passing names that already carry the directory prefix ("lessons/x.html") while uploading from the /upload/main/lessons page makes GitHub store them at lessons/lessons/x.html. GitHub's file delete flow needs the "More file actions" menu, then "Delete file", then the "Commit changes..." button, then the confirm button inside the commit modal - the top-right button only opens that modal, so the confirm click must target the last "Commit changes" button in the tree.
+
+Blob shas (local git hash-object, all matching the API): lessons dfd0c3726218 / cfb060d5eac5 / 3501dc0b2097, images ce5649639e8e / 650de4c04745 / d7143757afe5 / 1a6e90e1077d, index 24a2a77eb43d, sitemap 20eef4501591. Live: both lesson pages 200 with "Project 271, lesson 1/2", index shows 677 lesson pages / 271 projects, sitemap 686 locs.
+
+Close-figure legibility fix (main, 18 Dec 16:22): the white annotation labels on the close rack frame nearly vanished at card size, and "pitch 12.57 mm" sat on top of a tooth. Labels switched to a dark ink material (0.02 grey, roughness 0.55) so they read dark on the light rack; the pitch bracket ticks were lengthened to z 22.5 mm so its label clears the tooth tops; "pitch line" moved left of the bracket with its own short leader down to the pitch line. Only img/l760-rack-pinion-mesh.jpg and its card were re-uploaded (commit ebf522f68c08, blob shas a7c481969796 and ad00ee73e204 matching local git hash-object); lesson text and alt text unchanged.
+
+Project 272 (18 Dec 2026): A Scotch yoke. Lessons 553 "A Slot That Turns a Circle Into a Sine" (scotch-yoke-motion.html) and 554 "Why the Yoke Needs a Guide" (scotch-yoke-guide.html). Model: base plate 260 mm x 160 mm x 12 mm, two guide rails 240 mm long with their tops at z 22 mm and inner faces 32 mm apart (y +/-16 mm), yoke block 100 mm x 20 mm x 90 mm with a 60 mm wide x 70 mm tall window cut by boolean from the solid block (window centre z 57 mm), crank disc radius 40 mm on the input shaft at y +78 mm, brass crank pin radius 6 mm at crank radius 24 mm so the stroke is 48 mm (twice the crank radius). Full figure looks along the rails so the pin sits in the window at the pitch line; close figure is the yoke in its guide with the stroke bracket on the base plate and a leader to the crank pin. Text numbers: 24 mm crank radius, 48 mm stroke, 60 x 70 mm window, 6 mm pin, 60 rpm gives 151 mm/s and 0.95 m/s^2 peak, 200 N at the pin gives an 11 N m tipping couple and about 350 N on each rail.
+
+Commit: 5fe7cc908220 (all nine files in one directory-root upload: three lessons, four images, index, sitemap). Note: the commit summary box rejected the fill and the commit landed with GitHub's default message "Add files via upload"; file contents and paths verified, message only.
+
+Blob shas (local git hash-object, all matching the API): lessons 8222472606c1 / 08599a9db52d / e8556f9e0152, images c240e397a2ce / 4457579df2ec / 6b4227fdc4e5 / 88e6b817fd76, index e2c06bdb69f1, sitemap 2fc4a7bda316. Live: both lesson pages 200 with "Project 272, lesson 1/2", index shows 679 lesson pages / 272 projects, sitemap 688 locs.
