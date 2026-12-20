@@ -1442,3 +1442,13 @@ Rebuilt the model: the wheel is a 16 mm cutter wheel on the screw's end, the two
 Advance shown two ways rather than by the wheel's position alone: in the press frame the screw and wheel drop, and the cut is a bright kerf ringing the pipe at the wheel's plane, so the groove reads at 700x473. Labels re-placed against the plate: cutting wheel on the wheel's rim, one roller label per roller, a groove label on the new cut line in the press frame, no label on a part that is not visible.
 
 Only the four image files were replaced (l799-touch.jpg, l799-touch-card.jpg, l799-press.jpg, l799-press-card.jpg). Both lesson pages stay live and unchanged; their byte counts were re-checked after the swap.
+
+## Project 298: A roll pin (20 Dec 2026)
+
+Lessons 605 "A Slot, Not a Hole" (lessons/spring-pin-open.html) and 606 "Why It Does Not Fall Out" (lessons/spring-pin-shut.html). Topic checked before writing on 729 slugs: the sitemap has no spring-pin, no snap-ring and no plunger slug, and no part of the site covers a pin that holds by its own spring, so the roll pin was free.
+
+Model: two steel plates 44 by 30 by 6 mm stacked to a 12 mm joint, the upper plate overhanging the lower by 3 mm on x and 1.2 mm on y so the step shows the joint is two plates and not one block, each plate bored 8 mm across. The pin is a 8.4 mm tube 13 mm long cut to a C by a slot box that runs past both ends, so the slot is a gap and not a groove, with a chamfer at each end. Figure A (l800-free.jpg, labels spring pin / slot, open / two plates) has the pin half driven, 4 mm proud, its slot 2.2 mm wide. Figure B (l800-set.jpg, labels slot, shut / pin stands proud / plates) is a closer camera on the same pin driven home, standing 0.8 mm proud, its slot closed to 0.3 mm.
+
+Two framing passes. The first pair put the pin nearly flush with the plate top and used one wide camera for both frames: the set frame read as a small disc, the slot as a hairline and the plate seam was invisible, so the pair taught nothing and would have failed the same check as 297. The fix was to give the driven pin 0.8 mm of stand so its wall and its slot both show above the plate, to step the upper plate so the joint reads as two plates, and to shoot the driven state from a closer camera so the closed slot is large enough to see. The figures now show different things, not two views of one thing.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
