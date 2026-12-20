@@ -1534,3 +1534,17 @@ The lesson arithmetic is derived: pitch radius R sin delta gives 10.73 and 21.47
 Both pre-upload checks applied: each figure shows the mechanism its title names, and every label lands on a part visible in that frame, checked against the 560x330 card crop. One annotation correction: the 63.4 degree arc was first drawn with PIL start and end the wrong way round and came out as a 296 degree circle instead of a 63 degree arc.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
+
+## Project 305: A differential screw (20 Dec 2026)
+
+Lessons 619 "Two Threads on One Screw" (lessons/differential-two-pitches.html) and 620 "The Press Moves by the Difference" (lessons/differential-press-difference.html). Topic checked before writing on 752 slugs, the project headings and the repo lessons list, in hyphenated, unhyphenated, spaced, singular, plural and trade-name forms: the string "differential" appears nowhere in the sitemap, the index or the lessons list, and neither does "two pitch", "fine feed", "screw press", "arbor press", "screw jack", "power screw" or "trapezoidal". The nearest existing projects are a hydraulic shop press (179), a thread insert (244), a compression fitting (292) and an Archimedes screw (266), all different parts with different mechanisms. The topic was free.
+
+Model: a small screw press, 150 mm tall. Base plate, two uprights with a crossbar between them at the top, a boss on the crossbar carrying the fixed nut, a crosshead spanning the gap between the uprights so it cannot turn, a ram and press pad under it, and a brass workpiece on the base. The screw carries a trapezoidal thread of 4 mm pitch and 20 mm major diameter above a collar, and a thread of 2 mm pitch and 14 mm major diameter below it. Both threads are helical trapezoidal ribs swept on a core, root width 0.58 of the pitch and crest 0.28. Nut bores are cut at the thread's major diameter so the crest runs into the nut rather than through its wall.
+
+Frames: A is an orthographic front view of the working zone, framed so the fixed nut and the crosshead are both in shot, with the two pitches dimensioned to scale on the same render: 4 mm between two coarse crests and 2 mm between two fine crests. B is a three-quarter view of the whole press with two motion arrows, one at the screw and one at the press pad.
+
+Annotation positions were taken from Blender's own world_to_camera_view projection rather than estimated, for the perspective frame as well as the orthographic one. Both pre-upload checks applied: each figure shows the mechanism its title names, and every label lands on a part visible in that frame, checked at the 560x330 card crop. One correction: the first pass drew the dimension extension lines away from the thread instead of onto its silhouette, and the bottom label was clipped by the card crop; both were fixed before upload.
+
+Arithmetic, derived and checked: net travel per turn is the coarse pitch minus the fine pitch, 4 minus 2 equals 2 mm; ten turns move the screw 40 mm and the press 20 mm; lead angles are atan(4/(pi*20)) = 3.6 degrees and atan(2/(pi*14)) = 2.6 degrees; the quarter-inch 20 against 28 pair quoted in lesson 619 gives 1.27 minus 0.91, which is 0.36 mm a turn.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
