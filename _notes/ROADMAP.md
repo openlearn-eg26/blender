@@ -1504,3 +1504,17 @@ Two geometry faults before the first usable render. The hole cutter for the shaf
 Both pre-upload checks applied: each figure shows the mechanism its title names, and every label lands on a part visible in that frame, checked against the 560x330 card crop. The 2e dimension and the dashed strap circle are annotations on the same render rather than a second camera, and the strap label tip was moved onto the lit part of the ring after the first pass put it on the backplate.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
+
+## Project 303: A Bourdon tube (20 Dec 2026)
+
+Lessons 615 "Why a Bourdon Tube Straightens" (lessons/bourdon-tube.html) and 616 "Why the Outer Wall Wins" (lessons/bourdon-outer-wall.html). Topic checked before writing on 739 slugs, the project headings and the repo lessons list, in hyphenated, unhyphenated, spaced, singular, plural and trade-name forms: no bourdon, pressure-gauge, capsule, aneroid or dial slug exists. The six slugs carrying "gauge" are bore, feeler, wire and marking gauges, all mechanical comparators or scribes rather than a pressure element, and the five carrying "seat" are woodworking and key seats. The topic was free.
+
+Model: a Bourdon tube as a swept elliptical section, 6 mm radial by 2 mm axial, on a 20 mm arc radius through 240 degrees, which is 83.8 mm of tube, anchored in a socket block at the open end with an inlet, closed at the free end with a tip block, a short link to a pointer on a hub at the arc centre, and a dark dial behind. Both frames come from that one model.
+
+Frame A is the whole movement, with the uncoiled position drawn as a dashed arc: the same 83.8 mm of tube laid on a 21.5 mm radius from the same socket end, which is what the tube does when it opens. Frame B is a close view of the section with a line on the outer surface at 23 mm radius and one on the inner at 17 mm over the same 70 degrees, ticked and labelled with the two arc lengths, 28.1 mm and 20.8 mm, and a 6 mm dimension across the section.
+
+The arithmetic in the lesson text is derived, not estimated: 23 x 1.2217 = 28.1 and 17 x 1.2217 = 20.8 over 70 degrees, and 23 x 4.1888 = 96.3 against 17 x 4.1888 = 71.2 over the full 240 degrees, a ratio of 1.35.
+
+Both pre-upload checks applied: each figure shows the mechanism its title names, and every label lands on a part visible in that frame, checked against the 560x330 card crop. The first pass put the frame B annotation arcs on the frame centre instead of on the arc centre of the model, which left them floating in empty space beside the tube; the arc centre is 20 mm off the camera aim and the arcs were redrawn about it.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
