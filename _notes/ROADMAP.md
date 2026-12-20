@@ -1432,3 +1432,13 @@ Model: a steel pipe 30 mm across with a 2.6 mm wall, a C-frame whose top block c
 This figure took eight framing passes and is the weakest of the recent batch. Three earlier attempts sectioned the pipe on the near side; that showed the wall and the groove but hid the rollers completely under the pipe's remaining shell, which is half the mechanism. Another pass shortened the whole assembly's stack to fit the knob, the block, the wheel, the pipe, the rollers and the yoke in one frame at a 45 mm lens. The version that ships shows the pipe whole, from a low three-quarter, with the bore open at the near end and the rollers visible below. The wheel still reads as a disc behind the pipe's crown rather than as a wheel biting into it, and the roller label sits close to the pipe's lower edge; both are recorded here rather than papered over. The fix for a future pass is a shorter post and a camera further along the pipe's axis, not a tighter lens.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
+
+## Figure pass: project 297 re-shot (20 Dec)
+
+Main rejected the 297 pair on sight: in both frames the wheel sat behind the pipe's crown, nothing touched the pipe, the 1.6 mm advance was invisible, and the "roller" label landed on the frame block. For a lesson called Three Points, One Line, the three points were not in the picture. The second framing failure that week, so the check "does the figure show the mechanism the title names" now runs before upload, not after.
+
+Rebuilt the model: the wheel is a 16 mm cutter wheel on the screw's end, the two rollers sit under the pipe's belly on the yoke, the pipe is whole with its bore open at the near end. Camera moved along the pipe's axis and down toward the pipe's centre line so the wheel's edge meets the crown and both rollers show below the pipe.
+
+Advance shown two ways rather than by the wheel's position alone: in the press frame the screw and wheel drop, and the cut is a bright kerf ringing the pipe at the wheel's plane, so the groove reads at 700x473. Labels re-placed against the plate: cutting wheel on the wheel's rim, one roller label per roller, a groove label on the new cut line in the press frame, no label on a part that is not visible.
+
+Only the four image files were replaced (l799-touch.jpg, l799-touch-card.jpg, l799-press.jpg, l799-press-card.jpg). Both lesson pages stay live and unchanged; their byte counts were re-checked after the swap.
