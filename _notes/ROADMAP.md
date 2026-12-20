@@ -1590,3 +1590,17 @@ Annotation positions came from projecting the actual model points through the ca
 Arithmetic, derived and checked: the rotor's mean circumference is 2 pi times 17.0, 106.8 mm, which is 17.80 mm per lobe over six; the ring's bore at its mean radius of 19.71 mm has a circumference of 123.8 mm, which is 17.69 mm per lobe over seven, so the pitches agree to a tenth of a millimetre. The ratio is 6/7, so the ring turns at 0.857 of the rotor's speed. Measured in the model at the rendered position, the widest gap between the parts is 8.06 mm, the narrowest pocket 2.11 mm, and the closest approach 0.11 mm.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
+
+## Project 309: An iris diaphragm (20 Dec 2026)
+
+Lessons 627 "Eight Blades, One Opening" (lessons/iris-blade-stack.html) and 628 "The Ring That Turns Them All" (lessons/iris-drive-ring.html). Topic checked before writing against the sitemap slugs, the project headings in index.html and the repo lessons list, in hyphenated, unhyphenated, spaced, singular, plural and trade-name forms: "iris", "iris diaphragm", "aperture", "aperture blades", "diaphragm blade", "blade ring" and "drive ring" appear nowhere in any of the three lists. The two "diaphragm" hits on the site are body text about a pump and a clutch spring, not an iris. The topic was free.
+
+Model: eight identical blades, each 0.45 mm thick, stacked 0.12 mm apart. Blade outer edge on a 36 mm radius, pivot pins on a 24 mm circle, drive pins on a 30 mm circle with the ring carrying them at 36 to 50 mm, housing bore 50 mm. The blade's inner edge is a straight line, which is what makes the opening an octagon rather than a circle.
+
+Frames: A is a three-quarter view from above of the iris nearly closed, 18.5 mm across the flats, where the eight overlapping blades and the octagonal opening can both be named. B is the same iris from a lower angle with the blades at 40 degrees, opening 32.8 mm across the flats, which is the frame that shows the drive ring standing on its pins above the stack with each pin in its slot. No cut was needed for either frame.
+
+Annotation positions came from projecting real model points through the camera (aperture centre, blade faces, the octagon edge, the ring face, a pivot pin top and the drive pin tops) rather than from guessing pixels, then checking each tip on the full 700x473 frame and again on the 560x330 card crop. Both pre-upload checks applied: each figure shows the mechanism its title names, and every label lands on a part visible in that frame.
+
+Arithmetic, derived and checked: with the blade's straight edge at 22 mm from the centre in its own frame and the pivot at 24 mm, the aperture flat sits 24 cos t minus 2 mm from the centre, so the opening across the flats is 44 mm at zero blade turn, 32.8 mm at 40 degrees, 18.5 mm at 62 degrees, and zero at 85.2 degrees. Across the corners is 1.082 times that. The pin sits 6.0 mm from the pivot when the blades are open, 7.35 mm at 40 degrees and 9.98 mm at 62 degrees, which is why the slot runs from 5 mm to 11 mm. Ring turn to blade turn is 3.6 to 1 at 62 degrees and 4.4 to 1 at 40 degrees, so the ratio is not constant.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
