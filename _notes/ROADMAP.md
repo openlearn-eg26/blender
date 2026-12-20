@@ -1616,3 +1616,15 @@ Model: 13 teeth, 12.7 mm chain pitch, pitch radius 26.534 mm (pitch diameter 53.
 Arithmetic, derived and checked: pitch = 2 R sin(180/N) = 2 x 26.534 x sin(13.846 deg) = 12.70 mm. Tooth height above the pitch circle = 29.884 - 26.534 = 3.35 mm, less than the 3.96 mm roller diameter, so no tooth covers the top of a roller. Seat clearance = 4.30 - 1.98 = 2.32 mm of radius around the roller centre, 0.34 mm at the roller surface. Chordal action = 1 - cos(180/13) = 2.91 per cent. One turn moves 13 x 12.7 = 165.1 mm of chain; against a 26-tooth wheel the ratio is exactly 2 to 1.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
+
+## Project 311: A cam cleat (20 December 2026)
+
+Lessons: Two Cams and a Rope (lesson 631, lessons/cam-cleat-jaws.html) and The Bite and the Pivot (lesson 632, lessons/cam-cleat-bite.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 16 samples, denoised. Frame one is the whole cleat from a high angle with a 10 mm rope running between the cam faces, labelled cam, rope, pivot, release lever and base. Frame two is a close view of one cam with the rope against its face, labelled pivot, rope, release lever and cam face.
+
+Model: pivots 34 mm apart, each cam an eccentric disc of 11 mm radius whose centre is 3 mm off its pivot (radius 8 mm to 14 mm), cams 8 mm thick, plate 64 x 40 x 8 mm, rope 10 mm diameter, cams turned 63.6 degrees from nose on so the radius at the rope is 12 mm.
+
+Arithmetic, derived and checked: nose to nose the gap is 34 - 2 x 14 = 6 mm, narrower than the 10 mm rope. The radius facing the rope must be 17 - 5 = 12 mm, which on this profile is 63.6 degrees of cam turn; a 12 mm rope needs 11 mm and 82 degrees, so 2 mm of rope costs 18 more degrees. Ten degrees of turn from the contact position pulls the face in 0.53 mm. The nose travels 14 x 1.11 rad = 15.5 mm through the 63.6 degrees. With a 20 degree included angle at the bite the normal force on each face is F / (2 sin 10 deg) = 2.88 F. The release lever is 14 mm against a 12 mm contact, 1.17 to 1.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
