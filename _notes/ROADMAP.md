@@ -1628,3 +1628,15 @@ Model: pivots 34 mm apart, each cam an eccentric disc of 11 mm radius whose cent
 Arithmetic, derived and checked: nose to nose the gap is 34 - 2 x 14 = 6 mm, narrower than the 10 mm rope. The radius facing the rope must be 17 - 5 = 12 mm, which on this profile is 63.6 degrees of cam turn; a 12 mm rope needs 11 mm and 82 degrees, so 2 mm of rope costs 18 more degrees. Ten degrees of turn from the contact position pulls the face in 0.53 mm. The nose travels 14 x 1.11 rad = 15.5 mm through the 63.6 degrees. With a 20 degree included angle at the bite the normal force on each face is F / (2 sin 10 deg) = 2.88 F. The release lever is 14 mm against a 12 mm contact, 1.17 to 1.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
+
+## Project 312: A wire nut (21 December 2026)
+
+Lessons: A Spring in a Cone (lesson 633, lessons/wire-nut-shell.html) and The Coil That Grips (lesson 634, lessons/wire-nut-coil.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the nut standing mouth down with the near half of the shell cut away, labelled shell, spring, wire and mouth. Frame two is a close view of the coils where they close around the conductors, labelled coil, wire, shell and mouth.
+
+Model: shell 22 mm long, 13 mm across the mouth, 6 mm across the closed end, 1.0 mm wall, so a 9.05 degree side slope. Spring of six turns of 1.1 mm wire, coil radius 3.2 mm at the mouth tapering to 1.6 mm at the closed end, coil bore 5.3 mm to 2.1 mm, 2.5 mm pitch over 15 mm of spring. Two 1.6 mm conductors, bundle about 3.5 mm.
+
+Arithmetic, derived and checked: side slope = atan((6.5 - 3.0) / 22) = 9.05 degrees. Coil bore = 2 x (coil radius - 0.55): 5.3 mm at the mouth, 2.1 mm at the closed end. Clearance at the mouth = 5.3 - 3.5 = 1.8 mm. Coil bore equals the bundle about 12 mm in, where the coil radius is 2.26 mm. One turn of the nut draws the wires one pitch, 2.5 mm, and six turns take them the 15 mm length of the spring.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
