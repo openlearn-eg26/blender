@@ -1548,3 +1548,17 @@ Annotation positions were taken from Blender's own world_to_camera_view projecti
 Arithmetic, derived and checked: net travel per turn is the coarse pitch minus the fine pitch, 4 minus 2 equals 2 mm; ten turns move the screw 40 mm and the press 20 mm; lead angles are atan(4/(pi*20)) = 3.6 degrees and atan(2/(pi*14)) = 2.6 degrees; the quarter-inch 20 against 28 pair quoted in lesson 619 gives 1.27 minus 0.91, which is 0.36 mm a turn.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
+
+## Project 306: A labyrinth seal (20 Dec 2026)
+
+Lessons 621 "A Seal With No Contact" (lessons/labyrinth-no-contact.html) and 622 "Each Groove Adds a Corner" (lessons/labyrinth-groove-corner.html). Topic checked before writing against the sitemap slugs, the project headings in index.html and the repo lessons list, in hyphenated, unhyphenated, spaced, singular, plural and trade-name forms: "labyrinth" appears nowhere, and neither does "clearance seal", "non-contact seal", "fin seal", "steam turbine" or "leakage". The site's only seals are a lip seal (project 251) and an O-ring gland (project 299), both contact seals that hold pressure by pressing a material against a face, which is the opposite mechanism. The topic was free.
+
+Model: a shaft 68 mm long on a 26 mm radius body with four fins out to 30.2 mm, 2 mm thick, at 12 mm spacing, inside a stator from 34 mm radius to 42 mm outside. The stator's lands come down to 31.2 mm, 4 mm wide and centred on the fins, with 8 mm grooves between them at 35.5 mm. Radial clearance 1.0 mm. Four fins, four throttlings, five cavities.
+
+Frames: A is a three-quarter cutaway with the stator removed over the near quarter, so the four fins, the four lands over them and the gap can all be seen at once. B is a half section through both stator and rotor, which is the only way to show the groove profile: lands hanging down, grooves between them, fins rising from the shaft, and the 1 mm gap at each tip. The section frame rendered upside down at first because the camera looked exactly along the Y axis and Blender's up hint was degenerate; the aim height also had to account for the model sitting 46 mm above the origin. Both were fixed before labelling.
+
+Annotation positions were taken off the rendered pixels, zooming into each candidate tip before drawing it, then checked on the full 700x473 frame and again on the 560x330 card crop. Both pre-upload checks applied: each figure shows the mechanism its title names, and every label lands on a part visible in that frame.
+
+Arithmetic, derived and checked: groove depth is 35.5 minus 31.2, which is 4.3 mm; land plus groove is 4 plus 8, which is the 12 mm fin spacing; the gap area at one fin is the circumference at the mean radius of 30.7 mm, 192.9 mm, times the 1.0 mm clearance, about 193 square millimetres; one groove holds pi times (35.5 squared minus 31.2 squared) times 8 mm, about 7,200 cubic millimetres, which is 37 times the gap area.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
