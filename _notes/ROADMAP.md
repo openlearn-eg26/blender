@@ -1468,3 +1468,15 @@ One framing pass before upload. A third label in B ("closed joint") pointed at t
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
 
 Figure fix, same project: the "housing" label in figure A was aimed at a shadowed gap between the bore wall and the front block, so its tip landed on nothing at card size. It was re-aimed at the lit front face of the housing block. Only img/l801-open.jpg and img/l801-open-card.jpg were replaced.
+
+## Project 300: A four-bar linkage (20 Dec 2026)
+
+Lessons 609 "The Coupler Carries the Motion" (lessons/fourbar-coupler.html) and 610 "Why the Rocker Cannot Go Round" (lessons/fourbar-limit.html). Topic checked before writing on 733 slugs in every form: no four-bar, fourbar, four bar, coupler, rocker, crank-rocker or linkage-mechanism slug exists. bell-crank is a single pivoted lever, a different mechanism, and splay-linkage is a Blender rigging note, so the four-bar was free.
+
+Model: four flat steel bars with brass pins, in the x-y plane. Fixed frame 60 mm between the pivots, raised on two pedestals so the fixed link reads separately from the bench; crank 20 mm at the left pivot; rocker 30 mm at the right pivot; coupler 55 mm joining the two moving ends. Grashof check before building: shortest plus longest 80 is no bigger than the other two at 85, with the shortest link next to the frame, so the crank turns fully and the rocker swings. The swing comes out at 71.8 to 155.5 degrees, about 84 degrees.
+
+Two states of the same linkage, both frames from the same camera. A (l802-crank.jpg) has the crank at 90 degrees, the rocker mid-swing, labels coupler / crank / rocker / frame, fixed. B (l802-limit.jpg) is the dead point, crank and coupler collinear with the rocker at the end of its swing, labels crank and coupler in line / rocker at its limit. The second frame is the limit position itself rather than a second arbitrary angle, because the limit is what the lesson is about.
+
+Two framing passes. The first camera was too oblique and foreshortened the links into a flat parallelogram with the short crank hidden under the coupler. The fix was a near-perpendicular view, a darker bench, a matte dark frame link against bright moving links, and smaller pins. Both pre-upload checks applied: each figure shows the mechanism its title names, and every label was placed against the 560x330 card crop and checked to land on the part it names.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
