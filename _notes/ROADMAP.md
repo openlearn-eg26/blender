@@ -1454,3 +1454,15 @@ Two framing passes. The first pair put the pin nearly flush with the plate top a
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
 
 Figure fix, same project: Main caught the "plates" label in figure B landing on blank plate surface, because the close crop does not reach the plate's edge. The label was dropped rather than the camera widened; B is a detail of the pin and has no business naming the plates, which figure A already shows with its step. Only img/l800-set.jpg and img/l800-set-card.jpg were replaced. The check that goes with the mechanism one from now on: every label must land on the part it names, and that part must be visible in that frame.
+
+## Project 299: An O-ring gland (20 Dec 2026)
+
+Lessons 607 "The Squeeze Does the Sealing" (lessons/oring-squeeze.html) and 608 "Why the Groove Is Wider Than the Cord" (lessons/oring-width.html). Topic checked before writing on 731 slugs in every form: no o-ring, oring, o ring, torus, squeeze or face-seal slug exists, and gland-seal is a stuffing-box lesson about a packing sheath, a different part and a different mechanism, so the O-ring gland was free.
+
+Model: a steel housing as a half revolve (180 degrees, flat end caps) whose profile carries a real groove: bore 8 mm, outside 20 mm, top face at 10 mm, groove from r 13 to r 16, 2.2 mm deep so its floor is at 7.8 mm. The cover is a second half revolve, 6 mm thick, sitting at 9.55 mm in the open frame and 10.0 mm in the closed one. The O-ring is a brown rubber torus of 1.75 mm section, and it is the same torus in both frames: in A its section is round and centred at 9.55 mm, standing proud of the housing face; in B its section is reshaped into a rectangle with rounded corners that fills the groove's width and depth, with its volume kept rather than scaled down, so the squeeze is what the frame shows.
+
+Both frames are the same section at two states, so the pair cannot drift apart: A is the cord round in the groove with the cover lifted, B is the cord flattened and filling the groove with the cover down. Labels: A cover / O-ring, standing proud / housing; B cover / O-ring, squeezed.
+
+One framing pass before upload. A third label in B ("closed joint") pointed at the bore's cylindrical face rather than at the seam, so it was dropped rather than re-aimed; B is a detail of the squeeze and does not need to name the joint, which the two cut faces already show. Both pre-upload checks applied: the figure shows the mechanism each title names, and every label lands on a part visible in its frame.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
