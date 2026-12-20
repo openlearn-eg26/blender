@@ -1466,3 +1466,5 @@ Both frames are the same section at two states, so the pair cannot drift apart: 
 One framing pass before upload. A third label in B ("closed joint") pointed at the bore's cylindrical face rather than at the seam, so it was dropped rather than re-aimed; B is a detail of the squeeze and does not need to name the joint, which the two cut faces already show. Both pre-upload checks applied: the figure shows the mechanism each title names, and every label lands on a part visible in its frame.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
+
+Figure fix, same project: the "housing" label in figure A was aimed at a shadowed gap between the bore wall and the front block, so its tip landed on nothing at card size. It was re-aimed at the lit front face of the housing block. Only img/l801-open.jpg and img/l801-open-card.jpg were replaced.
