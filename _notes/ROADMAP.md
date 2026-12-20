@@ -1518,3 +1518,19 @@ The arithmetic in the lesson text is derived, not estimated: 23 x 1.2217 = 28.1 
 Both pre-upload checks applied: each figure shows the mechanism its title names, and every label lands on a part visible in that frame, checked against the 560x330 card crop. The first pass put the frame B annotation arcs on the frame centre instead of on the arc centre of the model, which left them floating in empty space beside the tube; the arc centre is 20 mm off the camera aim and the arcs were redrawn about it.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
+
+## Project 304: A bevel gear pair (20 Dec 2026)
+
+Lessons 617 "Why Bevel Gears Meet at a Point" (lessons/bevel-pair.html) and 618 "The Cone Angle Sets the Ratio" (lessons/bevel-cone-angle.html). Topic checked before writing on 741 slugs, the project headings and the repo lessons list, in hyphenated, unhyphenated, spaced, singular, plural and trade-name forms: no bevel-gear, bevel-pair, mitre-gear, crown-wheel, sprocket or cone-drive slug exists. The eight slugs carrying "bevel" are chisel, sliding-bevel, frame and coopered bevels, all woodworking and Blender-modifier uses, and the gear projects already on the site are spur gears (220), a worm gear (254), a planetary set (261) and a rack and pinion (271), none of them a pair on intersecting axes. The topic was free.
+
+Model: a 12-tooth pinion on a vertical axis and a 24-tooth wheel on a horizontal axis, both pitch cones meeting at the origin, cone distance R = 24 mm and face width B = 7 mm, so the half-angles are atan(12/24) = 26.565 and 63.435 degrees and the ratio is exactly 12:24. Teeth are blocks placed along each cone generator at the pitch surface, thick enough to bed into the blank rather than float on it, with the wheel built along +Z and then rotated by Matrix.Rotation(-pi/2,'Y'). The pinion's tooth at zero and the wheel's gap at local 180 degrees both sit on the common generator, so the pair meshes.
+
+Two rounds of geometry before the teeth read: the first teeth were 0.55 of the circular pitch wide and 2.6 mm thick radially, which both interfered in the gap and left a 0.1 mm gap between tooth and blank, so the teeth looked like floating plates. At 0.45 of the pitch and 3.0 mm thick they bed into the blank and clear the mating gap.
+
+Frames: A is a three-quarter view with the pinion, the wheel and the pitch cone apex labelled, the apex being a point in space between the two gears and marked with a cross. B is the view square on to the plane of both shafts, with the pinion axis drawn vertically, the wheel axis horizontally, both pitch cone generators drawn out from the apex, a right angle mark between the axes, and the two half-angles dimensioned 26.6 and 63.4 degrees.
+
+The lesson arithmetic is derived: pitch radius R sin delta gives 10.73 and 21.47 mm, circular pitch 2 pi r / N gives 5.62 mm on both gears, and the ratio 21.47/10.73 is 2.0, the same as 24/12. Face width is held to 7 mm against a 24 mm cone distance, about a third, which is the usual limit.
+
+Both pre-upload checks applied: each figure shows the mechanism its title names, and every label lands on a part visible in that frame, checked against the 560x330 card crop. One annotation correction: the 63.4 degree arc was first drawn with PIL start and end the wrong way round and came out as a 296 degree circle instead of a 63 degree arc.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
