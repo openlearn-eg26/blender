@@ -1640,3 +1640,15 @@ Model: shell 22 mm long, 13 mm across the mouth, 6 mm across the closed end, 1.0
 Arithmetic, derived and checked: side slope = atan((6.5 - 3.0) / 22) = 9.05 degrees. Coil bore = 2 x (coil radius - 0.55): 5.3 mm at the mouth, 2.1 mm at the closed end. Clearance at the mouth = 5.3 - 3.5 = 1.8 mm. Coil bore equals the bundle about 12 mm in, where the coil radius is 2.26 mm. One turn of the nut draws the wires one pitch, 2.5 mm, and six turns take them the 15 mm length of the spring.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
+
+## Project 313: A corkscrew (21 December 2026)
+
+Lessons: The Worm and the Cork (lesson 635, lessons/corkscrew-worm.html) and One Turn, Nine Millimetres (lesson 636, lessons/corkscrew-pitch.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the whole part standing on a cork, the last coil buried, labelled handle, worm and cork. Frame two is a close view of the last turn entering the cork top, labelled worm, last turn and cork.
+
+Model: worm of five turns over 45 mm of helix, 9 mm pitch, wire 2.4 mm thick, coil radius 5.6 mm at the top tapering to 2.2 mm at the point, so a bore of 8.8 mm down to 2.0 mm. Cork 24 mm diameter, 38 mm long. Boss 8 mm across, 6 mm long. Handle bar 10 mm thick, 70 mm end to end.
+
+Arithmetic, derived and checked: pitch = 45 / 5 = 9 mm. Bore = 2 x (coil radius - 1.2): 8.8 mm at the top, 2.0 mm at the point. Coil outside diameter 11.2 mm at the top against a 24 mm cork, under half its width. Turns to cross the 38 mm cork = 38 / 9 = 4.2. Ideal mechanical advantage = 2 x pi x 35 / 9 = 24.4, the hand travelling 220 mm per turn against a 9 mm advance; friction in cork brings the real figure down to a few times the hand force.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
