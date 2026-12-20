@@ -1492,3 +1492,15 @@ One geometry bug before the first usable render: the strip builder mixed millime
 Both pre-upload checks applied: each figure shows the mechanism its title names, and every label lands on a part visible in that frame. Three label tips were re-aimed after the first pass: the high-expansion tip sat above the gold layer, the thin-strip tip above the curve, and the clamp tip beside the block rather than on it.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
+
+## Project 302: An eccentric and its strap (20 Dec 2026)
+
+Lessons 613 "Why an Eccentric Disc Is Off-Centre" (lessons/eccentric-disc.html) and 614 "The Stroke Is Twice the Offset" (lessons/strap-stroke.html). Topic checked before writing on 737 slugs, the project headings and the repo lessons list, in hyphenated, unhyphenated, spaced, singular, plural and trade-name forms: no eccentric, eccentric-strap, strap-stroke, eccentricity or throw slug exists. The four slugs carrying "strap" or "stroke" are apron-straps (a sewing machine), steambox-strap (a steam box band), pole-lathe-stroke and swash-stroke (a pole lathe treadle and a swashplate tilt), all different parts and different mechanisms. Project 255 is a cam and roller follower and project 265 a four-bar linkage, both different parts. The topic was free.
+
+Model: a shaft 16 mm across and 44 mm long, an eccentric disc 28 mm outside and 20 mm wide bored for it with the outside turned about an axis 5 mm away, and a strap ring 14.3 mm to 18 mm radius wrapped round the disc, all standing on a bench cylinder and shot square on in an orthographic front view. Frame A shows the offset with e marked between the shaft axis and the disc centre; frame B shows the strap at one end of its travel with a dashed circle at the other end and 2e marked between the two strap centres.
+
+Two geometry faults before the first usable render. The hole cutter for the shaft was still rotated about X, so the bore ran horizontally through the disc instead of along the axis, and the drill-point cone was inverted; both were rebuilt vertical, and the bore opened to 10 mm against an 8 mm shank so the shaft reads as a circle inside the disc rather than a sliver. The mode B placement then applied the offset along X instead of Z, which put the strap through the shaft; with the offset on Z the strap clears and the two positions read as the two ends of a stroke.
+
+Both pre-upload checks applied: each figure shows the mechanism its title names, and every label lands on a part visible in that frame, checked against the 560x330 card crop. The 2e dimension and the dashed strap circle are annotations on the same render rather than a second camera, and the strap label tip was moved onto the lit part of the ring after the first pass put it on the backplate.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
