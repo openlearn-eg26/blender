@@ -1604,3 +1604,15 @@ Annotation positions came from projecting real model points through the camera (
 Arithmetic, derived and checked: with the blade's straight edge at 22 mm from the centre in its own frame and the pivot at 24 mm, the aperture flat sits 24 cos t minus 2 mm from the centre, so the opening across the flats is 44 mm at zero blade turn, 32.8 mm at 40 degrees, 18.5 mm at 62 degrees, and zero at 85.2 degrees. Across the corners is 1.082 times that. The pin sits 6.0 mm from the pivot when the blades are open, 7.35 mm at 40 degrees and 9.98 mm at 62 degrees, which is why the slot runs from 5 mm to 11 mm. Ring turn to blade turn is 3.6 to 1 at 62 degrees and 4.4 to 1 at 40 degrees, so the ratio is not constant.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
+
+## Project 310: A chain sprocket (20 December 2026)
+
+Lessons: Thirteen Teeth (lesson 629, lessons/sprocket-tooth-form.html) and The Roller in Its Seat (lesson 630, lessons/chain-roller-seat.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 16 samples, denoised. Frame one is the sprocket alone from a high angle with labels bore, hub, body and tooth tip. Frame two is the same sprocket from a lower angle with a short roller chain laid on the rim, labelled roller, chain plate and tooth, with bare seats left visible on the unwrapped side.
+
+Model: 13 teeth, 12.7 mm chain pitch, pitch radius 26.534 mm (pitch diameter 53.07 mm), tip radius 29.884 mm, seat radius 4.30 mm for a 3.96 mm roller, 6.5 mm plate thickness, 22 mm bore, hub to 15.5 mm radius. Rollers in the chain frame are 3.96 mm diameter and 6.6 mm long, with two link plates per roller at plus and minus 3.4 mm.
+
+Arithmetic, derived and checked: pitch = 2 R sin(180/N) = 2 x 26.534 x sin(13.846 deg) = 12.70 mm. Tooth height above the pitch circle = 29.884 - 26.534 = 3.35 mm, less than the 3.96 mm roller diameter, so no tooth covers the top of a roller. Seat clearance = 4.30 - 1.98 = 2.32 mm of radius around the roller centre, 0.34 mm at the roller surface. Chordal action = 1 - cos(180/13) = 2.91 per cent. One turn moves 13 x 12.7 = 165.1 mm of chain; against a 26-tooth wheel the ratio is exactly 2 to 1.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
