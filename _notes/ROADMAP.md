@@ -1480,3 +1480,15 @@ Three geometry corrections before the framing read at all. The hole cutter had b
 Both pre-upload checks applied: each figure shows the mechanism its title names, and every label lands on a part visible in that frame, checked at the 560 x 330 index card. The "screw head" label sat above the card crop on the first pass and was moved down.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
+
+## Project 301: A bimetallic strip (20 Dec 2026)
+
+Lessons 611 "Why a Bimetallic Strip Bends" (lessons/bimetal-bend.html) and 612 "Why a Thin Strip Bends Farther" (lessons/bimetal-thickness.html). Topic checked before writing on 735 slugs, the project headings and the repo lessons list, in hyphenated, unhyphenated, spaced, singular, plural and trade-name forms: no bimetal, bi-metal, thermal-expansion, thermostat or differential-expansion slug exists. wallplug-expand is a plug swelling in a hole and solder-copper-heat is heat flow into a joint, both different parts and different mechanisms. The topic was free.
+
+Model: a dark clamp block holding two bimetallic strips, each built as two annular sectors sharing an interface radius, low-expansion steel inside and high-expansion brass outside, 12 mm wide and 50 mm long along the arc. Curvature comes from the equal-layer formula, 1.5 x delta-alpha x delta-T / thickness, with delta-alpha 18e-6 per K and a 150 K rise: a 0.3 mm strip gives a 74.1 mm radius and a 1.2 mm strip a 296.3 mm radius, so both figures are drawn at the curvature the arithmetic gives rather than an eyeballed one. Frame A is a close section of the thin strip, 13 mm across, where the two 0.15 mm layers and the gentle arc are both visible. Frame B is the wide view, 70 mm across, showing the same thin strip against the 1.2 mm strip clamped beside it, both at the same temperature. Labels: A low-expansion alloy / high-expansion alloy / bonded face; B 1.2 mm strip / 0.3 mm strip / clamp.
+
+One geometry bug before the first usable render: the strip builder mixed millimetres and metres when converting the clamp height to the arc centre, so the thick strip sat 30 metres up and never appeared in frame. Fixed by converting both terms together. Layer materials were then darkened and the brass saturated, because the first pair read as two pale bands of the same colour.
+
+Both pre-upload checks applied: each figure shows the mechanism its title names, and every label lands on a part visible in that frame. Three label tips were re-aimed after the first pass: the high-expansion tip sat above the gold layer, the thin-strip tip above the curve, and the clamp tip beside the block rather than on it.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md. Pages build and live verification recorded with the ship report.
