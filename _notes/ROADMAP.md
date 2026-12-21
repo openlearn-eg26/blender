@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 324 projects, 783 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 325 projects, 785 lesson pages.
 
 ## How a project ships
 
@@ -1782,5 +1782,17 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: dome head an 18 mm UV sphere squashed to 45 percent with a 9 mm rim cylinder; square neck 6 x 8 x 8 mm; shank 8 mm diameter, 22 mm long. Board 20 x 70 x 70 mm with an 8.6 mm bore and an 8.3 x 8.3 x 6 mm pocket, half cut away for the section. Nut a six-sided 7 mm cylinder 6.5 mm thick, washer 17 mm across and 1.6 mm thick.
 
 Arithmetic, derived and checked: neck corner radius = 8 x root 2 / 2 = 5.66 mm, so 1.66 mm proud of the 4 mm shank. 20 N m at 5.7 mm is 3.5 kN over four faces of 48 mm2, or 18 MPa on the timber against about 30 MPa capacity. Preload at 20 N m on M8 = 20 / (0.2 x 0.008) = 12.5 kN. Washer area = pi/4 (17^2 - 8.6^2) = 169 mm2, so 74 MPa; a 24 mm washer gives 394 mm2 and 32 MPa.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 325: A pair of jam nuts (21 December 2026)
+
+Lessons: Why Two Jam Nuts Hold (lesson 659, lessons/jam-nut-pair.html) and Torque and Preload in a Jam Nut Pair (lesson 660, lessons/jam-nut-torque.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the pair on a horizontal stud, labelled stud, jam nut (thin) and full nut. Frame two stands the stud upright through a square bracket plate, labelled full nut, jam nut and bracket plate.
+
+Model: stud 8 mm diameter, 60 mm long, hex nuts 13 mm across flats with a 7 mm bore. Jam nut 4 mm thick at x = 5.5 on the horizontal frame; full nut 6.5 mm thick at x = 12. Bracket plate 40 x 40 x 6 mm with a 9 mm bore, pair seated on the top face.
+
+Arithmetic, derived and checked: pitch 1.25 mm, so one turn moves a nut 1.25 mm. Engagement = 4 / 1.25 = 3.2 turns for the jam nut and 6.5 / 1.25 = 5.2 for the full nut, 10.5 mm or 8.4 turns for the pair. Preload F = T / (K d) with K = 0.2: 12 / (0.2 x 0.008) = 7.5 kN at 12 N m and 20 / (0.2 x 0.008) = 12.5 kN at 20 N m. Torque split 40/60 gives about 8 and 20 N m. M8 8.8 proof load = 640 x 36.6 = 23.4 kN, so 12.5 kN is 53 percent of proof and 18.75 kN at 30 N m is 80 percent. Plate hole clearance = 9 - 8 = 1 mm on the diameter.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
