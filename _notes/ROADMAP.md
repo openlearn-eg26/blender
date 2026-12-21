@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 322 projects, 779 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 323 projects, 781 lesson pages.
 
 ## How a project ships
 
@@ -1758,5 +1758,17 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: hub 20 mm across, 14 mm tall, bore 8.4 mm for M8, edges bevelled 0.8 mm. Two wings 12 x 5 x 13 mm with centres 15.5 mm out along X, so 43 mm tip to tip. Plate 64 x 64 x 8 mm with an 8.4 mm hole; stud 8 mm diameter, 44 mm long.
 
 Arithmetic, derived and checked: lever arm 21.5 mm against a spanner's 7.5 mm at the hex, so 2.9 times. A 20 N pinch on each wing is 2 x 20 x 0.0215 = 0.86 N m. On an M8 x 1.25 thread, 2 pi T / p = 4300 N ideal, about 1.35 kN at seventy percent friction loss. Stud core 6.8 mm is 36 mm2, so 1350 / 36 = 37 MPa.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 323: A barrel bolt (21 December 2026)
+
+Lessons: A Tube, a Slot and a Knob (lesson 655, lessons/barrel-bolt-tube.html) and The Barrel Drops Into the Keeper (lesson 656, lessons/barrel-bolt-keeper.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the bolt body alone, laid along X, labelled knob, slot and barrel. Frame two pushes the barrel through a keeper plate, labelled keeper plate, bore and barrel.
+
+Model: tube 16 mm outside diameter, 60 mm long, bore 10.3 mm, ends bevelled 0.7 mm; slot cut with a 44 x 5 x 10 mm box on top, 5.5 mm deep, both ends closed. Barrel 10 mm diameter, 84 mm long, with a 9 mm knob 16 mm long through the slot. Keeper plate 6 x 34 x 40 mm with a 10.6 mm bore.
+
+Arithmetic, derived and checked: throw = slot length minus knob diameter = 44 - 9 = 35 mm. Bore clearance = 10.3 - 10 = 0.3 mm on the diameter, 0.15 mm per side. Wall under the slot floor = 2.5 - (-5.15) = 7.65 mm. Engagement past a 6 mm keeper = 24 - 6 = 18 mm. Bearing area = 10 x 6 = 60 mm2, so a 300 N push is 5 MPa. Barrel section = pi x 5^2 = 78.5 mm2, at 150 MPa shear strength about 11.8 kN, so 300 N is 2.5 percent.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
