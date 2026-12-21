@@ -1688,3 +1688,15 @@ Model: ring wire 1.4 mm diameter, hole 5.0 mm, outside 7.8 mm, free gap 4.0 mm, 
 Arithmetic, derived and checked: the head is 6.0 - 5.0 = 1.0 mm wider than the ring hole, so the ring must open 1.0 mm across, needing pi x 1.0 = 3.14 mm more circumference; the 4.0 mm gap closes to 0.86 mm and the wire does not have to stretch. Ring centre-line circumference = 2 x pi x 3.2 = 20.1 mm, less the 4.0 mm gap = 16.1 mm of metal, so a stretch would be 3.14 / 16.1 = 19.5 per cent, which is why the gap is doing the work. Ring overhang on the lip = (7.8 - 6.2) / 2 = 0.8 mm each side. Opened ring outside = 7.8 + 1.0 = 8.8 mm against a 9.0 mm bore, so 0.1 mm clearance each side.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
+
+## Project 317: A ball screw (21 December 2026)
+
+Lessons: Balls in a Helical Channel (lesson 643, lessons/ball-screw-groove.html) and The Balls Come Back (lesson 644, lessons/ball-screw-return.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one shows the shaft with the nut lifted off: the coiled ridge, the channel between its turns and the balls in it, labelled screw, ball and groove. Frame two is the nut cut through in place, showing the balls inside the channel and the return tube on the outside carrying four balls back, labelled nut, tube, ball and screw.
+
+Model: shaft radius 11.0 mm, ridge a 1.4 mm wire coil at centre-line radius 11.6 mm, lead 5.0 mm, eight turns, ball diameter 3.5 mm, nut bore 13.6 mm, nut outside 18.0 mm, return tube bore radius 2.6 mm at 20.2 mm from the axis.
+
+Arithmetic, derived and checked: channel width between turns = lead - ridge diameter = 5.0 - 1.4 = 3.6 mm, against a 3.5 mm ball, so 0.1 mm of clearance and the ball touches both flanks. Ridge crest at 11.6 + 0.7 = 12.3 mm against a 13.6 mm bore, so 1.3 mm of clearance. Ball outer face at 11.6 + 1.75 = 13.35 mm, which is 0.25 mm inside the bore. Nut length = 8 x 5.0 = 40 mm. Channel centre-line length per turn = 2 x pi x 11.6 = 72.9 mm, about twenty balls a turn at 3.6 mm spacing, so roughly a hundred and sixty in the circuit; the model shows eight in the channel and four in the tube, spaced for legibility.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
