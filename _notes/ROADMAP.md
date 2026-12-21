@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 331 projects, 797 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 332 projects, 799 lesson pages.
 
 ## How a project ships
 
@@ -1830,6 +1830,18 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 mm long reaching 21 mm across the points, each tilted 13 degrees. Plate 32 x 32 x 8 mm, hex head 16 mm across flats and 6.4 mm tall, shaft 10 mm.
 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 332: A lip seal (22 December 2026)
+
+Lessons: Why a Lip Seal Holds Oil (lesson 673, lessons/oil-seal-lip.html) and Speed, Heat and the Groove (lesson 674, lessons/oil-seal-speed.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is a 30 mm shaft with the seal on it, labelled shaft 30 mm, sealing lip and steel case. Frame two is the seal alone tilted to look into its bore, labelled sealing lip, bore for the shaft and steel case.
+
+Model: seal built from a steel case ring 40 mm outside diameter, 7 mm wide, 1.2 mm wall; a rubber body ring from 15.6 to 18.8 mm radius, 5.4 mm deep; a lip cone from 15.6 to 14.8 mm radius at the oil side; a dust lip cone at the air side; a 0.65 mm garter spring torus at 16.2 mm radius. Shaft 30 mm diameter.
+
+Arithmetic, derived and checked: lip inside diameter 29.7 mm on a 30 mm shaft is 0.3 mm radial interference. Contact band 0.2 mm wide round a 94.2 mm circumference is 18.8 mm2; 8 N of spring and lip load gives 8/18.8 = 0.43 MPa. Surface speed at 1500 rpm is pi x 0.030 x 25 = 2.36 m/s; friction 0.3 x 8 = 2.4 N; power 2.4 x 2.36 = 5.7 W; 5.7 W over 18.8 mm2 is 0.30 MW/m2. At 3000 rpm the same seal runs at 4.7 m/s.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
 
