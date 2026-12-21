@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 325 projects, 785 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 326 projects, 787 lesson pages.
 
 ## How a project ships
 
@@ -1794,5 +1794,17 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: stud 8 mm diameter, 60 mm long, hex nuts 13 mm across flats with a 7 mm bore. Jam nut 4 mm thick at x = 5.5 on the horizontal frame; full nut 6.5 mm thick at x = 12. Bracket plate 40 x 40 x 6 mm with a 9 mm bore, pair seated on the top face.
 
 Arithmetic, derived and checked: pitch 1.25 mm, so one turn moves a nut 1.25 mm. Engagement = 4 / 1.25 = 3.2 turns for the jam nut and 6.5 / 1.25 = 5.2 for the full nut, 10.5 mm or 8.4 turns for the pair. Preload F = T / (K d) with K = 0.2: 12 / (0.2 x 0.008) = 7.5 kN at 12 N m and 20 / (0.2 x 0.008) = 12.5 kN at 20 N m. Torque split 40/60 gives about 8 and 20 N m. M8 8.8 proof load = 640 x 36.6 = 23.4 kN, so 12.5 kN is 53 percent of proof and 18.75 kN at 30 N m is 80 percent. Plate hole clearance = 9 - 8 = 1 mm on the diameter.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 326: A rivet nut (21 December 2026)
+
+Lessons: The Sleeve That Collapses (lesson 661, lessons/rivet-nut-collapse.html) and Setting Force and Grip Range (lesson 662, lessons/rivet-nut-setting.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the rivet nut alone with half its barrel cut away, labelled flange, M6 bore and sleeve. Frame two sets it in a 2 mm aluminium sheet in section, flange below and the collapsed bulge on the top face, labelled bulge, flange and sheet.
+
+Model: flange 16 mm diameter and 1.5 mm thick; barrel 9.5 mm outside diameter and 6.5 mm long; bore 5 mm, tapped M6. Sheet 42 x 42 x 2 mm with a 9.6 mm hole; the bulge is a cone from 7.2 mm down to 4.75 mm radius over 2.5 mm under the top face.
+
+Arithmetic, derived and checked: sleeve wall = (9.5 - 5) / 2 = 2.25 mm. Sleeve cross-section = pi/4 x (9.5^2 - 5^2) = 51.3 mm2. Setting force at 15 Nm with K = 0.2 on an M6 mandrel: F = 15 / (0.2 x 0.006) = 12.5 kN, giving 12.5 kN / 51.3 mm2 = 244 MPa, at the yield of mild steel. Flange bearing ring = pi/4 x (16^2 - 9.6^2) = 128.7 mm2. Bulge bearing ring from 9.6 to 14 mm = 81.5 mm2, so half the pull, 6.25 kN, gives 77 MPa in 5052 aluminium (yield about 190 MPa). Grip = 6.5 mm barrel less 2 mm sheet = 4.5 mm of metal to roll. Pull-out shear = pi x 9.6 x 2 = 60.3 mm2 at 150 MPa = 9 kN.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
