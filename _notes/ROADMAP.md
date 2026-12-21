@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 318 projects, 771 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 319 projects, 773 lesson pages.
 
 ## How a project ships
 
@@ -1712,3 +1712,15 @@ Model: shaft diameter 20.0 mm, length 90 mm, keyway 6.0 mm wide, 3.5 mm deep, 30
 Arithmetic, derived and checked: 20 N m on a 10 mm radius needs 20 / 0.010 = 2000 N at the surface. Shear area of the key 6.0 x 30 = 180 mm2, so 2000 / 180 = 11 MPa. Metal left under the keyway 20 - 3.5 = 16.5 mm.
 
 Upload: one commit from the root /upload/main page is not used here; the project went in as a single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 319: A V-belt pulley (21 December 2026)
+
+Lessons: A Groove That Grips (lesson 647, lessons/sheave-groove.html) and The Belt in the Groove (lesson 648, lessons/sheave-belt.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the pulley with its front half cut away so the V groove reads in profile, labelled groove, rim and bore. Frame two is the same pulley with the belt seated in the groove and the same cut, labelled belt, groove and sheave. Both parts were built as surfaces of revolution spun from a profile rather than with booleans.
+
+Model: pulley outside diameter 120 mm, width 30 mm, bore 20 mm, groove 38 degrees included and 12 mm deep, so the groove opens 8.26 mm wide at the rim and its bottom sits at 48 mm from the centre. Belt section 10 mm across the top and 10 mm thick, standing about 1 mm proud of the rim.
+
+Arithmetic, derived and checked: half the groove angle is 19 degrees, so 1 / sin 19 = 3.1, and a 0.4 friction coefficient acts as 0.4 x 3.1 = 1.23. With 180 degrees of wrap the tension ratio is e^(1.23 x pi) = about 47 against e^(0.4 x pi) = 3.5 for a flat belt. Two pulleys of 120 and 60 mm run at 2:1.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
