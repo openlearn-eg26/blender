@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 319 projects, 773 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 320 projects, 775 lesson pages.
 
 ## How a project ships
 
@@ -1722,5 +1722,17 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: pulley outside diameter 120 mm, width 30 mm, bore 20 mm, groove 38 degrees included and 12 mm deep, so the groove opens 8.26 mm wide at the rim and its bottom sits at 48 mm from the centre. Belt section 10 mm across the top and 10 mm thick, standing about 1 mm proud of the rim.
 
 Arithmetic, derived and checked: half the groove angle is 19 degrees, so 1 / sin 19 = 3.1, and a 0.4 friction coefficient acts as 0.4 x 3.1 = 1.23. With 180 degrees of wrap the tension ratio is e^(1.23 x pi) = about 47 against e^(0.4 x pi) = 3.5 for a flat belt. Two pulleys of 120 and 60 mm run at 2:1.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 320: A ratchet and pawl (21 December 2026)
+
+Lessons: Teeth That Only Turn One Way (lesson 649, lessons/ratchet-wheel.html) and The Pawl Follows the Teeth (lesson 650, lessons/ratchet-pawl.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the wheel seen from above with the pawl standing away from the rim, labelled tooth, wheel and pawl. Frame two brings the pawl down to the rim on its pin, labelled pawl, tooth and wheel. The teeth were built as twelve small prisms around a cylinder rather than cut into one mesh, because a boolean on a hand-built toothed outline failed to stay manifold.
+
+Model: wheel 72 mm across the tips, 52 mm at the roots, 10 mm thick, bore 16 mm, twelve teeth at 30 degrees pitch. Each tooth has a slow face rising 10 mm over about 3 mm of travel (roughly 17 degrees from the radius) and a steep face back to the root. Pawl 40 x 8 x 10 mm on a 10 mm pin, its tip standing in a tooth root.
+
+Arithmetic, derived and checked: one click is one tooth, 360 / 12 = 30 degrees. A 30 N m torque at the 36 mm tip radius is 30 / 0.036 = 833 N on the pawl. Pawl tip face 8 x 10 = 80 mm2, so about 10 MPa of bearing stress; the same 833 N in shear across the 10 mm pin.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
