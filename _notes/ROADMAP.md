@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 321 projects, 777 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 322 projects, 779 lesson pages.
 
 ## How a project ships
 
@@ -1746,5 +1746,17 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: knob 30 mm across, 18 mm tall, 1 mm chamfer on both edges in three segments; twenty-four ridges 1.8 mm wide, 0.6 mm proud and 17.8 mm tall at a 15 degree pitch. Bore 16.05 mm on a 16 mm shaft. M5 set screw 7 mm long in a 5 mm hole through the 6.975 mm wall, with a hex socket in its top.
 
 Arithmetic, derived and checked: pitch = pi x 30 / 24 = 3.93 mm, so the land between ridges is 3.93 - 1.8 = 2.13 mm. Wall = 15 - 8.025 = 6.975 mm. Clearance = 16.05 - 16 = 0.05 mm on the diameter, 0.025 mm per side. Thread engagement is 6.975 mm at M5, about 1.4 times the diameter.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 322: A wing nut (21 December 2026)
+
+Lessons: Wings Instead of a Spanner (lesson 653, lessons/wing-nut-wings.html) and The Wing Nut Pulls the Plate Down (lesson 654, lessons/wing-nut-clamp.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the wing nut on its own, labelled wing, hub and bore. Frame two sets it on an M8 stud through a square plate, labelled stud, wing nut and plate.
+
+Model: hub 20 mm across, 14 mm tall, bore 8.4 mm for M8, edges bevelled 0.8 mm. Two wings 12 x 5 x 13 mm with centres 15.5 mm out along X, so 43 mm tip to tip. Plate 64 x 64 x 8 mm with an 8.4 mm hole; stud 8 mm diameter, 44 mm long.
+
+Arithmetic, derived and checked: lever arm 21.5 mm against a spanner's 7.5 mm at the hex, so 2.9 times. A 20 N pinch on each wing is 2 x 20 x 0.0215 = 0.86 N m. On an M8 x 1.25 thread, 2 pi T / p = 4300 N ideal, about 1.35 kN at seventy percent friction loss. Stud core 6.8 mm is 36 mm2, so 1350 / 36 = 37 MPa.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
