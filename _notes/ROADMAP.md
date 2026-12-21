@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 323 projects, 781 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 324 projects, 783 lesson pages.
 
 ## How a project ships
 
@@ -1770,5 +1770,17 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: tube 16 mm outside diameter, 60 mm long, bore 10.3 mm, ends bevelled 0.7 mm; slot cut with a 44 x 5 x 10 mm box on top, 5.5 mm deep, both ends closed. Barrel 10 mm diameter, 84 mm long, with a 9 mm knob 16 mm long through the slot. Keeper plate 6 x 34 x 40 mm with a 10.6 mm bore.
 
 Arithmetic, derived and checked: throw = slot length minus knob diameter = 44 - 9 = 35 mm. Bore clearance = 10.3 - 10 = 0.3 mm on the diameter, 0.15 mm per side. Wall under the slot floor = 2.5 - (-5.15) = 7.65 mm. Engagement past a 6 mm keeper = 24 - 6 = 18 mm. Bearing area = 10 x 6 = 60 mm2, so a 300 N push is 5 MPa. Barrel section = pi x 5^2 = 78.5 mm2, at 150 MPa shear strength about 11.8 kN, so 300 N is 2.5 percent.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 324: A carriage bolt (21 December 2026)
+
+Lessons: The Square Under the Dome (lesson 657, lessons/carriage-bolt-head.html) and The Neck Bites the Board (lesson 658, lessons/carriage-bolt-board.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the bolt alone, labelled dome head, square neck and shank. Frame two shows it through a board cut away in section, labelled dome head, square neck and nut and washer.
+
+Model: dome head an 18 mm UV sphere squashed to 45 percent with a 9 mm rim cylinder; square neck 6 x 8 x 8 mm; shank 8 mm diameter, 22 mm long. Board 20 x 70 x 70 mm with an 8.6 mm bore and an 8.3 x 8.3 x 6 mm pocket, half cut away for the section. Nut a six-sided 7 mm cylinder 6.5 mm thick, washer 17 mm across and 1.6 mm thick.
+
+Arithmetic, derived and checked: neck corner radius = 8 x root 2 / 2 = 5.66 mm, so 1.66 mm proud of the 4 mm shank. 20 N m at 5.7 mm is 3.5 kN over four faces of 48 mm2, or 18 MPa on the timber against about 30 MPa capacity. Preload at 20 N m on M8 = 20 / (0.2 x 0.008) = 12.5 kN. Washer area = pi/4 (17^2 - 8.6^2) = 169 mm2, so 74 MPa; a 24 mm washer gives 394 mm2 and 32 MPa.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
