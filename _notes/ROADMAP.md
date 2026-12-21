@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 262 projects, 659 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 318 projects, 771 lesson pages.
 
 ## How a project ships
 
@@ -1700,3 +1700,15 @@ Model: shaft radius 11.0 mm, ridge a 1.4 mm wire coil at centre-line radius 11.6
 Arithmetic, derived and checked: channel width between turns = lead - ridge diameter = 5.0 - 1.4 = 3.6 mm, against a 3.5 mm ball, so 0.1 mm of clearance and the ball touches both flanks. Ridge crest at 11.6 + 0.7 = 12.3 mm against a 13.6 mm bore, so 1.3 mm of clearance. Ball outer face at 11.6 + 1.75 = 13.35 mm, which is 0.25 mm inside the bore. Nut length = 8 x 5.0 = 40 mm. Channel centre-line length per turn = 2 x pi x 11.6 = 72.9 mm, about twenty balls a turn at 3.6 mm spacing, so roughly a hundred and sixty in the circuit; the model shows eight in the channel and four in the tube, spaced for legibility.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
+
+## Project 318: A key and keyway (21 December 2026)
+
+Lessons: A Slot in the Shaft (lesson 645, lessons/keyway-slot.html) and The Key Takes the Torque (lesson 646, lessons/keyway-key.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one shows the shaft with its keyway milled along the top and the key standing above the slot, labelled shaft, keyway and key. Frame two is the hub in place with its front half cut away, showing the key in the shaft slot and in the hub slot, labelled hub, key and shaft.
+
+Model: shaft diameter 20.0 mm, length 90 mm, keyway 6.0 mm wide, 3.5 mm deep, 30 mm long, ends left round at 3.0 mm radius by the cutter. Key 6.0 x 6.0 x 30 mm, 3.5 mm in the shaft and 2.5 mm in the hub. Hub 32 mm outside, bore 20 mm, 30 mm long.
+
+Arithmetic, derived and checked: 20 N m on a 10 mm radius needs 20 / 0.010 = 2000 N at the surface. Shear area of the key 6.0 x 30 = 180 mm2, so 2000 / 180 = 11 MPa. Metal left under the keyway 20 - 3.5 = 16.5 mm.
+
+Upload: one commit from the root /upload/main page is not used here; the project went in as a single git commit with the two pages, four images, index.html, sitemap.xml and this file.
