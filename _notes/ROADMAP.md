@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 326 projects, 787 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 327 projects, 789 lesson pages.
 
 ## How a project ships
 
@@ -1806,5 +1806,17 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: flange 16 mm diameter and 1.5 mm thick; barrel 9.5 mm outside diameter and 6.5 mm long; bore 5 mm, tapped M6. Sheet 42 x 42 x 2 mm with a 9.6 mm hole; the bulge is a cone from 7.2 mm down to 4.75 mm radius over 2.5 mm under the top face.
 
 Arithmetic, derived and checked: sleeve wall = (9.5 - 5) / 2 = 2.25 mm. Sleeve cross-section = pi/4 x (9.5^2 - 5^2) = 51.3 mm2. Setting force at 15 Nm with K = 0.2 on an M6 mandrel: F = 15 / (0.2 x 0.006) = 12.5 kN, giving 12.5 kN / 51.3 mm2 = 244 MPa, at the yield of mild steel. Flange bearing ring = pi/4 x (16^2 - 9.6^2) = 128.7 mm2. Bulge bearing ring from 9.6 to 14 mm = 81.5 mm2, so half the pull, 6.25 kN, gives 77 MPa in 5052 aluminium (yield about 190 MPa). Grip = 6.5 mm barrel less 2 mm sheet = 4.5 mm of metal to roll. Pull-out shear = pi x 9.6 x 2 = 60.3 mm2 at 150 MPa = 9 kN.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 327: A castle nut (21 December 2026)
+
+Lessons: Why a Castle Nut Has Slots (lesson 663, lessons/castle-nut-slots.html) and Fitting the Split Pin (lesson 664, lessons/castle-nut-pin.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the nut alone seen from above, six slots cut across the top face, labelled slot, M10 thread and across flats 17 mm. Frame two is the nut on a bolt through a steel plate with a split pin through a slot and its legs bent down, labelled split pin, bolt and plate.
+
+Model: nut 17 mm across flats (9.81 mm circumradius) and 12 mm tall, M10 bore 5 mm radius, six slots 4 mm wide by 4.2 mm deep at 60 degree spacing. Bolt 10 mm shaft with a 3 mm cross-hole at 15 mm above the plate face, plate 46 x 46 x 8 mm with an 11 mm bore, pin 3 mm diameter with 7 mm legs bent 30 degrees.
+
+Arithmetic, derived and checked: six slots and a through pin give 12 locking positions, 360/12 = 30 degrees apart. Pitch 1.5 mm, so one position is 1.5/12 = 0.125 mm of axial travel and the worst correction is half of that, 0.0625 mm, 4 per cent of a turn. Preload at 45 Nm with K = 0.2 on M10: 45/(0.2 x 0.010) = 22.5 kN; stress area 58 mm2 gives 388 MPa, 61 per cent of the 640 MPa proof stress. Pin shear at 20 Nm over a 7 mm radius: 20/0.007 = 2.9 kN in double shear over 2 x 7.07 = 14.1 mm2 = 203 MPa against 600 MPa for pin wire. Remaining thread above the slots = 12 - 4 = 8 mm, about five turns.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
