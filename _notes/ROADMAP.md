@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 330 projects, 795 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 331 projects, 797 lesson pages.
 
 ## How a project ships
 
@@ -1830,6 +1830,18 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 mm long reaching 21 mm across the points, each tilted 13 degrees. Plate 32 x 32 x 8 mm, hex head 16 mm across flats and 6.4 mm tall, shaft 10 mm.
 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 331: A quick link (22 December 2026)
+
+Lessons: The Nut Is the Gate (lesson 671, lessons/quick-link-joint.html) and What the Rating Means (lesson 672, lessons/quick-link-rating.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the link open with the sleeve nut standing beside it and the threaded end exposed, labelled sleeve nut set aside, threaded end and threaded joint. Frame two is the link closed with the nut seated at the bottom of the pear, labelled pear body, sleeve nut seated and no thread showing.
+
+Model: pear centreline built as a NURBS curve through 13 points, 8 mm rod (4 mm bevel), 55 mm tall and 34 mm wide, the two ends coaxial at the bottom with an 18 mm gap; thread a 1.6 mm pitch helix of 0.7 mm bevel on the lower end; sleeve nut 18 mm outside diameter, 26 mm long, 9 mm thread.
+
+Arithmetic, derived and checked: 8 mm link rated 0.75 t = 7.4 kN, proof 2x = 14.8 kN, breaking 4x = 29.6 kN. Rod section pi x 4^2 = 50.3 mm2, so 7400/50.3 = 147 MPa at working load, 294 at proof and 588 at breaking, above mild steel yield, hence forged alloy steel. Thread stress area 54 mm2 gives 7400/54 = 137 MPa and 274 at proof. Nut wall pi/4 x (18^2 - 9^2) = 191 mm2 gives 39 MPa. Full engagement at a 1.6 mm pitch needs about one diameter, 9 mm, which the 26 mm nut has once seated.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
 
