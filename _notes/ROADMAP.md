@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 327 projects, 789 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 328 projects, 791 lesson pages.
 
 ## How a project ships
 
@@ -1818,5 +1818,17 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: nut 17 mm across flats (9.81 mm circumradius) and 12 mm tall, M10 bore 5 mm radius, six slots 4 mm wide by 4.2 mm deep at 60 degree spacing. Bolt 10 mm shaft with a 3 mm cross-hole at 15 mm above the plate face, plate 46 x 46 x 8 mm with an 11 mm bore, pin 3 mm diameter with 7 mm legs bent 30 degrees.
 
 Arithmetic, derived and checked: six slots and a through pin give 12 locking positions, 360/12 = 30 degrees apart. Pitch 1.5 mm, so one position is 1.5/12 = 0.125 mm of axial travel and the worst correction is half of that, 0.0625 mm, 4 per cent of a turn. Preload at 45 Nm with K = 0.2 on M10: 45/(0.2 x 0.010) = 22.5 kN; stress area 58 mm2 gives 388 MPa, 61 per cent of the 640 MPa proof stress. Pin shear at 20 Nm over a 7 mm radius: 20/0.007 = 2.9 kN in double shear over 2 x 7.07 = 14.1 mm2 = 203 MPa against 600 MPa for pin wire. Remaining thread above the slots = 12 - 4 = 8 mm, about five turns.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 328: A star washer (21 December 2026)
+
+Lessons: Why a Star Washer Has Teeth (lesson 665, lessons/star-washer-teeth.html) and Tooth Pressure and Embedment (lesson 666, lessons/star-washer-grip.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the washer alone at an angle, twelve teeth bent out of the disc, labelled tooth, bore 10.5 mm and 0.8 mm thick. Frame two is the washer under a hex bolt head on a steel plate, the bent teeth visible around the head, labelled bolt head, tooth and plate.
+
+Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 mm long reaching 21 mm across the points, each tilted 13 degrees. Plate 32 x 32 x 8 mm, hex head 16 mm across flats and 6.4 mm tall, shaft 10 mm.
+
+Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
