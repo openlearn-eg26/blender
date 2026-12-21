@@ -1664,3 +1664,15 @@ Model: bore 22 mm, wall 2 mm, tube 220 mm, rod 8 mm, piston 16 mm thick, stroke 
 Arithmetic, derived and checked: rod area = pi x 4^2 = 50.3 mm2, force = 6.0 MPa x 50.3 mm2 = 302 N. Bore area = pi x 11^2 = 380.1 mm2, force on the bore would be 2281 N, and 2281 / 302 = 7.56 = (11/4)^2. Gas volume = 380.1 mm2 x 220 mm = 83.6 mL; rod volume over the stroke = 50.3 mm2 x 180 mm = 9.05 mL, 10.8 per cent of the volume, so pressure rises to 6.0 x 83.6 / 74.6 = 6.72 MPa and force to 338 N, a rise of about 12 per cent.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
+
+## Project 315: A zipper (21 December 2026)
+
+Lessons: Two Rows of Hooks (lesson 639, lessons/zipper-teeth.html) and The Slider Is a Wedge (lesson 640, lessons/zipper-slider.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one looks down on the whole zip: two rows of teeth on their tapes, meshed on one side of the slider and split on the other, labelled teeth, pull, slider and tape. Frame two is close on the slider: teeth apart entering its channel on the right, meshed leaving on the left, labelled meshed, slider, apart and channel. The slider is modelled open at the top so the channel can be seen.
+
+Model: pitch 3.0 mm, tooth 2.3 mm long, 1.5 mm thick, reaching 2.25 mm across the centre line, rows offset half a pitch (1.5 mm); tape 12 mm wide, 0.7 mm thick; slider 20 mm long, 11 mm wide, walls 1.9 mm thick, channel inner width 7.3 mm at the back and 4.5 mm at the front.
+
+Arithmetic, derived and checked: half pitch = 3.0 / 2 = 1.5 mm. Wall closure each side = (7.3 - 4.5) / 2 = 1.4 mm over 20 mm, so atan(1.4 / 20) = 4.0 degrees per wall. A tooth reaches 2.25 mm past the centre line while the opposite tape edge is 2.6 mm out, so the hook sits behind the opposite tooth with 0.35 mm to spare.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
