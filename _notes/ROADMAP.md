@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 329 projects, 793 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 330 projects, 795 lesson pages.
 
 ## How a project ships
 
@@ -1830,6 +1830,18 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 mm long reaching 21 mm across the points, each tilted 13 degrees. Plate 32 x 32 x 8 mm, hex head 16 mm across flats and 6.4 mm tall, shaft 10 mm.
 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 330: An eye bolt (21 December 2026)
+
+Lessons: Why an Eye Bolt Has a Collar (lesson 669, lessons/eye-bolt-collar.html) and Angles, Pins and Rating (lesson 670, lessons/eye-bolt-angle.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the eye bolt standing on its threaded end, labelled eye, collar and M12 thread, 2 mm pitch. Frame two is the same bolt through a 46 x 46 x 10 mm plate with a nut underneath and a 9 mm pin through the eye, labelled pin through the eye, collar and nut under the plate.
+
+Model: shank 6 mm radius, 46 mm long, threaded 24 mm at a 2 mm pitch built as a helix with a 1.0 mm bevel; collar 18 mm diameter, 3 mm thick at the top of the shank; eye a torus of 11 mm major and 4 mm minor radius, so 22 mm bore and an 8 mm section, centred 60 mm above the base; plate 46 x 46 x 10 mm with a 12.5 mm bore; nut 20.8 mm across flats, 10 mm thick; pin 9 mm diameter, 54 mm long, through the eye.
+
+Arithmetic, derived and checked: rated load in the plane of the eye 0.4 t = 3.9 kN. M12 stress area 84.3 mm2, so 3900/84.3 = 46 MPa in the shank, about a tenth of grade 8.8 yield, so the shank is not what limits the bolt. Out-of-plane rating falls to about 70 per cent at 45 degrees and 25 per cent at 90. Pin rule 0.9 x eye bore = 20 mm; bearing area with a 20 mm pin over the 8 mm eye width is 160 mm2, so 3900/160 = 24 MPa. Thread 24 mm at 2 mm pitch is 12 turns, about two diameters, which is the full-strength engagement in steel.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
 
