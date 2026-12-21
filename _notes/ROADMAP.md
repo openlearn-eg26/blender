@@ -1652,3 +1652,15 @@ Model: worm of five turns over 45 mm of helix, 9 mm pitch, wire 2.4 mm thick, co
 Arithmetic, derived and checked: pitch = 45 / 5 = 9 mm. Bore = 2 x (coil radius - 1.2): 8.8 mm at the top, 2.0 mm at the point. Coil outside diameter 11.2 mm at the top against a 24 mm cork, under half its width. Turns to cross the 38 mm cork = 38 / 9 = 4.2. Ideal mechanical advantage = 2 x pi x 35 / 9 = 24.4, the hand travelling 220 mm per turn against a 9 mm advance; friction in cork brings the real figure down to a few times the hand force.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
+
+## Project 314: A gas strut (21 December 2026)
+
+Lessons: The Force on the Rod (lesson 637, lessons/gas-strut-force.html) and The Seal and the Oil (lesson 638, lessons/gas-strut-seal.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised, both a lengthwise cutaway. Frame one is the piston end: tube wall, the piston with the rod through it, oil pooled at the closed end, labelled rod, piston, tube wall and oil. Frame two is the top: the rod from its eye ring down into the seal at the tube end, labelled eye, rod, seal and tube wall.
+
+Model: bore 22 mm, wall 2 mm, tube 220 mm, rod 8 mm, piston 16 mm thick, stroke 180 mm, charge 60 bar (6.0 MPa), gas volume 83.6 mL, rod volume over the stroke 9.05 mL.
+
+Arithmetic, derived and checked: rod area = pi x 4^2 = 50.3 mm2, force = 6.0 MPa x 50.3 mm2 = 302 N. Bore area = pi x 11^2 = 380.1 mm2, force on the bore would be 2281 N, and 2281 / 302 = 7.56 = (11/4)^2. Gas volume = 380.1 mm2 x 220 mm = 83.6 mL; rod volume over the stroke = 50.3 mm2 x 180 mm = 9.05 mL, 10.8 per cent of the volume, so pressure rises to 6.0 x 83.6 / 74.6 = 6.72 MPa and force to 338 N, a rise of about 12 per cent.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
