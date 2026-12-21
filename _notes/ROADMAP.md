@@ -1676,3 +1676,15 @@ Model: pitch 3.0 mm, tooth 2.3 mm long, 1.5 mm thick, reaching 2.25 mm across th
 Arithmetic, derived and checked: half pitch = 3.0 / 2 = 1.5 mm. Wall closure each side = (7.3 - 4.5) / 2 = 1.4 mm over 20 mm, so atan(1.4 / 20) = 4.0 degrees per wall. A tooth reaches 2.25 mm past the centre line while the opposite tape edge is 2.6 mm out, so the hook sits behind the opposite tooth with 0.35 mm to spare.
 
 Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
+
+## Project 316: A press stud (21 December 2026)
+
+Lessons: A Ring With a Gap (lesson 641, lessons/press-stud-ring.html) and The Lip Takes the Pull (lesson 642, lessons/press-stud-lip.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one shows the parts apart on the bench: the split spring ring lying flat, and the stud standing beside it, labelled ring, hole, gap and head. Frame two is a frontal half-section through the socket with the stud in place, showing the lip, the ring resting on it and the head above, labelled head, ring, socket and lip.
+
+Model: ring wire 1.4 mm diameter, hole 5.0 mm, outside 7.8 mm, free gap 4.0 mm, centre-line radius 3.2 mm; stud head 6.0 mm across, waist 5.0 mm, post 4.6 mm, base 9.0 mm; socket shell 11.0 mm outside, bore 9.0 mm, wall 1.0 mm, mouth lip opening 6.2 mm.
+
+Arithmetic, derived and checked: the head is 6.0 - 5.0 = 1.0 mm wider than the ring hole, so the ring must open 1.0 mm across, needing pi x 1.0 = 3.14 mm more circumference; the 4.0 mm gap closes to 0.86 mm and the wire does not have to stretch. Ring centre-line circumference = 2 x pi x 3.2 = 20.1 mm, less the 4.0 mm gap = 16.1 mm of metal, so a stretch would be 3.14 / 16.1 = 19.5 per cent, which is why the gap is doing the work. Ring overhang on the lip = (7.8 - 6.2) / 2 = 0.8 mm each side. Opened ring outside = 7.8 + 1.0 = 8.8 mm against a 9.0 mm bore, so 0.1 mm clearance each side.
+
+Upload: one commit from the root /upload/main page with prefixed names, ten files including _notes/ROADMAP.md, waiting until all ten file names are listed before the commit summary is filled. Pages build and live verification recorded with the ship report.
