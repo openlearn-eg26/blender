@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 328 projects, 791 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 329 projects, 793 lesson pages.
 
 ## How a project ships
 
@@ -1830,5 +1830,17 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 mm long reaching 21 mm across the points, each tilted 13 degrees. Plate 32 x 32 x 8 mm, hex head 16 mm across flats and 6.4 mm tall, shaft 10 mm.
 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 329: A split washer (21 December 2026)
+
+Lessons: Why a Split Washer Is a Spring (lesson 667, lessons/split-washer-spring.html) and What It Can and Cannot Do (lesson 668, lessons/split-washer-limit.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is a single split ring built as a helical curve swept with a 0.9 mm bevel, the ends offset, labelled gap 3 mm and 1.8 mm wire. Frame two puts two rings side by side, the free one with its ends offset and the flattened one level, labelled free: ends offset and flattened under the bolt.
+
+Model: ring 16.4 mm mean diameter, 1.8 mm square section, 14 degree gap, 1.2 mm helical rise, built as a 72 point helix curve with a bevel depth of 0.9 mm and converted to mesh.
+
+Arithmetic, derived and checked: curved beam treated as a cantilever, I = 1.8^4/12 = 0.875 mm4, L = 29 mm, E = 200 GPa, delta = 1.2 mm: F = 3 x 200000 x 0.875 x 1.2 / 29^3 = 26 N. Against an M10 preload of 22.5 kN that is 0.1 per cent. End contact a millimetre long by a few hundredths wide carries tens of MPa, which marks aluminium and does nothing to hardened steel.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
