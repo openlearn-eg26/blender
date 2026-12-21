@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 320 projects, 775 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 321 projects, 777 lesson pages.
 
 ## How a project ships
 
@@ -1734,5 +1734,17 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: wheel 72 mm across the tips, 52 mm at the roots, 10 mm thick, bore 16 mm, twelve teeth at 30 degrees pitch. Each tooth has a slow face rising 10 mm over about 3 mm of travel (roughly 17 degrees from the radius) and a steep face back to the root. Pawl 40 x 8 x 10 mm on a 10 mm pin, its tip standing in a tooth root.
 
 Arithmetic, derived and checked: one click is one tooth, 360 / 12 = 30 degrees. A 30 N m torque at the 36 mm tip radius is 30 / 0.036 = 833 N on the pawl. Pawl tip face 8 x 10 = 80 mm2, so about 10 MPa of bearing stress; the same 833 N in shear across the 10 mm pin.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 321: A knurled knob and set screw (21 December 2026)
+
+Lessons: Ridges a Hand Can Grip (lesson 651, lessons/knurl-ridges.html) and The Knob Locked on Its Shaft (lesson 652, lessons/knurl-set-screw.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the knurled knob standing on its face, labelled ridge, chamfer and knob. Frame two puts the knob on a 16 mm shaft with the M5 set screw in its radial hole, labelled set screw, shaft and knob. The ridges were built as twenty-four boxes joined to the body rather than a boolean or a displacement, because a boolean across a joined knurl left the ridge islands behind.
+
+Model: knob 30 mm across, 18 mm tall, 1 mm chamfer on both edges in three segments; twenty-four ridges 1.8 mm wide, 0.6 mm proud and 17.8 mm tall at a 15 degree pitch. Bore 16.05 mm on a 16 mm shaft. M5 set screw 7 mm long in a 5 mm hole through the 6.975 mm wall, with a hex socket in its top.
+
+Arithmetic, derived and checked: pitch = pi x 30 / 24 = 3.93 mm, so the land between ridges is 3.93 - 1.8 = 2.13 mm. Wall = 15 - 8.025 = 6.975 mm. Clearance = 16.05 - 16 = 0.05 mm on the diameter, 0.025 mm per side. Thread engagement is 6.975 mm at M5, about 1.4 times the diameter.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
