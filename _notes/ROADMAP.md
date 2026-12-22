@@ -22,6 +22,7 @@ What each project taught, in ship order. Generated from the site index and kept 
 - Project 260: the first upload dropped the directory paths and put seven files at the root; they were re-uploaded from the img/ and lessons/ pages and the stray root copies deleted in their own commits. Lesson 530's velocity formula was rewritten with an explicit times sign so it cannot be misread.
 - Project 261: a three-quarter view could not show gear teeth meshing; a plan view from directly above could, so lesson 532 uses the top view and lesson 531 keeps the three-quarter view that shows the carrier.
 - Project 262: sprags modelled as plain pins rather than figure-of-eight cams; the lesson says so rather than pretending otherwise. A 7 degree tilt barely reads at 800 px, so the close view leans on the prose for the angle.
+- Project 343: mobile project anchors use a 140px scroll margin to keep section headings below the sticky navigation.
 
 ## Project 1: The plant pot
 
