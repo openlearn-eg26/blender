@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 338 projects, 811 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 339 projects, 813 lesson pages.
 
 ## How a project ships
 
@@ -1830,6 +1830,18 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 mm long reaching 21 mm across the points, each tilted 13 degrees. Plate 32 x 32 x 8 mm, hex head 16 mm across flats and 6.4 mm tall, shaft 10 mm.
 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 339: A gib head key (22 December 2026)
+
+Lessons: Wedging a Hub Onto a Shaft (lesson 687, lessons/gib-head-key.html) and The Force a Taper Key Makes (lesson 688, lessons/key-taper-force.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the whole joint three-quarter on, labelled gib head, key 12 x 8, keyseat 5 mm, hub and shaft. Frame two is a close view of the head where the key enters the hub, labelled gib head, key, hub keyway and shaft 40 mm.
+
+Model: shaft 40 mm diameter, 300 long, with a keyseat 12 wide and 5 deep cut 115 long; hub 80 mm outside, 40 mm bore, 50 long, with a keyway 12 wide and 3.3 deep; gib head key 80 long, 12 wide, 8 tall at the head end and 7.2 at the nose, a 0.8 mm taper over the 80 mm length, driven so its bottom sits on the 5 mm keyseat floor; gib head a 24 x 12 x 30 block overlapping the thick end.
+
+Arithmetic, derived and checked: taper 0.8/80 = 1:100, angle atan(0.01) = 0.57 degrees against a friction angle of atan(0.15) = 8.5, so self-locking. Radial clamp from a 5 kN blow: 5,000/(0.01+0.15) = 31 kN. Bearing on the key top 80 x 12 = 960 mm2, so 32 MPa. Hub hoop stress, Lame at the bore: 32 x (40^2+20^2)/(40^2-20^2) = 53 MPa. Service shear on the key at 300 N m: 300/0.02 = 15 kN over 960 mm2 = 15.6 MPa. Section modulus pi x 40^3/32 = 6,283 mm3; keyseat removes 12 x 5 x 35^2/(2 x 40) = 919 mm3, leaving 5,364, so 17 per cent more bending stress.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
 
