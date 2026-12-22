@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 332 projects, 799 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 333 projects, 801 lesson pages.
 
 ## How a project ships
 
@@ -1830,6 +1830,18 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 mm long reaching 21 mm across the points, each tilted 13 degrees. Plate 32 x 32 x 8 mm, hex head 16 mm across flats and 6.4 mm tall, shaft 10 mm.
 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 333: A gudgeon pin (22 December 2026)
+
+Lessons: Why a Gudgeon Pin Floats (lesson 675, lessons/gudgeon-pin-float.html) and Load, Clearance and the Circlip (lesson 676, lessons/gudgeon-pin-load.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is a 75 mm piston with two ring grooves at the crown, the pin boss on the left and the hollow gudgeon pin pushed out through it, labelled ring grooves, pin boss, hollow pin 20 mm, connecting rod and piston. Frame two is the pin alone seen 58 degrees off its axis, labelled circlip groove, oil hole, 12 mm bore and 20 x 70 mm.
+
+Model: piston 75 mm outside diameter, 52 mm tall, 4 mm skirt wall and an 8 mm crown, ring grooves 1.6 mm wide and 2 mm deep at 45.5 and 49 mm from the base; pin bosses 32 mm diameter, 15.5 mm long, bored 20 mm on an axis 30 mm up from the skirt; connecting rod with 31 mm small end, 20 mm wide, bronze bush bored 20.2 mm; gudgeon pin 20 x 70 mm with a 12 mm bore, 1.4 mm circlip grooves 2 mm from each end and a 5 mm oil hole; circlip 22.8 mm outside diameter in a 17 mm bore.
+
+Arithmetic, derived and checked: bore area pi/4 x 75^2 = 4418 mm2; 60 bar is 6 MPa, so 4418 x 6 = 26.5 kN. Bearing 20 x 40 = 800 mm2, so 26500/800 = 33 MPa. Solid pin pi/4 x 20^2 x 70 = 22.0 cm3 = 172 g; bored to 12 mm, pi/4 x (400-144) x 70 = 14.1 cm3 = 110 g, so 62 g saved. Rod swing asin(37.5/130) = 16.8 degrees each way, 33.6 in all; 62.8 mm circumference x 33.6/360 = 5.9 mm per revolution, 50 revolutions a second at 3000 rpm, so 0.29 m/s. Thermal growth 20 x 11.5e-6 x 120 = 0.028 mm in steel and 20 x 23e-6 x 120 = 0.055 mm in aluminium, so a 0.008 mm cold clearance opens to 0.035 mm.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
 
