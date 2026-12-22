@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 334 projects, 803 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 335 projects, 805 lesson pages.
 
 ## How a project ships
 
@@ -1830,6 +1830,18 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 mm long reaching 21 mm across the points, each tilted 13 degrees. Plate 32 x 32 x 8 mm, hex head 16 mm across flats and 6.4 mm tall, shaft 10 mm.
 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 335: A stuffing box (22 December 2026)
+
+Lessons: How a Stuffing Box Seals a Shaft (lesson 679, lessons/stuffing-box-packing.html) and Setting the Gland: Friction, Heat and the Drip (lesson 680, lessons/gland-friction-drip.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is a 30 mm shaft through a 46 mm stuffing box with the four packing rings drawn apart, the gland follower over them, two studs and nuts and the bolted flange, labelled housing, packing rings, gland follower, studs and nuts and shaft. Frame two is one packing ring alone, seen 15 degrees off its axis, labelled square-section ring, diagonal cut and 15 mm bore.
+
+Model: shaft 30 mm diameter; housing 60 x 80 x 80 mm with a 46 mm bore and a 110 mm flange 12 mm thick; four packing rings 46 mm outside, 30 mm inside, 8 mm wide, spaced 3 mm apart along the shaft to show the stack; gland follower 52 mm outside, 12 mm long, bored 30.8 mm; two studs 8 mm diameter at 62 mm centres with 16 mm nuts; the ring alone is the same 46/30 x 8 section cut through at 45 degrees.
+
+Arithmetic, derived and checked: bore = 30 + 2 x 8 = 46 mm. Mean ring diameter = (30 + 46)/2 = 38 mm, so developed length pi x 38 = 119.4 mm; the 45 degree cut gives 8 x sqrt 2 = 11.3 mm of face. Ring section pi/4 x (46^2 - 30^2) = 955 mm2; 1.4 MPa on it = 1.34 kN, shared by two M8 studs at 670 N each, 670/36.6 = 18 MPa. Shaft contact pi x 30 x 32 = 3016 mm2, so 1.4 MPa gives 4.2 kN normal force; at mu 0.12 that is 507 N, 507 x 0.015 = 7.6 N m, and at 1500 rpm (157 rad/s) 1.2 kW. Carrying 1.2 kW away as water at 2.4 MJ/kg needs 0.5 g/s, 30 ml a minute.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
 
