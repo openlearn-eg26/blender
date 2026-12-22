@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 351 projects, 837 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 352 projects, 839 lesson pages.
 
 ## How a project ships
 
@@ -2110,5 +2110,20 @@ Lessons: Inside a Float-Operated Fill Valve (lesson 711, lessons/float-valve-par
 Renders: Blender 4.5.18 LTS Cycles, 800x540, 14 samples with denoising; exported 700x473 lesson images and 560x330 cards. One image shows a simplified cutaway tank with float ball, lever, pivot and plunger/seat. The second compares a low/open refill state with a target-level/shutoff state. The level marks are illustrative, not measurements.
 
 Model: one direct-acting ball-float and lever example. Other float valves use different float and shutoff arrangements, including servo/pilot designs. The project does not give installation or repair advice.
+
+Upload: one commit with two lessons, four images, index.html, sitemap.xml and this roadmap.
+
+
+## Project 352: A gasoline port fuel injector (22 December 2026)
+
+Lessons: Inside a Port Fuel Injector (lesson 713, lessons/port-fuel-injector.html) and The Solenoid Opens the Fuel Valve (lesson 714, lessons/injector-solenoid-cycle.html). Both pages carry a labeled 700x473 render under the h1 and a written alt.
+
+Renders: Blender 4.5.17 LTS Cycles, 800x540, 14 samples with denoising; exported to 700x473 lesson images and 560x330 cards. The first is a simplified cutaway showing the coil, spring, moving valve, seat, nozzle and intake-port position. The second compares power-off and energized states. The spray cue is illustrative, not a measured pattern.
+
+Model: a generic port fuel injector with a conventional solenoid and spring return. PFI sprays upstream of an intake valve; direct injection is not shown. Injector details, tip geometry and spray targeting vary by product and engine. No dimensions, fitment, pressure, pulse duration or repair advice are claimed.
+
+Topic check: searched the index, sitemap, roadmap and lesson files for fuel injectors, port injection and direct injection. No earlier injector project was found. The rear derailleur project already teaches a spring-loaded pulley taking up drive-chain slack, so a belt tensioner was rejected as too close.
+
+Sources: <a href="https://www.bosch-mobility.com/en/solutions/powertrain/gasoline/gasoline-port-fuel-injection/">Bosch PFI system overview</a>; <a href="https://www.bosch-mobility.com/en/solutions/valves/fuel-injector-manifold/">Bosch PFI product page</a>; <a href="https://www.aftermarket.astemo.com/en/automotive/techcare/assets/docs/inj-astemo.pdf">Astemo technical overview</a>; <a href="https://www.phinia.com/docs/phinialibraries/central-document-hub/delphi-port-fuel-injector-multec-3-5-pfi.pdf?sfvrsn=cfb6f7a9_2">PHINIA/Delphi PFI product sheet</a>; <a href="https://www.epj-conferences.org/articles/epjconf/pdf/2013/06/epjconf_efm2013_01116.pdf">open-access 2013 study of one multi-hole PFI injector</a>; <a href="https://cecas.clemson.edu/cvel/auto/AuE835_Projects_2011/Balakrishnan_project.html">Clemson automotive-engineering lab schematic</a>. Additional background and claim limits are in the private research notes.
 
 Upload: one commit with two lessons, four images, index.html, sitemap.xml and this roadmap.
