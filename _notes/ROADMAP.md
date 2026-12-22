@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 336 projects, 807 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 337 projects, 809 lesson pages.
 
 ## How a project ships
 
@@ -1830,6 +1830,18 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 mm long reaching 21 mm across the points, each tilted 13 degrees. Plate 32 x 32 x 8 mm, hex head 16 mm across flats and 6.4 mm tall, shaft 10 mm.
 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 337: A bellows coupling (22 December 2026)
+
+Lessons: Drive Without Backlash (lesson 683, lessons/bellows-coupling.html) and Wind-up, Misalignment and Fatigue (lesson 684, lessons/bellows-windup.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the coupling in place between two shafts, labelled shaft, hub, bellows and clamp screw. Frame two is the bellows alone, labelled convolution, 0.6 mm wall and 20 mm bore. The bellows is a revolved sine profile, radius 20 plus 4 cos(2 pi x / 8) over 60 mm, solidified to 0.6 mm.
+
+Model: shafts 20 mm diameter; hubs 52 mm outside, 18 long, with 6 mm clamp screws; bellows 60 long, 40 mm across the crests, 32 across the roots, wall 0.6 mm, eight convolutions at an 8 mm pitch.
+
+Arithmetic, derived and checked: thin-tube shear denominator 2 pi r^2 t = 2 pi x 400 x 0.6 = 1,508 mm3, so 100 MPa gives 150 N m and the 60 N m rating is 40 per cent of that. Polar second moment 2 pi r^3 t = 2 pi x 8000 x 0.6 = 30,159 mm4; k = 79,000 x 30,159 / 60 = 39.7e6 N mm/rad, 39,700 N m/rad. Wind-up at 60 N m = 0.0015 rad = 0.087 degrees. Thermal difference 300 x (23 - 12)e-6 x 40 = 0.13 mm, taken at 40 N/mm as 5.2 to 5.6 N. Lateral 0.2 mm at 8 N/mm = 1.6 N.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
 
