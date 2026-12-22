@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 345 projects, 825 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 346 projects, 827 lesson pages.
 
 ## How a project ships
 
@@ -1834,6 +1834,18 @@ Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 346: A shell-and-tube heat exchanger (22 December 2026)
+
+Lessons: Inside a Shell-and-Tube Heat Exchanger (lesson 701, lessons/shell-tube-components.html) and Baffles Steer Shell-Side Flow (lesson 702, lessons/shell-tube-baffles.html). Both pages include an original Blender render at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles, 18 samples, denoised; labels added after rendering. Frame one shows a simplified open-front shell, straight tube bundle, tube sheets and separate shell-side and tube-side nozzles. Frame two adds segmental baffles with alternating windows and qualitative flow cues. The illustration is not dimensioned and does not depict a specific product.
+
+Model and teaching point: The shell encloses tubes. One fluid moves through the tubes while another passes around them inside the shell, separated by the tube walls. Baffles support the tubes and guide shell-side fluid. The overall flow arrangement can be cocurrent, countercurrent or crossflow depending on the design; the shown shell-side zigzag is not a claim of pure countercurrent flow.
+
+Sources: Basics of Shell & Tube Heat Exchangers (https://www.heatexchange.org/wp-content/uploads/2025/04/FINAL_Tech_Sheet_133_BasicsofShellTubeHeatExchangers-f217490d.pdf); TEMA Table N-2 and Figure N-2 (https://support.tema.org/images/TEMA_TableN-2AndFigureN-2.pdf); Process Design of Heat Exchanger: Types of Heat exchanger, process design of shell and tube heat exchanger, condenser, and reboilers (https://archive.nptel.ac.in/content/storage2/courses/103103027/pdf/mod1.pdf); Module # 2 (https://archive.nptel.ac.in/content/storage2/courses/103103027/pdf/mod2.pdf); Shell-and-Tube Heat Exchanger Technology (https://gc.htri.net/course_pdf/00000076.pdf); Heat Exchangers – Visual Encyclopedia of Chemical Engineering Equipment (https://encyclopedia.che.engin.umich.edu/heat-exchangers/); DOE-HDBK-1012/2-92; DOE Fundamentals Handbook Thermodynamics, Heat Transfer, and Fluid Flow Volume 2 of 3 (https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL2.pdf).
+
+Upload: one commit with both pages, four JPEGs, index.html, sitemap.xml and this file.
 
 ## Project 345: A centrifugal pump (22 December 2026)
 
