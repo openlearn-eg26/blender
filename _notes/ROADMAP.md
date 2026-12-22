@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 348 projects, 831 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 349 projects, 833 lesson pages.
 
 ## How a project ships
 
@@ -1834,6 +1834,20 @@ Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 349: A torque converter (22 December 2026)
+
+Lessons: Inside a Torque Converter (lesson 707, lessons/torque-converter-parts.html) and How the Stator Redirects Fluid (lesson 708, lessons/torque-converter-flow.html). Both pages carry original Blender renders at 700x473 with alt text, plus 560x330 cards.
+
+Renders: Blender 4.5.17 Cycles, 14 samples, denoised. Frame one is an open cutaway showing a simplified engine-side cover and impeller, turbine on the transmission input, stator and one-way support. Frame two compares the torque-multiplication phase with a near-coupling phase; blue arrows mark a qualitative fluid loop, and the stator state differs. The models are not exact blade maps or product specifications.
+
+Model and teaching point: A torque converter transfers engine-side rotation to the automatic-transmission input through fluid. The impeller moves transmission fluid onto the turbine. The stator redirects returning flow toward the impeller; its one-way support restrains or releases it as the relative speeds and flow change. Torque multiplication is conditional and fades as speeds approach. Some designs have extra reaction members or a separate controlled lock-up clutch. The lessons make no universal speed, torque ratio, efficiency, temperature, fuel economy, lifetime or service claim and give no repair instructions.
+
+Topic gate: The index and sitemap contained no torque-converter/fluid-coupling title or slug, and no turbine, stator, lock-up/lockup or torque-converter lesson. The lone hydrodynamic text match is about bushing lubrication. Project 345 shows a centrifugal-pump impeller, a different device, without a turbine/stator loop. A torque converter adds a fluid power-transfer mechanism.
+
+Sources: MIT 2.972: How a Torque Converter Works (https://web.mit.edu/course/2/2.972/www/reports/torque_converter/torque_converter.htm); BYU-Idaho: Torque Converters and Coolers (https://books.byui.edu/auto_366_textbook/torque_converters_and_coolers); TM 9-8000, §21-8 Operation (https://automotiveenginemechanics.tpub.com/TM-9-8000/TM-9-80000458.htm); TCI Auto: Torque Converters Explained (https://www.tciauto.com/torque-converters-explained/); Banks Power: Understanding Torque Converters (https://official.bankspower.com/tech_article/understanding-torque-converters/); LuK/Schaeffler: Torque converters (https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/symposia_1/downloads_11/01_Torque_converters.pdf); Sonnax: Hydraulics Fundamentals Part IV (https://www.sonnax.com/tech_resources/713-hydraulics-fundamentals-part-iv-converter-clutch-control); ERIC ED 021 106: Torque Converter training module (https://files.eric.ed.gov/fulltext/ED021106.pdf). ChatGPT review was not available from the existing session; it opened the login page, and no sign-in was attempted. The draft was checked against fetched technical and educational sources instead.
+
+Upload: one commit with two lesson pages, four JPEGs, index.html, sitemap.xml and this roadmap entry.
 
 ## Project 348: A centrifugal shoe clutch (22 December 2026)
 
