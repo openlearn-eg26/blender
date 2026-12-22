@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 346 projects, 827 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 347 projects, 829 lesson pages.
 
 ## How a project ships
 
@@ -1834,6 +1834,18 @@ Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 347: A brushed DC motor (22 December 2026)
+
+Lessons: Inside a Brushed DC Motor (lesson 703, lessons/dc-motor-parts.html) and How the Commutator Keeps a DC Motor Turning (lesson 704, lessons/dc-motor-commutator.html). Both pages include original Blender renders at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles, 18 samples, denoised; labels added after rendering. Frame one shows a cutaway permanent-magnet motor with stator poles, armature winding, shaft, split commutator and stationary brushes. Frame two shows the copper split ring, stationary brushes and armature coil. The teaching claim about current reversal is limited to a simple two-pole, single-loop model; real motors use multiple coils and segments. No electrical rating or wiring instruction is shown.
+
+Model and teaching point: Current in an armature winding interacts with the stator field and helps turn the rotor. Brushes transfer current to the rotating commutator. In the simplified model, the split ring changes which brush contacts each coil terminal as the rotor turns, reversing coil current near the half-turn to help the forces keep the rotor turning in the same direction. This is not a universal detailed description of every motor's commutation.
+
+Sources: Brushed DC Motor Theory (https://hades.mech.northwestern.edu/index.php/Brushed_DC_Motor_Theory); Clemson Vehicular Electronics Laboratory: Brushed DC Motors (https://cecas.clemson.edu/cvel/auto/actuators/motors-dc-brushed.html); Two Sides of One Force - Lesson - Teach Engineering (https://www.teachengineering.org/lessons/cub_mag_lesson2); 20.2 Motors, Generators, and Transformers - Physics | OpenStax (https://openstax.org/books/physics/pages/20-2-motors-generators-and-transformers); Basics of Brushed DC Motors | DigiKey (https://www.digikey.com/en/blog/basics-of-brushed-dc-motors); DC Motors :  Basic Configuration | Johnson Electric (https://www.johnsonelectric.com/en/resources-for-engineers/dc-motors/dc-motors-basic-configuration); DC Motor - Magnet Academy (https://maglabweb.magnet.fsu.edu/magnet-academy/watch-play/interactive-tutorials/dc-motor/).
+
+Upload: one commit with both pages, four JPEGs, index.html, sitemap.xml and this file.
 
 ## Project 346: A shell-and-tube heat exchanger (22 December 2026)
 
