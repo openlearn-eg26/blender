@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 344 projects, 823 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 345 projects, 825 lesson pages.
 
 ## How a project ships
 
@@ -1834,6 +1834,18 @@ Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 345: A centrifugal pump (22 December 2026)
+
+Lessons: The Impeller Adds Energy to the Water (lesson 699, lessons/centrifugal-impeller.html) and The Volute Collects Flow and Builds Pressure (lesson 700, lessons/centrifugal-volute.html). Both pages carry a 700x473 Blender render under the h1 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised; PIL outputs at 700x473 and 560x330. Frame one shows an open-eye radial impeller with curved vanes and qualitative outward-flow arrows. Frame two shows the impeller inside an open-front expanding volute with a hollow axial inlet and discharge nozzle. Arrows are schematic; no product rate, pressure or dimensions are claimed.
+
+Model and teaching point: A single-stage radial impeller adds energy to liquid as flow travels from its central eye through the blade passages toward the rim. A volute gathers the discharge, widens toward the nozzle, and recovers part of the velocity head as static pressure. Real casing and diffuser arrangements vary.
+
+Sources: Impeller | KSB (https://www.ksb.com/en-global/centrifugal-pump-lexicon/article/impeller-1116078); Volute casing | KSB (https://www.ksb.com/en-global/centrifugal-pump-lexicon/article/volute-casing-1117650); The Mechanics of Energy Conversion in Pumps | Wilo USA (https://wilo.com/us/en_us/Training/On-Demand-Resources/Pump-Basics/The-Mechanics-of-Energy-Conversion-in-Pumps/); Fluid machinery (https://archive.nptel.ac.in/content/storage2/courses/112104117/chapter_8/8_3.html); How Centrifugal Pumps Work | Pumps & Systems (https://www.pumpsandsystems.com/article/how-centrifugal-pumps-work/); Centrifugal Pump – Petroleum Equipment Institute (https://pei.org/wiki_pei/centrifugal-pump/); Impeller and Volute Function (https://www.grundfos.com/content/dam/global/page-assets/learn/ecademy/pdfs/us-course-102L-module-3-centrifugal-pump-theory.pdf); Centrifugal pump | KSB (https://www.ksb.com/en-global/centrifugal-pump-lexicon/article/centrifugal-pump-1118760).
+
+Upload: one commit with both pages, four JPEGs, index.html, sitemap.xml and this file.
 
 ## Project 344: A peristaltic tube pump (22 December 2026)
 
