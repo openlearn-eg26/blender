@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Pitot Opening Faces the Airflow | Blender lessons</title>
+<meta name="description" content="See how a forward-facing pitot opening samples total pressure and how a separate static port samples surrounding air. Build a labelled probe in Blender.">
+<link rel="canonical" href="https://openlearn-eg26.github.io/blender/lessons/pitot-static-probe.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:title" content="The Pitot Opening Faces the Airflow | Blender lessons"><meta property="og:description" content="See how a forward-facing pitot opening samples total pressure and how a separate static port samples surrounding air. Build a labelled probe in Blender."><meta property="og:url" content="https://openlearn-eg26.github.io/blender/lessons/pitot-static-probe.html"><meta property="og:image" content="https://openlearn-eg26.github.io/blender/img/l852-pitot.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"The Pitot Opening Faces the Airflow","description":"See how a forward-facing pitot opening samples total pressure and how a separate static port samples surrounding air. Build a labelled probe in Blender.","inLanguage":"en","educationalLevel":"Beginner","learningResourceType":"Lesson","url":"https://openlearn-eg26.github.io/blender/lessons/pitot-static-probe.html","isAccessibleForFree":true,"provider":{"@type":"Organization","name":"Learn Blender from Scratch","url":"https://openlearn-eg26.github.io/blender/"},"isPartOf":{"@type":"WebSite","name":"Learn Blender from Scratch","url":"https://openlearn-eg26.github.io/blender/"}}</script>
+</head>
+<body>
+<header><div class="w"><p class="logo">Learn Blender from Scratch</p><nav><a href="../index.html">Home</a><a href="../shortcuts.html">Shortcuts</a><a href="../glossary.html">Glossary</a><a href="../troubleshooting.html">Troubleshooting</a><a href="../practice.html">Practice</a><a href="../about.html">About</a></nav></div></header>
+<main><div class="w">
+<p class="prog">Project 342, lesson 1</p>
+<h1>The Pitot Opening Faces the Airflow</h1>
+<img src="../img/l852-pitot.jpg" alt="A simplified metal pitot-static probe. The forward-facing opening meets incoming air, small side ports sample static pressure, and a clamp supports the tube." width="700" height="473">
+<p>A pitot-static system separates two pressure samples. The forward-facing opening on a pitot tube lets the total pressure of oncoming air enter a small pressure chamber. That sample is total pressure: it contains the surrounding static pressure and the extra pressure caused by the airflow's motion.</p>
+<p>A second path samples static pressure, the ambient pressure of the air around the aircraft. The Federal Aviation Administration describes static ports as small openings that sense relatively undisturbed air, often on the sides of the aircraft. Their position and shape vary by aircraft. The paired ports on this probe are a teaching schematic, not a standard mounting layout.</p>
+<p>In calm air while the aircraft is still, the pitot and static readings are equal. In flight, the forward opening faces the flow and its total-pressure reading rises above the static reference. That difference is the dynamic pressure used by the airspeed indicator. Airflow matters, so wind past a stationary aircraft can create the same kind of pressure difference as motion through still air.</p>
+<p>To model the probe in Blender, start with a long cylinder for the barrel and a short cone for the nose. Add a dark inset at the forward opening, then place a pair of small recessed circles on the side to mark static ports. A collar, bracket and mounting foot complete the outside. Keep the ports large enough to read in the render, and use simple callout text rather than adding tiny manufacturing details.</p>
+<p>The dimensions and port positions here are illustrative. Real aircraft use approved designs and installation locations. The <a href="https://www.faa.gov/regulationspolicies/handbooksmanuals/aviation/phak/chapter-8-flight-instruments">FAA Pilot's Handbook, Chapter 8</a>, explains the pitot and static pressure paths and the airspeed indicator they feed.</p>
+<div class="nav"><a href="../index.html">&#8592; All projects</a><a href="pitot-pressure.html">Next: pressure difference reveals airspeed &#8594;</a></div>
+</div></main>
+<footer><div class="w">Lessons written from scratch for beginners. Blender is free, open-source software from <a href="https://www.blender.org/">blender.org</a>, and this site is not affiliated with the Blender Foundation. Steps and screenshots are from Blender 4.5 LTS with default settings. Visits are counted anonymously, without cookies.</div></footer><script src="https://openlearn-eg26.github.io/blender/counter.js" defer></script>
+</body></html>

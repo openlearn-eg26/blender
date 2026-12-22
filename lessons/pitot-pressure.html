@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pressure Difference Reveals Airspeed | Blender lessons</title>
+<meta name="description" content="An airspeed indicator compares pitot total pressure with static pressure. Learn the low-speed dynamic-pressure relation and model the two paths in Blender.">
+<link rel="canonical" href="https://openlearn-eg26.github.io/blender/lessons/pitot-pressure.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:title" content="Pressure Difference Reveals Airspeed | Blender lessons"><meta property="og:description" content="An airspeed indicator compares pitot total pressure with static pressure. Learn the low-speed dynamic-pressure relation and model the two paths in Blender."><meta property="og:url" content="https://openlearn-eg26.github.io/blender/lessons/pitot-pressure.html"><meta property="og:image" content="https://openlearn-eg26.github.io/blender/img/l852-pressure.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Pressure Difference Reveals Airspeed","description":"An airspeed indicator compares pitot total pressure with static pressure. Learn the low-speed dynamic-pressure relation and model the two paths in Blender.","inLanguage":"en","educationalLevel":"Beginner","learningResourceType":"Lesson","url":"https://openlearn-eg26.github.io/blender/lessons/pitot-pressure.html","isAccessibleForFree":true,"provider":{"@type":"Organization","name":"Learn Blender from Scratch","url":"https://openlearn-eg26.github.io/blender/"},"isPartOf":{"@type":"WebSite","name":"Learn Blender from Scratch","url":"https://openlearn-eg26.github.io/blender/"}}</script>
+</head>
+<body>
+<header><div class="w"><p class="logo">Learn Blender from Scratch</p><nav><a href="../index.html">Home</a><a href="../shortcuts.html">Shortcuts</a><a href="../glossary.html">Glossary</a><a href="../troubleshooting.html">Troubleshooting</a><a href="../practice.html">Practice</a><a href="../about.html">About</a></nav></div></header>
+<main><div class="w">
+<p class="prog">Project 342, lesson 2</p>
+<h1>Pressure Difference Reveals Airspeed</h1>
+<img src="../img/l852-pressure.jpg" alt="A simplified pitot-static probe connected by separate orange total-pressure and blue static-reference lines to an airspeed indicator." width="700" height="473">
+<p>An airspeed indicator is a differential-pressure instrument. The pitot line carries total pressure to a diaphragm inside the instrument; the static line supplies the reference pressure to the surrounding case. When the aircraft is still in calm air the two pressures match. As airflow builds, their difference moves the diaphragm and the indicator mechanism.</p>
+<p>For low-speed airflow treated as incompressible, dynamic pressure is <strong>q = p<sub>total</sub> - p<sub>static</sub> = ½ρv²</strong>. Here ρ is air density and v is speed relative to the air. The formula shows why speed matters twice: at a fixed density, doubling speed makes dynamic pressure four times as large.</p>
+<p>For an illustrative calculation, assume air density is 1.2 kg/m³ and speed is 50 m/s. Then q = ½ × 1.2 × 50² = 1,500 Pa, or 1.5 kPa. This example uses assumed values to show the relationship; it is not a pressure-to-airspeed calibration for a real aircraft.</p>
+<p>In Blender, draw the probe and indicator as simple forms. Use two distinct colored curves for the pressure routes, then show a flexible diaphragm between the pitot side and the static reference. Add a needle and restrained labels. The separated routes in the image are pulled outside the probe body so their paths remain visible.</p>
+<p>The incompressible equation is an approximation, and air density changes with altitude. An aircraft's indicated airspeed also depends on the instrument and installation. See the <a href="https://www.faa.gov/regulationspolicies/handbooksmanuals/aviation/phak/chapter-8-flight-instruments">FAA explanation of the airspeed indicator</a> and <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/dynamic-pressure/">NASA's dynamic-pressure equation and assumptions</a>.</p>
+<div class="nav"><a href="pitot-static-probe.html">&#8592; Previous: the pitot opening faces the airflow</a><a href="../index.html">Back to all projects &#8594;</a></div>
+</div></main>
+<footer><div class="w">Lessons written from scratch for beginners. Blender is free, open-source software from <a href="https://www.blender.org/">blender.org</a>, and this site is not affiliated with the Blender Foundation. Steps and screenshots are from Blender 4.5 LTS with default settings. Visits are counted anonymously, without cookies.</div></footer><script src="https://openlearn-eg26.github.io/blender/counter.js" defer></script>
+</body></html>

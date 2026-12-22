@@ -1834,6 +1834,18 @@ Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
 
+## Project 342: A pitot-static probe (22 December 2026)
+
+Lessons: The Pitot Opening Faces the Airflow (lesson 693, lessons/pitot-static-probe.html) and Pressure Difference Reveals Airspeed (lesson 694, lessons/pitot-pressure.html). Both pages carry a 700x473 Blender render under the h1 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one shows a simplified probe with forward-facing inlet, side static ports, airflow arrow and mounting bracket. Frame two shows separate total-pressure and static-reference paths leading to a simplified airspeed indicator. PIL adds the high-contrast labels; the colors and external routes are explanatory, not hardware specifications.
+
+Model: schematic tube with a tapered nose, open pitot inlet, two side ports, clamp and foot. The second scene adds colored pressure lines and a simple gauge. Dimensions and static-port placement are illustrative; aircraft layouts vary, and this is not a flight instrument or installation drawing.
+
+Arithmetic: at low speed under an incompressible-flow approximation, q = 1/2 rho v^2. Using explicitly assumed rho = 1.2 kg/m3 and v = 50 m/s gives q = 0.5 x 1.2 x 50^2 = 1500 Pa = 1.5 kPa. This demonstrates the relation only; it is not an airspeed calibration. Sources: https://www.faa.gov/regulationspolicies/handbooksmanuals/aviation/phak/chapter-8-flight-instruments ; https://www.nasa.gov/aeronautics/aeronautics-stem/bga/dynamic-pressure/.
+
+Upload: one commit with the two lessons, four labelled JPEGs, index.html, sitemap.xml and this file.
+
 ## Project 341: A rear bicycle derailleur (22 December 2026)
 
 Lessons: The Parallelogram Moves the Guide Pulley (lesson 691, lessons/bicycle-derailleur.html) and The Cage Takes Up Chain Slack (lesson 692, lessons/derailleur-cage.html). Both pages carry the 700x473 render under the h1 with written alt text.
