@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 349 projects, 833 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 350 projects, 835 lesson pages.
 
 ## How a project ships
 
@@ -2090,3 +2090,14 @@ Model: ring 16.4 mm mean diameter, 1.8 mm square section, 14 degree gap, 1.2 mm 
 Arithmetic, derived and checked: curved beam treated as a cantilever, I = 1.8^4/12 = 0.875 mm4, L = 29 mm, E = 200 GPa, delta = 1.2 mm: F = 3 x 200000 x 0.875 x 1.2 / 29^3 = 26 N. Against an M10 preload of 22.5 kN that is 0.1 per cent. End contact a millimetre long by a few hundredths wide carries tens of MPa, which marks aluminium and does nothing to hardened steel.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+
+## Project 350: A Wankel rotary engine (22 December 2026)
+
+Lessons: Inside a Wankel Rotary Engine (lesson 709, lessons/wankel-rotary-engine-parts.html) and Four Processes in a Wankel Chamber (lesson 710, lessons/wankel-chamber-cycle.html). Both pages carry their 700x473 render under the h1 and use a written alt.
+
+Renders: Blender 4.5.17 Cycles, 800x540, 14 samples with denoising; exported 700x473 and 560x330 cards. The parts view is a simplified open cutaway with an illustrative trochoid housing, curved triangular rotor, gear rings and eccentric shaft. The second view compares four qualitative chamber phases. Its markers do not claim measured volume, pressure or temperature.
+
+Model: A simplified single-rotor teaching assembly. Port layout and spark-plug count are not presented as universal. The Mazda RENESIS paper documents a model-specific port change. Research and lesson citations are kept in the task research notes.
+
+Upload: one commit with two lessons, four images, index.html, sitemap.xml, sitemap-index.xml and this roadmap.
