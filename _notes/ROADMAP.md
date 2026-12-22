@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 353 projects, 841 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 354 projects, 843 lesson pages.
 
 ## How a project ships
 
@@ -2141,5 +2141,20 @@ Model: one generic single-cone baulk synchronizer with a shaft-mounted hub, slid
 Topic audit: searched the index, sitemap, roadmap and lesson files for synchronizer, synchromesh, baulk/blocker ring, gear cone and manual-transmission terms. Project 259's dog-clutch lesson mentions synchronizer action once but does not teach its parts or sequence.
 
 Sources: <a href="https://tremec-blog.com/manual-transmission-synchronizers-101/">TREMEC synchronizer overview</a>; <a href="https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/tpi/downloads_8/tpi125_de_en.pdf">Schaeffler INA TPI 125, selector hub assembly</a>; <a href="https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/api/downloads_13/api06_de_en.pdf">Schaeffler API 06 on multi-cone synchronizer rings</a>; <a href="https://publications.lib.chalmers.se/records/fulltext/179594/179594.pdf">Chalmers University thesis on synchronization processes</a>; <a href="https://www.eaton.com/content/dam/eaton/products/transmissions/vehicle-transmissions/service-manuals/eaton-fuller-synchromesh-manual-transmissions-service-manual-trsm-6109-en-us.pdf">Eaton Fuller Synchromesh service manual, specific transmission example</a>; <a href="https://nimi.gov.in/nimi/store/MMV%202nd%20TT.pdf">NIMI transmission training workbook</a>. Additional secondary cross-checks are in the private research notes.
+
+Upload: one commit with two lessons, four images, index.html, sitemap.xml and this roadmap.
+
+
+## Project 354: An internal-expanding drum brake (22 December 2026)
+
+Lessons: Inside an Internal-Expanding Drum Brake (lesson 717, lessons/internal-expanding-drum-brake.html) and How a Leading Shoe Self-Energizes (lesson 718, lessons/leading-shoe-self-energizing.html). Both use labeled 700x473 renders under the h1 with written alt text.
+
+Renders: Blender 4.5.18 LTS Cycles at 800x540, 14 samples with denoising; exported to 700x473 lesson images and 560x330 cards. The first shows a schematic drum, backing plate, shoes, wheel cylinder, return springs and anchor. The second compares clockwise and counterclockwise rotation in one leading/trailing example. Colors and arrows are teaching cues, not measured values.
+
+Model: one simplified hydraulic leading/trailing arrangement. A drum surrounds two lined shoes; a wheel cylinder pushes their ends apart and return springs draw them back. Drum drag can help the leading shoe press into the inner surface, and reversing rotation switches the leading/trailing roles in this example. Twin-leading and duo-servo systems use different force paths. No dimensions, fitment, braking performance, adjustment or repair guidance is claimed.
+
+Topic check: searched index, sitemap, roadmap and lesson files for drum brakes, brake drums, brake shoes, leading/trailing shoes and self-energizing action. No dedicated drum-brake topic was found. Project 253 already teaches a floating disc caliper and hydraulic clamp force; this project covers the distinct internal-expanding shoe mechanism.
+
+Sources: <a href="https://www.akebono-brake.com/english/product_technology/product/automotive/drum/">Akebono drum-brake overview</a>; <a href="https://bar.ca.gov/pdf/brake-adjuster-handbook.pdf">California BAR Brake Adjusters’ Handbook</a>; <a href="http://elearn.psgcas.ac.in/nptel/courses/video/112106424/lec17.pdf">NPTEL/IIT Madras Lecture 17</a>; <a href="https://media.defense.gov/2014/Jun/20/2002655911/-1/-1/1/140620-N-ZZ182-6553.pdf">Navy construction-mechanic brake chapter</a>; <a href="https://automotiveenginemechanics.tpub.com/TM-9-8000/TM-9-80000653.htm">TM 9-8000 automotive vehicle principles manual</a>; <a href="https://www.boschaftermarket.com/xrm/media/images/services/news_3/23_2_bosch_brakes/bosch_drum_brakes_tips_tests_repair.pdf">Bosch Aftermarket drum-brake guide</a>; <a href="https://armyordnance.tpub.com/OD1008/Self-Energizing-Action-Continued-41.htm">Army Ordnance self-energizing lesson</a>; <a href="https://constructionmanuals.tpub.com/14273/css/Brake-Shoe-Energization-256.htm">construction-equipment brake-shoe training</a>. Additional source limits are in the private research notes.
 
 Upload: one commit with two lessons, four images, index.html, sitemap.xml and this roadmap.
