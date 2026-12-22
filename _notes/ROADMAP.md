@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 339 projects, 813 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 340 projects, 815 lesson pages.
 
 ## How a project ships
 
@@ -1830,6 +1830,18 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 mm long reaching 21 mm across the points, each tilted 13 degrees. Plate 32 x 32 x 8 mm, hex head 16 mm across flats and 6.4 mm tall, shaft 10 mm.
 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 340: A feather key (22 December 2026)
+
+Lessons: The Plain Key That Carries the Drive (lesson 689, lessons/feather-key.html) and Why It Cannot Hold Itself (lesson 690, lessons/parallel-key-retention.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the exploded layout: the key standing in the shaft keyseat with a second key floating above it to show its full section, and the hub beyond with its keyway, labelled key 12 x 8 x 70, key in its keyseat, hub keyway, hub and shaft 40 mm. Frame two is a close view of the key standing proud where it enters the hub keyway, labelled key 12 wide, hub keyway, hub and shaft.
+
+Model: shaft 40 mm diameter, 300 long, with two keyseats 12 wide and 5 deep cut opposite each other; hub 80 mm outside, 40 mm bore, 50 long, with two keyways 12 wide and 3.5 deep; keys 70 x 12 x 8 parallel bars, chamfered 0.8 mm, standing 3 mm proud of the shaft.
+
+Arithmetic, derived and checked: key shear area 12 x 70 = 840 mm2; at 300 N m the tangential force is 300/0.02 = 15 kN, so 15,000/840 = 17.9 MPa of shear. The bearing area into the hub is 70 x 3.5 = 245 mm2, so 15,000/245 = 61 MPa, which is the number that sizes a parallel key. Seat 5 mm plus keyway 3.5 mm of an 8 mm key leaves 3 mm proud. Standard section for a 38-44 mm shaft is 12 x 8 (DIN 6885).
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
 
