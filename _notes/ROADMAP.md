@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 333 projects, 801 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 334 projects, 803 lesson pages.
 
 ## How a project ships
 
@@ -1830,6 +1830,18 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 mm long reaching 21 mm across the points, each tilted 13 degrees. Plate 32 x 32 x 8 mm, hex head 16 mm across flats and 6.4 mm tall, shaft 10 mm.
 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 334: A trunnion mount (22 December 2026)
+
+Lessons: Why a Cylinder Rides on Trunnions (lesson 677, lessons/trunnion-mount.html) and Load, Alignment and Wear (lesson 678, lessons/trunnion-load.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is a 63 mm air cylinder on two trunnion pins in bronze bushes in two upright yoke plates on a base plate, labelled cylinder barrel, air port, yoke plate, trunnion pin and bronze bush. Frame two is a close-up of one 25 mm pin standing out of its bush, labelled trunnion pin 25 mm, bronze bush and yoke plate.
+
+Model: barrel 79 mm outside diameter, 200 long, end caps 84 mm diameter and 10 thick, two ports 12 mm on the top; trunnion pins 25 mm diameter, 70 long, on a common axis halfway along the barrel, meeting the barrel in a 32 mm fillet collar; yoke plates 54 x 16 x 140 mm with a 35.2 mm bore for the bush; bronze bushes 35 mm outside, 25.4 mm bore, 16 long; base plate 150 x 150 x 14 mm.
+
+Arithmetic, derived and checked: bore area pi/4 x 63^2 = 3117 mm2; 160 bar is 16 MPa, so 3117 x 16 = 49.9 kN. Two pins share it, 24.95 kN each; pin section pi/4 x 25^2 = 491 mm2 gives 50.8 MPa shear. Bearing 25 x 24 = 600 mm2 gives 41.6 MPa. Root bending 24.95 kN x 11 mm = 274 N m; section modulus pi x 25^3/32 = 1534 mm3 gives 179 MPa. Swing asin(50/300) = 9.6 degrees each way.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
 
