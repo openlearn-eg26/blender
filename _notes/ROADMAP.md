@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 350 projects, 835 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 351 projects, 837 lesson pages.
 
 ## How a project ships
 
@@ -2101,3 +2101,14 @@ Renders: Blender 4.5.17 Cycles, 800x540, 14 samples with denoising; exported 700
 Model: A simplified single-rotor teaching assembly. Port layout and spark-plug count are not presented as universal. The Mazda RENESIS paper documents a model-specific port change. Research and lesson citations are kept in the task research notes.
 
 Upload: one commit with two lessons, four images, index.html, sitemap.xml, sitemap-index.xml and this roadmap.
+
+
+## Project 351: A float-operated tank fill valve (22 December 2026)
+
+Lessons: Inside a Float-Operated Fill Valve (lesson 711, lessons/float-valve-parts.html) and How a Float Valve Tracks Water Level (lesson 712, lessons/float-valve-level-control.html). Both pages carry a labeled 700x473 render under the h1 and a written alt.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540, 14 samples with denoising; exported 700x473 lesson images and 560x330 cards. One image shows a simplified cutaway tank with float ball, lever, pivot and plunger/seat. The second compares a low/open refill state with a target-level/shutoff state. The level marks are illustrative, not measurements.
+
+Model: one direct-acting ball-float and lever example. Other float valves use different float and shutoff arrangements, including servo/pilot designs. The project does not give installation or repair advice.
+
+Upload: one commit with two lessons, four images, index.html, sitemap.xml and this roadmap.
