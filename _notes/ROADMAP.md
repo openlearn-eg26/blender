@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 343 projects, 821 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 344 projects, 823 lesson pages.
 
 ## How a project ships
 
@@ -1834,6 +1834,18 @@ Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 344: A peristaltic tube pump (22 December 2026)
+
+Lessons: A Roller Pinches the Tube to Move Fluid (lesson 697, lessons/peristaltic-pump.html) and Pocket Size and Speed Set the Flow (lesson 698, lessons/peristaltic-flow.html). Both pages carry a 700x473 Blender render under the h1 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised; PIL outputs at 700x473 and 560x330. Frame one shows a C-shaped track, flexible tube and three rollers on a rotor. Orange marks are schematic liquid-pocket cues, placed in front of the tube for visibility. Frame two pairs the same head with an unscaled qualitative trace of three outlet pulses in one rotor turn; this is an illustration, not measured pump data.
+
+Model and teaching point: Three rollers are spaced around one rotor. The tube has open inlet and outlet ends. In a fixed head and with equal pocket length, a 4 mm inside diameter tube has four times the cross-sectional area of a 2 mm tube, so the idealized pocket-volume comparison is 4:1; it is not a real pump flow rating. Actual flow and pulse shape depend on the pump and tubing design.
+
+Sources: Watson-Marlow pump principle (https://www.wmfts.com/en/support/pump-principles/how-do-peristaltic-pumps-work/); Verder pumping cycle (https://www.verderliquids.com/int/en/pump-technologies/how-do-peristaltic-pumps-work/); Masterflex tubing FAQ (https://www.vwr.com/us/en/support/tech-articles/masterflex/tubing-pump-systems-faqs); LAMBDA PRECIFLOW manual (https://www.lambda-instruments.com/fileadmin/user_upload/PDF/LAMBDA_Pumps/Peristaltic_Pump-Tubing_Pump_LAMBDA_PRECIFLOW_Operation_Manual.pdf); peristaltic pulsation study (https://pmc.ncbi.nlm.nih.gov/articles/PMC9301694/); tube-material and fatigue study (https://www.mdpi.com/2311-5521/8/9/254).
+
+Upload: one commit with the two pages, four labelled JPEGs, index.html, sitemap.xml and this file.
 
 ## Project 343: A slotted optical encoder (22 December 2026)
 
