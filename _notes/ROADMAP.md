@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 347 projects, 829 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 348 projects, 831 lesson pages.
 
 ## How a project ships
 
@@ -1834,6 +1834,20 @@ Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 348: A centrifugal shoe clutch (22 December 2026)
+
+Lessons: Inside a Centrifugal Shoe Clutch (lesson 705, lessons/centrifugal-clutch-parts.html) and When the Shoes Meet the Drum (lesson 706, lessons/centrifugal-clutch-engagement.html). Both pages carry original Blender renders at 700x473 with alt text.
+
+Renders: Blender 4.5.17 Cycles, 18 samples, denoised; labels added after rendering. Frame one shows the input hub and shaft, three curved shoes and linings, small return springs, a cutaway drum, and a separate output shaft. Frame two compares a spring-held rest state with a simplified engaged state where linings touch the drum. This is a three-shoe spring-controlled teaching model; products vary in shoe count and guidance. No engagement RPM, torque rating, wear-life, temperature or product-performance claim is used.
+
+Model and teaching point: The input-side hub carries the shoes. Return springs restrain them inward at rest. As the hub rotates faster, outward shoe motion can overcome the spring restraint and the lined shoes contact the inside of the output drum. Friction couples the drum to the input side. When input rotation slows, the springs retract the shoes. The sequence is presented without a universal engagement threshold or performance figure.
+
+Topic gate: The index already has a single-plate clutch (247), dog clutch (259), overrunning clutch (262), and flyball governor (263). A centrifugal shoe clutch uses outward-moving friction shoes and an enclosing drum, a distinct engagement mechanism; no centrifugal-clutch project title or slug was found.
+
+Sources: Centrifugal Clutches for Small Engines (https://www.lsuagcenter.com/topics/lawn_garden/commercial_horticulture/equipment/small%20engines/centrifugal-clutches-for-small-engines); Design of Mechanical Transmission Systems (http://elearn.psgcas.ac.in/nptel/courses/video/112106424/lec32.pdf); NLS ® Centrifugal Clutches (https://www.clutchengineering.com/wp-content/uploads/2018/07/Boston-Gear-NLS-Centrifugal-Clutches-Catalog.pdf); Centrifugal Clutches: A Selection Guide - BLM Automatic Clutch (https://www.centrifugalclutches.com/centrifugal-clutches-guide/); Centrifugal Clutch Manufacturer for OEM | Amsbeck (https://amsbeck-ps.com/centrifugal-clutches/); Max-Torque Clutches (https://www.maxtorque.com/clutches.php). A mechanical-engineering.com explainer was also checked as secondary corroboration; its broad maintenance and service-life statements were not used.
+
+Upload: one commit with the two lesson pages, four JPEGs, index.html, sitemap.xml and this roadmap entry.
 
 ## Project 347: A brushed DC motor (22 December 2026)
 
