@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 355 projects, 845 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 356 projects, 847 lesson pages.
 
 ## How a project ships
 
@@ -2171,5 +2171,20 @@ Model: one schematic four-stroke, single-cam example with a 2:1 shaft speed rela
 Topic check: searched the index, sitemap, roadmap and lesson corpus for timing belts, cam belts, synchronous belts, toothed belts, camshaft timing and crankshaft pulleys. No dedicated timing-belt topic was found. Older topic-audit notes also listed timing belts as uncovered. Projects 256/320 cover Geneva indexing and a ratchet-and-pawl, not a toothed crank/cam drive.
 
 Sources: <a href="https://www.gatesaustralia.com.au/~/media/files/gates-au/automotive/brochures/sbds/tb--systems-training-manual.pdf">Gates timing-belt systems manual</a>; <a href="https://www.continental-engineparts.com/eu/getmedia/39aff0cc-b87a-44c5-91bd-3899aae89fe6/CT_PTG_AAM_Workbook_EN.pdf">Continental/ContiTech power-transmission workbook</a>; <a href="https://www.ntn-snr.com/sites/default/files/2017-04/engine_timing_en.pdf">NTN-SNR engine-timing guide</a>; <a href="https://cdn.skfmediahub.skf.com/api/public/0901d196805e5a49/pdf_preview_medium/0901d196805e5a49_pdf_preview_medium.pdf">SKF engine guide</a>; <a href="https://www.dayco.com/wp-content/uploads/2025/03/LVDaycoTimingComponentsWebinarFINAL.pdf">Dayco timing-belt component presentation</a>; <a href="https://media.defense.gov/2014/Jun/20/2002655896/-1/-1/1/140620-N-ZZ182-6545.pdf">U.S. Navy engine-construction chapter</a>; <a href="https://www.militarynewbie.com/manuals/pdfs/mechanic-course-Principles-of-Automotive-Engines-OD0610.pdf">U.S. Army Principles of Automotive Engines</a>; <a href="https://static.nhtsa.gov/odi/tsbs/2015/MC-10124696-9999.pdf">Audi 1.4 L TFSI service-training example, archived by NHTSA</a>. The primary-source ledger and research notes are kept with the task research files.
+
+Upload: one commit with two lessons, four images, index.html, sitemap.xml and this roadmap.
+
+
+## Project 356: An open bevel-gear differential (23 December 2026)
+
+Lessons: Inside an Open Bevel-Gear Differential (lesson 721, lessons/open-bevel-differential.html) and Why Differential Wheels Turn at Different Speeds (lesson 722, lessons/differential-wheel-speeds.html). Both use labeled 700x473 Blender renders under the h1 with written alt text.
+
+Renders: Blender 4.5.17 LTS Cycles, 800x540 at 14 samples with denoising; exported to 700x473 lesson images and 560x330 cards. The first shows a schematic ring gear, cutaway carrier, two side gears, cross-pin spider gears and axle shafts. The second compares equal output speeds on a straight path with differing inner/outer paths in a turn. The geometry and arrows are teaching cues, not measured designs or vehicle-specific data.
+
+Model: one symmetric open bevel-gear differential. The drive pinion turns a ring gear attached to the carrier. The carrier holds spider pinions that mesh with side gears on the axle shafts. Straight-ahead travel carries the pinions around without spinning them on the cross pin; a turn lets them spin and the outputs differ. Other designs and packaging vary. No dimensions, fitment, torque ratings, traction guarantees, inspection, repair or adjustment instructions are claimed.
+
+Topic check: searched the index, sitemap, roadmap and lesson corpus for open differential, differential gear, car/automotive differential, bevel differential and differential carrier. No dedicated automotive differential topic was found. Project 304 teaches bevel-gear pitch geometry and Project 305 a differential screw; neither covers the carrier/spider/side-gear mechanism.
+
+Sources: <a href="https://mechanics.ju.se/MachineElements/transmissions.html">Jönköping University Applied Mechanics</a>; <a href="https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/symposia_1/downloads_11/Schaeffler_Kolloquium_2010_06_en.pdf">Schaeffler Symposium 2010 differential paper</a>; <a href="https://web.mit.edu/2.972/www/reports/differential/differential.html">MIT 2.972 differential explainer</a>; <a href="https://archive.nptel.ac.in/content/storage2/courses/108103009/module3/lec8/5.html">NPTEL drivetrain lesson</a>; <a href="https://www.math.stonybrook.edu/~tony/whatsnew/column/antikyth-junk2/diff5.html">Stony Brook University mathematical explanation</a>; <a href="http://turbolab.hanyang.ac.kr/2021_Spring_DME3051_Afternoon_Differential%20Gears_61pg.pdf">Hanyang University differential-gear presentation</a>. Source claim limits and audit notes are in the task research workspace.
 
 Upload: one commit with two lessons, four images, index.html, sitemap.xml and this roadmap.
