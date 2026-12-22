@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 335 projects, 805 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 336 projects, 807 lesson pages.
 
 ## How a project ships
 
@@ -1830,6 +1830,18 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 mm long reaching 21 mm across the points, each tilted 13 degrees. Plate 32 x 32 x 8 mm, hex head 16 mm across flats and 6.4 mm tall, shaft 10 mm.
 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 336: A spiral wound gasket (22 December 2026)
+
+Lessons: How a Spiral Wound Gasket Seals (lesson 681, lessons/spiral-wound-gasket.html) and Bolt Load, Relaxation and the Leak (lesson 682, lessons/gasket-bolt-load.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the joint exploded: two flanges on their pipes with the gasket floating between them and the eight bolts through, labelled flange, spiral-wound gasket, bolt and pipe. Frame two is the gasket alone seen nearly face on, labelled outer guide ring, sealing windings and inner guide ring.
+
+Model: pipe 114 mm outside; flanges 310 mm outside, 25 thick, with a 114 mm bore and a 230 mm raised face standing 4 mm proud; eight M16 bolts on a 256 mm bolt circle with 26 mm nuts; gasket 160 mm inside, windings from 80 to 100 mm radius in twenty alternating steel and graphite turns, an outer guide ring to 220 mm outside and an inner guide ring between 144 and 160 mm, all 3 mm thick. The guide rings are drawn the same thickness as the winding, which is the one simplification: a real one stands a fraction of a millimetre proud.
+
+Arithmetic, derived and checked: contact band 200 - 160 = 20 mm wide, so b = 10 and G = 180. Seating area pi x 180 x 10 = 5,655 mm2; at y = 70 MPa that is 396 kN, 49.5 kN per bolt over eight, 49,500/157 = 315 MPa in an M16 shank, torque 0.2 x 49.5 kN x 16 mm = 158 N m. Running at 4 MPa: H = pi/4 x 180^2 x 4 = 101.8 kN, Hp = 2 pi x 10 x 180 x 3 x 4 = 135.7 kN, total 237.5 kN, 29.7 kN per bolt, 189 MPa. Seating/running = 1.67. Bolt spacing 2 pi x 128/8 = 100.5 mm. Bolt grip 25 + 25 + 3 = 53 mm, so 53 x 12e-6 x 200 = 0.13 mm of thermal growth.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
 
