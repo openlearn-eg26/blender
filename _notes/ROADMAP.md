@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 352 projects, 839 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 353 projects, 841 lesson pages.
 
 ## How a project ships
 
@@ -2126,5 +2126,20 @@ Model: a generic port fuel injector with a conventional solenoid and spring retu
 Topic check: searched the index, sitemap, roadmap and lesson files for fuel injectors, port injection and direct injection. No earlier injector project was found. The rear derailleur project already teaches a spring-loaded pulley taking up drive-chain slack, so a belt tensioner was rejected as too close.
 
 Sources: <a href="https://www.bosch-mobility.com/en/solutions/powertrain/gasoline/gasoline-port-fuel-injection/">Bosch PFI system overview</a>; <a href="https://www.bosch-mobility.com/en/solutions/valves/fuel-injector-manifold/">Bosch PFI product page</a>; <a href="https://www.aftermarket.astemo.com/en/automotive/techcare/assets/docs/inj-astemo.pdf">Astemo technical overview</a>; <a href="https://www.phinia.com/docs/phinialibraries/central-document-hub/delphi-port-fuel-injector-multec-3-5-pfi.pdf?sfvrsn=cfb6f7a9_2">PHINIA/Delphi PFI product sheet</a>; <a href="https://www.epj-conferences.org/articles/epjconf/pdf/2013/06/epjconf_efm2013_01116.pdf">open-access 2013 study of one multi-hole PFI injector</a>; <a href="https://cecas.clemson.edu/cvel/auto/AuE835_Projects_2011/Balakrishnan_project.html">Clemson automotive-engineering lab schematic</a>. Additional background and claim limits are in the private research notes.
+
+Upload: one commit with two lessons, four images, index.html, sitemap.xml and this roadmap.
+
+
+## Project 353: A manual-transmission synchronizer (22 December 2026)
+
+Lessons: Inside a Single-Cone Synchronizer (lesson 715, lessons/single-cone-synchronizer.html) and How the Baulk Ring Blocks a Gear Shift (lesson 716, lessons/synchronizer-blocking-sequence.html). Both pages use a labeled 700x473 render under the h1 with written alt text.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540, 14 samples with denoising; exported to labeled 700x473 lesson images and 560x330 cards. The first shows a simplified single-cone synchronizer cutaway. The second compares the ring-blocking state with final sleeve engagement. The geometry is schematic, not measured.
+
+Model: one generic single-cone baulk synchronizer with a shaft-mounted hub, sliding sleeve, keys/struts, blocker ring, gear cone and dog teeth. Other designs use different parts, layouts and multi-cone friction arrangements. Colors are explanatory, not material claims. No dimensions, fitment, repair procedure, shift force or transmission-specific performance data are claimed.
+
+Topic audit: searched the index, sitemap, roadmap and lesson files for synchronizer, synchromesh, baulk/blocker ring, gear cone and manual-transmission terms. Project 259's dog-clutch lesson mentions synchronizer action once but does not teach its parts or sequence.
+
+Sources: <a href="https://tremec-blog.com/manual-transmission-synchronizers-101/">TREMEC synchronizer overview</a>; <a href="https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/tpi/downloads_8/tpi125_de_en.pdf">Schaeffler INA TPI 125, selector hub assembly</a>; <a href="https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/api/downloads_13/api06_de_en.pdf">Schaeffler API 06 on multi-cone synchronizer rings</a>; <a href="https://publications.lib.chalmers.se/records/fulltext/179594/179594.pdf">Chalmers University thesis on synchronization processes</a>; <a href="https://www.eaton.com/content/dam/eaton/products/transmissions/vehicle-transmissions/service-manuals/eaton-fuller-synchromesh-manual-transmissions-service-manual-trsm-6109-en-us.pdf">Eaton Fuller Synchromesh service manual, specific transmission example</a>; <a href="https://nimi.gov.in/nimi/store/MMV%202nd%20TT.pdf">NIMI transmission training workbook</a>. Additional secondary cross-checks are in the private research notes.
 
 Upload: one commit with two lessons, four images, index.html, sitemap.xml and this roadmap.
