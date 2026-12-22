@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 341 projects, 817 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 343 projects, 821 lesson pages.
 
 ## How a project ships
 
@@ -1833,6 +1833,18 @@ Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 343: A slotted optical encoder (22 December 2026)
+
+Lessons: The Slotted Disc Breaks the Light Beam (lesson 695, lessons/slotted-encoder.html) and Pulse Count Turns into Angle (lesson 696, lessons/encoder-resolution.html). Both pages carry a 700x473 Blender render under the h1 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised; PIL outputs are 700x473 with high-contrast labels, plus 560x330 index cards. Frame one shows a 12-slot code wheel, shaft and stationary optical fork. Frame two shows the same 12-slot wheel beside twelve square-wave cycles, with one rising edge per cycle called out.
+
+Model: A simplified optical encoder, not a product drawing. Twelve repeated windows and bars sit around a thin code wheel with a hub and shaft. A stationary emitter and detector face one another at the rim; the second frame adds a signal panel. The number and proportions are teaching choices, not a product specification.
+
+Arithmetic: Assuming one output cycle per slot per revolution, a 12-slot wheel gives 12 cycles per turn. Counting one rising edge per cycle gives 12 counts/rev and 360/12 = 30 degrees per count. At 120 rpm, that is 2 rev/s x 12 = 24 pulses/s. Counting four A/B transitions per cycle gives 48 counts/rev, or 7.5 degrees/count. These are ideal digital steps, not a claim of mechanical accuracy. An incremental encoder needs a known reference; a once-per-revolution index pulse can provide one. Sources: https://edata.omron.com.au/eData/Encoders/Rotary_TG.pdf ; https://docs.broadcom.com/doc/5965-7609E.
+
+Upload: one commit with the two pages, four labelled JPEGs, index.html, sitemap.xml and this file.
 
 ## Project 342: A pitot-static probe (22 December 2026)
 

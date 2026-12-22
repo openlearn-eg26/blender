@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulse Count Turns into Angle | Blender lessons</title>
+<meta name="description" content="Use pulse counts to estimate incremental shaft rotation. A 12-slot example shows counts per revolution, angular step, and why an index is needed for a reference.">
+<link rel="canonical" href="https://openlearn-eg26.github.io/blender/lessons/encoder-resolution.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:title" content="Pulse Count Turns into Angle | Blender lessons"><meta property="og:description" content="Use pulse counts to estimate incremental shaft rotation. A 12-slot example shows counts per revolution, angular step, and why an index is needed for a reference."><meta property="og:url" content="https://openlearn-eg26.github.io/blender/lessons/encoder-resolution.html"><meta property="og:image" content="https://openlearn-eg26.github.io/blender/img/l854-resolution.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Pulse Count Turns into Angle","description":"Use pulse counts to estimate incremental shaft rotation. A 12-slot example shows counts per revolution, angular step, and why an index is needed for a reference.","inLanguage":"en","educationalLevel":"Beginner","learningResourceType":"Lesson","url":"https://openlearn-eg26.github.io/blender/lessons/encoder-resolution.html","isAccessibleForFree":true,"provider":{"@type":"Organization","name":"Learn Blender from Scratch","url":"https://openlearn-eg26.github.io/blender/"},"isPartOf":{"@type":"WebSite","name":"Learn Blender from Scratch","url":"https://openlearn-eg26.github.io/blender/"}}</script>
+</head>
+<body>
+<header><div class="w"><p class="logo">Learn Blender from Scratch</p><nav><a href="../index.html">Home</a><a href="../shortcuts.html">Shortcuts</a><a href="../glossary.html">Glossary</a><a href="../troubleshooting.html">Troubleshooting</a><a href="../practice.html">Practice</a><a href="../about.html">About</a></nav></div></header>
+<main><div class="w">
+<p class="prog">Project 343, lesson 2</p>
+<h1>Pulse Count Turns into Angle</h1>
+<img src="../img/l854-resolution.jpg" alt="A 12-slot optical code disc beside a square-wave trace with 12 cycles, one for each slot; counting one rising edge per cycle gives 12 counts per revolution, or 30 degrees per count." width="700" height="473">
+<p>A simple counter can turn encoder pulses into an estimate of shaft rotation. If a code disc has 12 equally spaced slots, one channel produces 12 cycles per revolution. Counting one rising edge per cycle gives 12 counts per turn.</p>
+<p>The ideal angle represented by each count is <strong>360° ÷ 12 = 30°</strong>. At 120 rpm, the shaft makes two revolutions per second, so the channel produces <strong>12 × 2 = 24 pulses per second</strong>. These numbers are an intentionally coarse example; real encoders often have many more slots.</p>
+<p>A two-channel quadrature encoder can also show direction. Its A and B signals are offset by 90 electrical degrees, so the order of their transitions changes when rotation reverses. If a decoder counts all four rising and falling transitions in each cycle, 12 cycles become 48 counts per revolution, or <strong>7.5° per count</strong>. More counts give finer digital steps, but do not by themselves guarantee more mechanical accuracy.</p>
+<p>An incremental encoder reports movement from a known reference; it does not remember an absolute shaft angle after power is lost. A once-per-revolution index pulse or a separate homing step can establish the reference. The <a href="https://edata.omron.com.au/eData/Encoders/Rotary_TG.pdf">Omron technical guide</a> describes pulse counting, the phase-Z reference, and four-times edge decoding. <a href="https://docs.broadcom.com/doc/5965-7609E">Broadcom's note</a> explains how the phase relationship between A and B indicates direction.</p>
+<p>For the Blender scene, keep the disk to 12 slots and draw one clear square-wave cycle for each opening. Mark a single count edge, then add the angle calculation and a small once-per-turn index mark. State which edges the counter is using so the resolution does not look like an absolute accuracy claim.</p>
+<div class="nav"><a href="slotted-encoder.html">&#8592; Previous: the slotted disc breaks the light beam</a><a href="../index.html">Back to all projects &#8594;</a></div>
+</div></main>
+<footer><div class="w">Lessons written from scratch for beginners. Blender is free, open-source software from <a href="https://www.blender.org/">blender.org</a>, and this site is not affiliated with the Blender Foundation. Steps and screenshots are from Blender 4.5 LTS with default settings. Visits are counted anonymously, without cookies.</div></footer><script src="https://openlearn-eg26.github.io/blender/counter.js" defer></script>
+</body></html>

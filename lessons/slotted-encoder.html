@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Slotted Disc Breaks the Light Beam | Blender lessons</title>
+<meta name="description" content="See how a rotating slotted code disc interrupts an LED beam and a photodetector turns the changes into pulses. Model a simple optical encoder in Blender.">
+<link rel="canonical" href="https://openlearn-eg26.github.io/blender/lessons/slotted-encoder.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:title" content="The Slotted Disc Breaks the Light Beam | Blender lessons"><meta property="og:description" content="See how a rotating slotted code disc interrupts an LED beam and a photodetector turns the changes into pulses. Model a simple optical encoder in Blender."><meta property="og:url" content="https://openlearn-eg26.github.io/blender/lessons/slotted-encoder.html"><meta property="og:image" content="https://openlearn-eg26.github.io/blender/img/l853-encoder.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"The Slotted Disc Breaks the Light Beam","description":"See how a rotating slotted code disc interrupts an LED beam and a photodetector turns the changes into pulses. Model a simple optical encoder in Blender.","inLanguage":"en","educationalLevel":"Beginner","learningResourceType":"Lesson","url":"https://openlearn-eg26.github.io/blender/lessons/slotted-encoder.html","isAccessibleForFree":true,"provider":{"@type":"Organization","name":"Learn Blender from Scratch","url":"https://openlearn-eg26.github.io/blender/"},"isPartOf":{"@type":"WebSite","name":"Learn Blender from Scratch","url":"https://openlearn-eg26.github.io/blender/"}}</script>
+</head>
+<body>
+<header><div class="w"><p class="logo">Learn Blender from Scratch</p><nav><a href="../index.html">Home</a><a href="../shortcuts.html">Shortcuts</a><a href="../glossary.html">Glossary</a><a href="../troubleshooting.html">Troubleshooting</a><a href="../practice.html">Practice</a><a href="../about.html">About</a></nav></div></header>
+<main><div class="w">
+<p class="prog">Project 343, lesson 1</p>
+<h1>The Slotted Disc Breaks the Light Beam</h1>
+<img src="../img/l853-encoder.jpg" alt="A simplified optical rotary encoder with a slotted code disc fixed to a shaft. A stationary light emitter and detector face each other across the disc." width="700" height="473">
+<p>An incremental optical encoder turns shaft rotation into a stream of electrical pulses. A patterned code disc rotates with the shaft. A fixed light source points through the disc toward a photodetector on the other side.</p>
+<p>As each clear slot crosses the beam, light reaches the detector. The opaque section between slots blocks it. The detector's changing signal is shaped by the encoder circuit into a digital pulse train. One repeating slot-and-bar pattern makes one cycle of that signal.</p>
+<p>This lesson uses a single sensing channel so the basic action is easy to see. Many rotary encoders also use a second sensing channel, called channel B, alongside channel A. The two signals are offset in phase, which lets a decoder tell which direction the shaft is turning. The image is a simplified diagram, not a drawing of a particular product.</p>
+<p>In Blender, make a thin code disc around a central hub. Add a series of evenly spaced radial openings, then build a fixed fork beside the rim. Put a small emitter on one side of the disc and a detector opposite it. A narrow colored line through one slot can show the light path; the disc and fork stay separate because only the disc rotates.</p>
+<p>The <a href="https://edata.omron.com.au/eData/Encoders/Rotary_TG.pdf">Omron rotary-encoder technical guide</a> describes a rotating optical pattern that transmits or blocks light at detector slits and produces square-wave signals. <a href="https://docs.broadcom.com/doc/5965-7609E">Broadcom's application note</a> explains the alternating transparent windows and opaque bars in an optical code wheel.</p>
+<div class="nav"><a href="../index.html">&#8592; All projects</a><a href="encoder-resolution.html">Next: pulse count turns into angle &#8594;</a></div>
+</div></main>
+<footer><div class="w">Lessons written from scratch for beginners. Blender is free, open-source software from <a href="https://www.blender.org/">blender.org</a>, and this site is not affiliated with the Blender Foundation. Steps and screenshots are from Blender 4.5 LTS with default settings. Visits are counted anonymously, without cookies.</div></footer><script src="https://openlearn-eg26.github.io/blender/counter.js" defer></script>
+</body></html>
