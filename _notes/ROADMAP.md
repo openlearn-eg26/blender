@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 337 projects, 809 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 338 projects, 811 lesson pages.
 
 ## How a project ships
 
@@ -1830,6 +1830,18 @@ Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is th
 Model: washer disc 15 mm diameter, 0.8 mm thick, bore 10.5 mm, twelve teeth 3.2 mm long reaching 21 mm across the points, each tilted 13 degrees. Plate 32 x 32 x 8 mm, hex head 16 mm across flats and 6.4 mm tall, shaft 10 mm.
 
 Arithmetic, derived and checked: clamp load at 45 Nm with K = 0.2 on M10 = 45/(0.2 x 0.010) = 22.5 kN, over 12 teeth = 1.875 kN each. Tooth corner contact 1.2 x 0.05 = 0.06 mm2 gives 31 GPa until the contact grows to about 1.2 mm2, where the pressure falls to 1.6 GPa, near the hardness of mild steel. Embedment 0.02 to 0.05 mm per face, so 0.04 to 0.1 mm across the joint; at 300 kN/mm joint stiffness that is 12 to 30 kN off the preload, which is why the joint settles 20 to 30 per cent. Ridge in front of each tooth 0.05 mm2 at 300 MPa = 15 N per tooth, 12 teeth at 8 mm radius = 1.4 Nm of resistance.
+
+Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
+
+## Project 338: A flywheel ring gear (22 December 2026)
+
+Lessons: 48 Teeth on a Spinning Rim (lesson 685, lessons/flywheel-ring-gear.html) and The Shrink Fit That Holds It (lesson 686, lessons/ring-gear-shrink-fit.html). Both pages carry their render as an img under the h1 at 700x473 with written alt text.
+
+Renders: Blender 4.5.17 Cycles at 800x540, 14 samples, denoised. Frame one is the flywheel three-quarter on, labelled ring gear, rim, web, hub and shaft. Frame two is the same wheel edge on, labelled ring gear teeth, rim, hub and shaft.
+
+Model: shaft 30 mm diameter and 260 long; hub 60 mm diameter, 60 long; web 220 outside, 60 inside, 12 thick; rim 300 outside, 220 inside, 40 wide; ring gear 48 teeth, each 15 wide at the tip, 12 deep and 26 across the face, on a pitch radius of 156 mm, giving a 324 mm tip diameter.
+
+Arithmetic, derived and checked: pitch circumference 2 pi x 156 = 980 mm, so circular pitch 980/48 = 20.4 mm and module 312/48 = 6.5. Starter pinion 9 teeth of module 6.5, pitch radius 29.25 mm, so the pair is 48/9 = 5.33 to 1 and 1,330 rpm cranks at 250. Starter torque 15 N m gives 15/0.02925 = 513 N tangential, 80 N m at the flywheel. Tooth root bending 6 x 513 x 12 / (26 x 15^2) = 6.3 MPa. Tip speed at 800 rpm 83.8 x 0.162 = 13.6 m/s and at 6,000 rpm 628 x 0.162 = 102 m/s, hoop stress 7850 x 102^2 = 82 MPa. Teeth past a point at 6,000 rpm: 48 x 100 = 4,800 a second. Shrink fit: 0.10 mm interference needs 0.10 / (300 x 11.7e-6) = 28.5 K, and 175 K gives 300 x 11.7e-6 x 175 = 0.61 mm of bore growth. Interface pressure 210,000 x 0.10/300 = 70 MPa; contact area pi x 0.3 x 0.026 = 0.0245 m2; friction capacity 0.15 x 70e6 x 0.0245 = 257 kN, so 38 kN m at a 150 mm radius.
 
 Upload: single git commit with the two pages, four images, index.html, sitemap.xml and this file.
 
