@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 354 projects, 843 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 355 projects, 845 lesson pages.
 
 ## How a project ships
 
@@ -2156,5 +2156,20 @@ Model: one simplified hydraulic leading/trailing arrangement. A drum surrounds t
 Topic check: searched index, sitemap, roadmap and lesson files for drum brakes, brake drums, brake shoes, leading/trailing shoes and self-energizing action. No dedicated drum-brake topic was found. Project 253 already teaches a floating disc caliper and hydraulic clamp force; this project covers the distinct internal-expanding shoe mechanism.
 
 Sources: <a href="https://www.akebono-brake.com/english/product_technology/product/automotive/drum/">Akebono drum-brake overview</a>; <a href="https://bar.ca.gov/pdf/brake-adjuster-handbook.pdf">California BAR Brake Adjusters’ Handbook</a>; <a href="http://elearn.psgcas.ac.in/nptel/courses/video/112106424/lec17.pdf">NPTEL/IIT Madras Lecture 17</a>; <a href="https://media.defense.gov/2014/Jun/20/2002655911/-1/-1/1/140620-N-ZZ182-6553.pdf">Navy construction-mechanic brake chapter</a>; <a href="https://automotiveenginemechanics.tpub.com/TM-9-8000/TM-9-80000653.htm">TM 9-8000 automotive vehicle principles manual</a>; <a href="https://www.boschaftermarket.com/xrm/media/images/services/news_3/23_2_bosch_brakes/bosch_drum_brakes_tips_tests_repair.pdf">Bosch Aftermarket drum-brake guide</a>; <a href="https://armyordnance.tpub.com/OD1008/Self-Energizing-Action-Continued-41.htm">Army Ordnance self-energizing lesson</a>; <a href="https://constructionmanuals.tpub.com/14273/css/Brake-Shoe-Energization-256.htm">construction-equipment brake-shoe training</a>. Additional source limits are in the private research notes.
+
+Upload: one commit with two lessons, four images, index.html, sitemap.xml and this roadmap.
+
+
+## Project 355: An engine timing-belt drive (23 December 2026)
+
+Lessons: Inside an Engine Timing-Belt Drive (lesson 719, lessons/engine-timing-belt-drive.html) and Why the Camshaft Turns Half as Fast (lesson 720, lessons/crank-cam-timing-ratio.html). Both use labeled 700x473 renders under the h1 with written alt text.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540 at 14 samples with denoising; exported to 700x473 lesson images and 560x330 cards. The first shows a generic cam and crank sprocket pair, toothed belt and illustrative idler. The second compares a start state with the state after one crank revolution; the cam has turned halfway. Index dots and arrows are teaching cues, not real engine timing marks.
+
+Model: one schematic four-stroke, single-cam example with a 2:1 shaft speed relationship. Timing belt and sprocket designs, routes, idlers, tensioners and driven parts vary. This project explains positive toothed engagement and the cam/crank speed relationship; it does not give engine fitment, dimensions, performance, timing marks, inspection, replacement or repair advice.
+
+Topic check: searched the index, sitemap, roadmap and lesson corpus for timing belts, cam belts, synchronous belts, toothed belts, camshaft timing and crankshaft pulleys. No dedicated timing-belt topic was found. Older topic-audit notes also listed timing belts as uncovered. Projects 256/320 cover Geneva indexing and a ratchet-and-pawl, not a toothed crank/cam drive.
+
+Sources: <a href="https://www.gatesaustralia.com.au/~/media/files/gates-au/automotive/brochures/sbds/tb--systems-training-manual.pdf">Gates timing-belt systems manual</a>; <a href="https://www.continental-engineparts.com/eu/getmedia/39aff0cc-b87a-44c5-91bd-3899aae89fe6/CT_PTG_AAM_Workbook_EN.pdf">Continental/ContiTech power-transmission workbook</a>; <a href="https://www.ntn-snr.com/sites/default/files/2017-04/engine_timing_en.pdf">NTN-SNR engine-timing guide</a>; <a href="https://cdn.skfmediahub.skf.com/api/public/0901d196805e5a49/pdf_preview_medium/0901d196805e5a49_pdf_preview_medium.pdf">SKF engine guide</a>; <a href="https://www.dayco.com/wp-content/uploads/2025/03/LVDaycoTimingComponentsWebinarFINAL.pdf">Dayco timing-belt component presentation</a>; <a href="https://media.defense.gov/2014/Jun/20/2002655896/-1/-1/1/140620-N-ZZ182-6545.pdf">U.S. Navy engine-construction chapter</a>; <a href="https://www.militarynewbie.com/manuals/pdfs/mechanic-course-Principles-of-Automotive-Engines-OD0610.pdf">U.S. Army Principles of Automotive Engines</a>; <a href="https://static.nhtsa.gov/odi/tsbs/2015/MC-10124696-9999.pdf">Audi 1.4 L TFSI service-training example, archived by NHTSA</a>. The primary-source ledger and research notes are kept with the task research files.
 
 Upload: one commit with two lessons, four images, index.html, sitemap.xml and this roadmap.
