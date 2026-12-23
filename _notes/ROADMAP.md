@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 365 projects, 865 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 366 projects, 867 lesson pages.
 
 ## How a project ships
 
@@ -2323,6 +2323,23 @@ Model and limits: one simplified passive disc and permanent-magnet arrangement. 
 Topic check: searched index, sitemap, roadmap and lessons. Projects 253 and 354 teach friction brakes; Project 364 mentions eddy currents only as transformer-core loss. No eddy-current brake lesson existed.
 
 Sources: <a href="https://openstax.org/books/university-physics-volume-2/pages/13-5-eddy-currents">OpenStax University Physics, Eddy Currents</a>; <a href="https://case.edu/artsci/phys/courses/demos/eddy.htm">Case Western eddy-current demonstration</a>; <a href="http://physics.uwyo.edu/~rudim/AMJ1986_magneticBraking_TheoryAndExpt_AluDisk.pdf">American Journal of Physics, magnetic braking</a>; <a href="https://cim.mcgill.ca/~haptic/devices/pub/AG-VH-TMECH-08.pdf">McGill/IEEE eddy-current brake paper</a>; <a href="http://users.df.uba.ar/sgil/physics_paper_doc/papers_phys/e&amp;m/Experiments_eddy_currents.pdf">European Journal of Physics eddy-current brake experiment</a>; <a href="https://www.nipponsteel.com/en/product/railway-automotive-machinery-parts/list/13.html">Nippon Steel permanent-magnet retarder</a>; <a href="https://rail.knorr-bremse.com/media/2000-products/product-broschures/p-1230-eddyact.pdf">Knorr-Bremse EDDYACT brochure</a>.
+
+AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
+
+Upload: one commit with two lessons, four images, index counters and ItemList updates, two sitemap entries and this roadmap entry.
+
+
+## Project 366: An electromagnetic relay (23 December 2026)
+
+Lessons: Inside an Electromagnetic Relay (lesson 741, lessons/relay-parts.html) and How a Relay Closes Its Contacts (lesson 742, lessons/relay-switching.html). Both pages have a labeled 700x473 Blender render below the h1, descriptive alt text and a 560x330 index card.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540 at 16 samples with denoising; images 700x473, cards 560x330. The first shows the coil-off state with a gap at the contacts; the second shows the energized state with the armature down and contacts touching. Shapes and proportions are explanatory, not to scale.
+
+Model and limits: one simplified attracted-armature relay with one normally open contact. No coil voltage, contact rating, speed, wiring, selection or installation advice is given.
+
+Topic check: searched index, sitemap, roadmap and lessons for relay, contactor and electromagnet terms. Project 296 teaches a solenoid (plunger, no switching contacts). No relay lesson existed.
+
+Sources: <a href="https://www.ia.omron.com/data_pdf/guide/36/generalrelay_tg_e_3_1_1%28principles%29.pdf">Omron general-purpose relay guide</a>; <a href="https://industry.panasonic.eu/storage/custom-upload/Components/Relays/technical_information_relay_en.pdf">Panasonic relay technical information</a>; <a href="https://nmoer.pressbooks.pub/electricalandmotorcontroltheory/chapter/chapter-6/">Electrical and Motor Control Theory, Ch. 6</a>; <a href="https://aarushbhattofficial.github.io/files/undergraduate/fall2024/MS101/MS101_EE/MS101_EE_L11_Electromechanical_Components.pdf">IIT Bombay electromechanical components lecture</a>; <a href="https://websites.umich.edu/lorenzon/classes/2002/Phys260/relay-buzzer-ho.html">University of Michigan relays handout</a>; <a href="https://www.digikey.com/en/articles/how-to-select-and-apply-electromechanical-relays">DigiKey relay selection article</a>; <a href="https://www.hella.com/techworld/assets/documents/1445_Broschuere_Relais_und_Relaisgeraete_HELLA_EN.pdf">Hella relay brochure</a>.
 
 AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
 
