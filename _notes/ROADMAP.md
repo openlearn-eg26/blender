@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 364 projects, 863 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 365 projects, 865 lesson pages.
 
 ## How a project ships
 
@@ -2310,3 +2310,20 @@ Sources: <a href="https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-10
 AI review: unavailable. Gemini is prohibited on the owner's Google accounts and the saved ChatGPT session is locked at sign-in; this project was checked against primary technical sources.
 
 Upload: one commit with two lessons, four images, index counters and ItemList updates, two sitemap entries, and this roadmap entry.
+
+
+## Project 365: An eddy-current brake (23 December 2026)
+
+Lessons: Inside an Eddy-Current Brake (lesson 739, lessons/eddy-current-brake-parts.html) and How Eddy Currents Slow a Disc (lesson 740, lessons/eddy-current-brake-action.html). Both pages have a labeled 700x473 Blender render below the h1, descriptive alt text and a 560x330 index card.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540 at 16 samples with denoising; final images 700x473, cards 560x330. The first shows a conductive disc, shaft, stationary magnet poles and air gap. The second adds disc motion, induced loops and an opposing-drag cue. Proportions and cues are explanatory, not to scale.
+
+Model and limits: one simplified passive disc and permanent-magnet arrangement. Motion through the field induces eddy currents; the magnetic force on them opposes the motion and heats the disc. Drag falls toward zero as the disc stops, so it cannot hold a load. No force, torque, speed, magnet, dimension, rating, installation or vehicle claim is made.
+
+Topic check: searched index, sitemap, roadmap and lessons. Projects 253 and 354 teach friction brakes; Project 364 mentions eddy currents only as transformer-core loss. No eddy-current brake lesson existed.
+
+Sources: <a href="https://openstax.org/books/university-physics-volume-2/pages/13-5-eddy-currents">OpenStax University Physics, Eddy Currents</a>; <a href="https://case.edu/artsci/phys/courses/demos/eddy.htm">Case Western eddy-current demonstration</a>; <a href="http://physics.uwyo.edu/~rudim/AMJ1986_magneticBraking_TheoryAndExpt_AluDisk.pdf">American Journal of Physics, magnetic braking</a>; <a href="https://cim.mcgill.ca/~haptic/devices/pub/AG-VH-TMECH-08.pdf">McGill/IEEE eddy-current brake paper</a>; <a href="http://users.df.uba.ar/sgil/physics_paper_doc/papers_phys/e&amp;m/Experiments_eddy_currents.pdf">European Journal of Physics eddy-current brake experiment</a>; <a href="https://www.nipponsteel.com/en/product/railway-automotive-machinery-parts/list/13.html">Nippon Steel permanent-magnet retarder</a>; <a href="https://rail.knorr-bremse.com/media/2000-products/product-broschures/p-1230-eddyact.pdf">Knorr-Bremse EDDYACT brochure</a>.
+
+AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
+
+Upload: one commit with two lessons, four images, index counters and ItemList updates, two sitemap entries and this roadmap entry.
