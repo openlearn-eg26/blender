@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 366 projects, 867 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 367 projects, 869 lesson pages.
 
 ## How a project ships
 
@@ -2340,6 +2340,23 @@ Model and limits: one simplified attracted-armature relay with one normally open
 Topic check: searched index, sitemap, roadmap and lessons for relay, contactor and electromagnet terms. Project 296 teaches a solenoid (plunger, no switching contacts). No relay lesson existed.
 
 Sources: <a href="https://www.ia.omron.com/data_pdf/guide/36/generalrelay_tg_e_3_1_1%28principles%29.pdf">Omron general-purpose relay guide</a>; <a href="https://industry.panasonic.eu/storage/custom-upload/Components/Relays/technical_information_relay_en.pdf">Panasonic relay technical information</a>; <a href="https://nmoer.pressbooks.pub/electricalandmotorcontroltheory/chapter/chapter-6/">Electrical and Motor Control Theory, Ch. 6</a>; <a href="https://aarushbhattofficial.github.io/files/undergraduate/fall2024/MS101/MS101_EE/MS101_EE_L11_Electromechanical_Components.pdf">IIT Bombay electromechanical components lecture</a>; <a href="https://websites.umich.edu/lorenzon/classes/2002/Phys260/relay-buzzer-ho.html">University of Michigan relays handout</a>; <a href="https://www.digikey.com/en/articles/how-to-select-and-apply-electromechanical-relays">DigiKey relay selection article</a>; <a href="https://www.hella.com/techworld/assets/documents/1445_Broschuere_Relais_und_Relaisgeraete_HELLA_EN.pdf">Hella relay brochure</a>.
+
+AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
+
+Upload: one commit with two lessons, four images, index counters and ItemList updates, two sitemap entries and this roadmap entry.
+
+
+## Project 367: A stepper motor (23 December 2026)
+
+Lessons: Inside a Simple Stepper Motor (lesson 743, lessons/stepper-motor-parts.html) and How a Stepper Motor Takes a Step (lesson 744, lessons/stepper-motor-step.html). Both pages have a labeled 700x473 Blender render below the h1, descriptive alt text and a 560x330 index card.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540 at 16 samples with denoising; images 700x473, cards 560x330. The first shows four stator coils on iron poles around a two-color magnet rotor. The second shows one coil energized and the rotor turned one step to align with it. Shapes and proportions are explanatory, not to scale.
+
+Model and limits: one minimal four-coil permanent-magnet stepper with a one-pole-pair rotor, so one step is a quarter turn. Real motors use two phases with more poles or fine teeth and smaller steps; variable-reluctance and hybrid types also exist. No step angle, torque, voltage, current, driver or wiring is given.
+
+Topic check: searched index, sitemap, roadmap and lessons for stepper, step angle, brushless and reluctance. No stepper lesson existed; Projects 347 and 363 cover brushed DC and induction motors.
+
+Sources: <a href="https://hibp.ecse.rpi.edu/~connor/education/IEE/lectures/Lecture_8_Stepper_motors.pdf">RPI Lecture 8: Stepper Motors</a>; <a href="https://users.ece.utexas.edu/~valvano/Datasheets/StepperBasic.pdf">Valvano / Industrial Circuits stepper basics</a>; <a href="https://www.ece.rice.edu/~jdw/435/slides/slides3.pdf">Rice ELEC 435 permanent-magnet stepper slides</a>; <a href="https://www.orientalmotor.com/stepper-motors/technology/stepper-motor-basics.html">Oriental Motor stepper motor basics</a>; <a href="https://www.faulhaber.com/fileadmin/Import/Media/AN001_EN.pdf">Faulhaber stepper motor basics</a>; <a href="https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ApplicationNotes/ApplicationNotes/00907a.pdf">Microchip AN907 stepping motor fundamentals</a>; <a href="https://www.orientalmotor.eu/system/files/document/tech/technicalmanual_stepping_10e.pdf">Oriental Motor stepper technical manual</a>.
 
 AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
 
