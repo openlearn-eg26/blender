@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 374 projects, 883 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 375 projects, 885 lesson pages.
 
 ## How a project ships
 
@@ -2476,6 +2476,23 @@ Model and limits: an illustrative external-gear pair only. This differs from Pro
 Topic check: searched the current index, sitemap, roadmap and all lesson pages for external gear pump, gear pump, internal gear, gerotor and positive-displacement terms. Project 308 is the distinct gerotor topic; no dedicated external gear pump topic was present.
 
 Sources: <a href='https://www.boschrexroth.com/media/c002d297-f62f-4a79-8365-4da804e992ae'>Bosch Rexroth AZPW external-pump data sheet</a>; <a href='https://www.boschrexroth.com/media/8f51071d-ebfe-49e6-863d-0e3e219151b2'>Bosch Rexroth external-gear-unit manual</a>; <a href='https://www.bucherhydraulics.com/datacat/files/Katalog/Pumpen/Aussenzahnradpumpen/Aussenzahnradpumpen%20AP212/AP212_200-P-991230-en.pdf'>Bucher AP212 external-gear-pump catalog</a>; <a href='https://www.kracht-media.eu/wp-content/uploads/KP1-5-US-03-2026.pdf'>Kracht KP 1–5 gear-pump catalog</a>; <a href='https://www.rickmeier.de/images/download/Datenblatt_Zahnradpumpe_EN.pdf'>Rickmeier R-series pump data sheet</a>; <a href='https://www.liquiflo.com/v2/files/pdf/Gear_Pump_Basics.pdf'>Liquiflo external-gear-pump engineering brief</a>; <a href='https://www.albany-pumps.co.uk/wp-content/uploads/2017/01/Gear-pump-Standard-operating-manual-and-instructions%20.pdf'>Albany gear-pump manual</a>.
+
+AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
+
+Upload: one commit with two lessons, four images, updated homepage counters and ItemList, two sitemap entries and this roadmap entry.
+
+
+## Project 375: An LVDT position sensor (23 December 2026)
+
+Lessons: Inside an LVDT Position Sensor (lesson 759, lessons/lvdt-components.html) and How an LVDT Signals Core Position (lesson 760, lessons/lvdt-core-position.html). Both pages have an original labeled 700x473 Blender render below the heading, descriptive alt text and a 560x330 index card.
+
+Renders: Blender 4.5.17 Cycles, 800x540 at 14 samples with denoising; final images are 700x473 and cards 560x330. The parts illustration shows a stationary coil assembly with a primary winding, two secondary windings and a non-contacting movable core. The second illustrates a core offset toward one secondary. Not to scale.
+
+Model and limits: one common AC-excited three-coil LVDT arrangement. Other designs can place the windings differently or integrate signal conditioning. A centered core gives a near-null differential output; offset changes the balance and phase. Real sensors can retain residual output at null, and linear range, output form, accuracy, excitation and housing are model-specific. The lessons omit wiring, excitation values, signal-conditioning circuits, calibration, ratings and procedures.
+
+Topic check: searched the index, sitemap, roadmap and full lesson corpus for LVDT, linear variable differential transformer, differential transformer, inductive displacement transducer and related position-sensor terms. None were present before this project. The existing Bourdon tube gauge is a distinct pressure-measuring mechanism.
+
+Sources: <a href='https://www.te.com/content/dam/te-com/documents/sensors/global/lvdt-tutorial.pdf'>TE Connectivity LVDT technical guide</a>; <a href='https://assets.omega.com/manuals/test-and-measurement-equipment/displacement/displacement-transducers/M1120.pdf'>Omega LD-series LVDT operator manual</a>; <a href='https://assets.omega.com/manuals/M5106.pdf'>Omega LD340 AC LVDT user guide</a>; <a href='https://www.sensata.com/sites/default/files/a/sensata-lvdt%20sensors-datasheet.pdf'>Sensata LVDT sensor datasheet</a>; <a href='https://www.analog.com/en/resources/analog-dialogue/articles/linear-variable-differential-transformers.html'>Analog Devices LVDT technical article</a>; <a href='https://www.ni.com/en/shop/data-acquisition/measuring-position-and-displacement-with-lvdts.html'>National Instruments LVDT measurement white paper</a>; <a href='https://www.crlsensors.com/pdf/techpapers_linearvariable.pdf'>Columbia Research Labs LVDT technology paper</a>; <a href='https://alliancesensors.com/faq/lvdt-position-sensor-faq'>Alliance Sensors LVDT technical FAQ</a>.
 
 AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
 
