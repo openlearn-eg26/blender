@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 371 projects, 877 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 372 projects, 879 lesson pages.
 
 ## How a project ships
 
@@ -2425,6 +2425,23 @@ Model and limits: one simplified cantilever-style bending-beam load cell. Force 
 Topic check: before this entry, the current index, sitemap, roadmap and lesson corpus had no load-cell, strain-gauge or Wheatstone-bridge lesson or project.
 
 Sources: <a href="https://www.instmc.org/_userfiles/pages/files/npl%20gpg/guide_to_the_measurement_of_force.pdf">NPL and InstMC, Guide to the Measurement of Force</a>; <a href="https://public.websites.umich.edu/bkerkez/courses/cee575/Handouts/2omega-straingage.pdf">University of Michigan-hosted Practical Strain Gage Measurements</a>; <a href="https://courses.washington.edu/me354a/straingage.pdf">University of Washington Notes on Strain Gages</a>; <a href="https://www.hbm.com/fileadmin/mediapool/files/technical-articles-technotes-white-papers/charac_force_final_en_complete.pdf">HBM, Important Characteristics of Force Transducers</a>; <a href="https://www.ni.com/en/shop/data-acquisition/sensor-fundamentals/measuring-load-with-bridge-based-sensors.html">National Instruments, Measuring Load with Bridge-Based Sensors</a>; <a href="https://www.intertechnology.com/Vishay/pdfs/StudentManual.pdf">Vishay Micro-Measurements, Strain Gage Technology Student Manual</a>; <a href="https://archive.nptel.ac.in/content/storage2/courses/112103174/module2/lec4/4.html">NPTEL, Strain Gauge as a Force Sensor</a>; <a href="https://www.flintec.com/uk/learn/weight-sensor/load-cell">Flintec, What Is a Load Cell and How Does It Work?</a>.
+
+AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
+
+Upload: one commit with two lessons, four images, index counters and ItemList updates, two sitemap entries and this roadmap entry.
+
+
+## Project 372: A rotameter (23 December 2026)
+
+Lessons: Inside a Rotameter (lesson 753, lessons/rotameter-components.html) and How a Rotameter Float Finds Its Height (lesson 754, lessons/rotameter-float-balance.html). Both pages have an original labeled 700x473 Blender render below the h1, descriptive alt text and a 560x330 index card.
+
+Renders: Blender 4.5.17 Cycles, 800x540 at 14 samples with denoising; final illustrations are 700x473 and cards 560x330. One view identifies the vertical tapered tube, spherical float, flow arrows and scale. The second shows the float higher in the widening tube and qualitative fluid-force and weight cues. Explanatory models, not to scale.
+
+Model and limits: a gravity-operated float-type variable-area flowmeter. Flow enters below, rises around the float and exits above. Float position balances fluid forces and weight; the widening tube gives more annular area at higher positions. Real scale calibration depends on service conditions. No numerical flow rates, pressure-drop claims, accuracy, calibration correction, installation procedure or product specification is supplied.
+
+Topic check: searched the current index, sitemap, roadmap and lesson corpus for rotameter, float-type flowmeter and variable-area flowmeter; no dedicated matching topic was present before this project.
+
+Sources: <a href="https://assets.omega.com/l-omega/manuals/manualpdf/xDE-M1173.pdf">Omega industrial rotameter manual</a>; <a href="https://library.e.abb.com/public/149eeaf584d09f52c1257b0c00548f4e/03_VA-FLOW-EN.pdf">ABB variable-area flowmeter handbook</a>; <a href="https://uomustansiriyah.edu.iq/media/lectures/5/5_2024_10_01!06_42_57_AM.pdf">Mustansiriyah University fluid-mechanics notes</a>; <a href="https://www.dwyeromega.com/en-us/resources/variable-area-flow-meter">DwyerOmega variable-area flowmeter explainer</a>; <a href="https://web.mst.edu/~cottrell/me240/resources/fluid_flow/fluid_flow.pdf">Missouri S&amp;T flow-instrumentation primer</a>.
 
 AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
 
