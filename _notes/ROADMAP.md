@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 368 projects, 871 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 369 projects, 873 lesson pages.
 
 ## How a project ships
 
@@ -2374,6 +2374,23 @@ Model and limits: one simplified thermocouple circuit. The voltage reflects the 
 Topic check: searched index, sitemap, roadmap and lessons for thermocouple, Seebeck, voltmeter, thermistor and pyrometer. None existed. Project 301 teaches a bimetallic strip, which senses temperature by bending, not by voltage.
 
 Sources: <a href="https://www.allaboutcircuits.com/technical-articles/thermocouple-basics-using-the-seebeck-effect-for-temperature-measurement/">All About Circuits: thermocouple basics</a>; <a href="https://www.analog.com/media/en/technical-documentation/application-notes/an-369.pdf">Analog Devices AN-369</a>; <a href="https://www.ti.com/lit/an/sbaa274a/sbaa274a.pdf">Texas Instruments: basic guide to thermocouple measurements</a>; <a href="https://www.us.endress.com/en/support-overview/learning-center/thermocouples-explained">Endress+Hauser: thermocouples explained</a>; <a href="https://www.me.psu.edu/cimbala/me345/Lectures/Temperature_measurement.pdf">Penn State ME 345 temperature measurement lecture</a>; <a href="https://public.websites.umich.edu/~bkerkez/courses/cee575/Handouts/theormocouples.pdf">University of Michigan thermocouple theory handout</a>; <a href="https://www.analog.com/en/resources/technical-articles/cold-junction-compensation-in-thermocouple-guide.html">Analog Devices: cold-junction compensation guide</a>.
+
+AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
+
+Upload: one commit with two lessons, four images, index counters and ItemList updates, two sitemap entries and this roadmap entry.
+
+
+## Project 369: A parallel-plate capacitor (23 December 2026)
+
+Lessons: Inside a Parallel-Plate Capacitor (lesson 747, lessons/capacitor-parts.html) and Charge and Field Between the Plates (lesson 748, lessons/capacitor-charge.html). Both pages have a labeled 700x473 Blender render below the h1, descriptive alt text and a 560x330 index card.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540 at 16 samples with denoising; final images are 700x473 and cards 560x330. The parts view identifies two conducting plates and a dielectric layer. The charged view shows opposite charge markers and field arrows directed from positive to negative. Proportions and markers are explanatory, not to scale; edge fringing is omitted.
+
+Model and limits: a simplified parallel-plate capacitor. The ideal capacitance relation depends on plate area and spacing; the field is approximately uniform away from edges. A dielectric affects capacitance, while effects on charge, voltage and energy depend on whether a source remains connected. Energy is described as stored in the electric field. No device specification, rated value, wiring advice or operating procedure is given.
+
+Topic check: before this entry, repository search found no capacitor or capacitance terms. The only near matches were an unrelated pneumatic-cylinder mention of parallel plates and a teapot lesson using dielectric for glazed ceramic; neither teaches capacitor behavior. No existing standalone capacitor project or lesson was found.
+
+Sources: <a href="https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance">OpenStax University Physics 2, capacitor basics</a>; <a href="https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/chap5capacitance.pdf">MIT OpenCourseWare, Capacitance and Dielectrics</a>; <a href="https://pages.physics.ua.edu/faculty/fabi/ph106/classnotes/4capacitance.pdf">University of Alabama PH106 capacitance notes</a>; <a href="https://openstax.org/books/college-physics-2e/pages/19-5-capacitors-and-dielectrics">OpenStax College Physics, Capacitors and Dielectrics</a>; <a href="https://openstax.org/books/university-physics-volume-2/pages/8-3-energy-stored-in-a-capacitor">OpenStax University Physics 2, energy stored in a capacitor</a>; <a href="https://openstax.org/books/university-physics-volume-2/pages/8-4-capacitor-with-a-dielectric">OpenStax University Physics 2, capacitor with a dielectric</a>; <a href="https://phys.libretexts.org/Bookshelves/Electricity_and_Magnetism/Electromagnetics_I_(Ellingson)/05%3A_Electrostatics/5.23%3A_The_Thin_Parallel_Plate_Capacitor">Virginia Tech Libraries via Physics LibreTexts, thin parallel-plate capacitor</a>.
 
 AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
 
