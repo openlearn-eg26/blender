@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 369 projects, 873 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 370 projects, 875 lesson pages.
 
 ## How a project ships
 
@@ -2391,6 +2391,23 @@ Model and limits: a simplified parallel-plate capacitor. The ideal capacitance r
 Topic check: before this entry, repository search found no capacitor or capacitance terms. The only near matches were an unrelated pneumatic-cylinder mention of parallel plates and a teapot lesson using dielectric for glazed ceramic; neither teaches capacitor behavior. No existing standalone capacitor project or lesson was found.
 
 Sources: <a href="https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance">OpenStax University Physics 2, capacitor basics</a>; <a href="https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/chap5capacitance.pdf">MIT OpenCourseWare, Capacitance and Dielectrics</a>; <a href="https://pages.physics.ua.edu/faculty/fabi/ph106/classnotes/4capacitance.pdf">University of Alabama PH106 capacitance notes</a>; <a href="https://openstax.org/books/college-physics-2e/pages/19-5-capacitors-and-dielectrics">OpenStax College Physics, Capacitors and Dielectrics</a>; <a href="https://openstax.org/books/university-physics-volume-2/pages/8-3-energy-stored-in-a-capacitor">OpenStax University Physics 2, energy stored in a capacitor</a>; <a href="https://openstax.org/books/university-physics-volume-2/pages/8-4-capacitor-with-a-dielectric">OpenStax University Physics 2, capacitor with a dielectric</a>; <a href="https://phys.libretexts.org/Bookshelves/Electricity_and_Magnetism/Electromagnetics_I_(Ellingson)/05%3A_Electrostatics/5.23%3A_The_Thin_Parallel_Plate_Capacitor">Virginia Tech Libraries via Physics LibreTexts, thin parallel-plate capacitor</a>.
+
+AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
+
+Upload: one commit with two lessons, four images, index counters and ItemList updates, two sitemap entries and this roadmap entry.
+
+
+## Project 370: A silicon solar cell (23 December 2026)
+
+Lessons: Inside a Silicon Solar Cell (lesson 749, lessons/silicon-cell-parts.html) and How Light Separates Charge (lesson 750, lessons/photovoltaic-effect.html). Both pages have a labeled 700x473 Blender render below the h1, descriptive alt text and a 560x330 index card.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540 at 16 samples with denoising; final images are 700x473 and cards 560x330. The first image shows a simplified crystalline-silicon p-type base, n-type emitter, p-n junction marker, front grid and back contact. The second shows incoming-light cues and opposite carrier paths near the junction. It depicts one representative layout, not to scale.
+
+Model and limits: absorbed photons can create mobile electron-hole pairs. The built-in junction field separates electrons toward the n-type side and holes toward the p-type side, producing voltage between contacts. The single-cell lesson omits modules, wiring instructions, ratings, efficiency figures, construction details and operating procedures. Other solar-cell designs can use different layer structures.
+
+Topic check: searched the current index, sitemap, roadmap and all lesson pages for solar, photovoltaic, PV cell, photocell, photodiode and related terms. None were present before this project.
+
+Sources: <a href="https://docs.nlr.gov/docs/legosti/old/1448.pdf">NREL/SERI, Basic Photovoltaic Principles and Methods</a>; <a href="https://ocw.mit.edu/courses/2-627-fundamentals-of-photovoltaics-fall-2013/c40219d98304b76ab5344ce6b13784d8_qIJx2PRGKqw.pdf">MIT OpenCourseWare, Solar Cell Operation</a>; <a href="https://www.cei.washington.edu/education/science-of-solar/solar-cell-basics/">University of Washington Clean Energy Institute, Solar Cell Basics</a>; <a href="https://www.eia.gov/energyexplained/solar/photovoltaics-and-electricity.php">U.S. Energy Information Administration, Photovoltaics and Electricity</a>; <a href="https://www.energy.gov/cmei/systems/articles/pv-cells-101-primer-solar-photovoltaic-cell">Department of Energy, PV Cells 101 primer</a>; <a href="https://www.energy.gov/cmei/systems/solar-photovoltaic-cell-basics">Department of Energy, Solar Photovoltaic Cell Basics</a>; <a href="https://www.nrel.gov/news/video/text-silicon-pv">National Renewable Energy Laboratory, Silicon PV lecture text</a>; <a href="https://docs.nlr.gov/docs/legosti/old/16319.pdf">NREL/SERI, Photovoltaic Fundamentals</a>.
 
 AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
 
