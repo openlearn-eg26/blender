@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 373 projects, 881 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 374 projects, 883 lesson pages.
 
 ## How a project ships
 
@@ -2463,3 +2463,20 @@ Sources: <a href="https://www.orbinox.com/sites/default/files/descargas/man-ek-h
 AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
 
 Upload: one commit with two lessons, four images, homepage counters and ItemList updates, two sitemap entries and this roadmap entry.
+
+
+## Project 374: An external gear pump (23 December 2026)
+
+Lessons: Inside an External Gear Pump (lesson 757, lessons/external-gear-pump-parts.html) and How an External Gear Pump Moves Fluid (lesson 758, lessons/external-gear-pump-flow.html). Both pages have an original labeled 700x473 Blender render below the heading, descriptive alt text and a 560x330 index card.
+
+Renders: Blender 4.5.17 Cycles, 800x540 at 14 samples with denoising; final images are 700x473 and cards 560x330. The parts view shows two side-by-side gears, shafts, an opened housing and example ports. The flow view marks one inlet/outlet layout and fluid traveling in tooth spaces around the gear edges. Teaching models, not to scale.
+
+Model and limits: an illustrative external-gear pair only. This differs from Project 308, a gerotor with a lobed inner rotor inside an outer ring. External gear pumps vary in ports, rotation direction, bearings, seals, plates and optional valves. The lessons omit pressure ratings, performance, fluid selection, sizing, installation, operation and service procedures.
+
+Topic check: searched the current index, sitemap, roadmap and all lesson pages for external gear pump, gear pump, internal gear, gerotor and positive-displacement terms. Project 308 is the distinct gerotor topic; no dedicated external gear pump topic was present.
+
+Sources: <a href='https://www.boschrexroth.com/media/c002d297-f62f-4a79-8365-4da804e992ae'>Bosch Rexroth AZPW external-pump data sheet</a>; <a href='https://www.boschrexroth.com/media/8f51071d-ebfe-49e6-863d-0e3e219151b2'>Bosch Rexroth external-gear-unit manual</a>; <a href='https://www.bucherhydraulics.com/datacat/files/Katalog/Pumpen/Aussenzahnradpumpen/Aussenzahnradpumpen%20AP212/AP212_200-P-991230-en.pdf'>Bucher AP212 external-gear-pump catalog</a>; <a href='https://www.kracht-media.eu/wp-content/uploads/KP1-5-US-03-2026.pdf'>Kracht KP 1–5 gear-pump catalog</a>; <a href='https://www.rickmeier.de/images/download/Datenblatt_Zahnradpumpe_EN.pdf'>Rickmeier R-series pump data sheet</a>; <a href='https://www.liquiflo.com/v2/files/pdf/Gear_Pump_Basics.pdf'>Liquiflo external-gear-pump engineering brief</a>; <a href='https://www.albany-pumps.co.uk/wp-content/uploads/2017/01/Gear-pump-Standard-operating-manual-and-instructions%20.pdf'>Albany gear-pump manual</a>.
+
+AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
+
+Upload: one commit with two lessons, four images, updated homepage counters and ItemList, two sitemap entries and this roadmap entry.
