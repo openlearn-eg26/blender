@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 362 projects, 859 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 363 projects, 861 lesson pages.
 
 ## How a project ships
 
@@ -2278,3 +2278,18 @@ Topic check: Project 246 teaches the distinct Cardan/Hooke cross joint and its s
 Sources: <a href="https://mechanics.ju.se/MachineElements/couplings.html">Jönköping University, Applied Mechanics</a>; <a href="https://automotiveenginemechanics.tpub.com/TM-9-8000/TM-9-80000557.htm">TM 9-8000 automotive vehicle manual, §28-7</a>; <a href="https://ntnamericas.com/wp-content/uploads/2020/04/5603E.pdf">NTN constant-velocity-joint catalog</a>; <a href="https://digitalcommons.njit.edu/cgi/viewcontent.cgi?article=2280&context=theses">Philip M. Remington, NJIT thesis on constant-velocity coupling errors</a>; <a href="https://spicerparts.com/videos/driveline-vibrations-and-theory-of-non-uniform-velocity">Dana/Spicer, driveline vibration and non-uniform velocity</a>; <a href="https://patents.google.com/patent/US2010899A/en">Alfred H. Rzeppa, U.S. Patent 2,010,899</a>. The catalog and patent are product/design examples, not universal specifications.
 
 Upload: one commit with two lesson pages, four images, index counters and ItemList updates, two sitemap entries and this roadmap entry.
+
+
+## Project 363: A three-phase induction motor (23 December 2026)
+
+Lessons: Inside a Three-Phase Squirrel-Cage Motor (lesson 735, lessons/squirrel-cage-motor-parts.html) and How an Induction Motor Uses Slip (lesson 736, lessons/induction-motor-slip.html). Both pages contain a labeled 700x473 Blender render under the h1 with descriptive alt text and a 560x330 card in the index.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540 at 14 samples with denoising; labeled outputs are 700x473 and cards 560x330. The parts view shows a frame cutaway, laminated stator and winding groups, air gap, rotor cage bars/end rings, shaft and bearings. The operation view adds a rotating-field cue and one illustrative cage-current path. Colors, arrows, slot count, bar count and proportions are explanatory, not a specific motor design or to scale.
+
+Model and limits: one representative three-phase squirrel-cage induction motor. A rotating stator field induces current in the closed cage; the rotor field interacts with the stator field to make torque. The rotor runs below the field speed in ordinary motoring operation, leaving slip. Wound-rotor motors and other designs differ. No supply wiring, voltage, frequency, pole count, nameplate, rated speed, efficiency, torque curve, installation, repair or electrical-safety instructions are claimed.
+
+Topic check: searched the index, roadmap and lesson corpus for induction/asynchronous motor, squirrel-cage rotor, rotating magnetic field and three-phase motor. No dedicated lesson or project was found. Project 347 teaches a brushed DC motor with a split commutator; Project 360 teaches a wound-field alternator and rectifier. Neither teaches a cage rotor that develops torque from currents induced by a rotating stator field.
+
+Sources: <a href="https://www.maec.msu.edu/application/files/9817/8785/4714/Tech_Note_312_Induction_Motors.pdf">Michigan State Electrical Tech Note 312</a>; <a href="https://www.maec.msu.edu/application/files/5316/4555/7425/Tech_Note_314_ac_Motor_Characteristics.pdf">Michigan State Electrical Tech Note 314</a>; <a href="https://static.weg.net/medias/downloadcenter/ha0/h5f/WEG-motors-specification-of-electric-motors-50039409-brochure-english-web.pdf">WEG Electric Motors Specification Guide</a>; <a href="https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1011-92_VOL4.pdf">DOE Fundamentals Handbook, Electrical Science Vol. 4</a>; <a href="https://archive.nptel.ac.in/content/storage2/courses/108103009/module6/lec18/4.html">NPTEL Lecture 18 on induction-motor drives</a>; <a href="https://my.ece.utah.edu/~ece3600/Notes_Induction_Motors_F22.pdf">University of Utah induction-motor notes</a>; <a href="https://web.eecs.utk.edu/~kaisun/ECE325/ECE325_6-InductionMotors_1.pdf">University of Tennessee ECE 325 lecture slides</a>; <a href="https://www.rose-hulman.edu/class/ee/HTML/NSF/CCLI_EMD_DUE_0088904/PDFS/lecture_notes_11.pdf">Rose-Hulman electrical machines lecture notes</a>. Source scope and limits are in the research ledger.
+
+Upload: one commit with two lessons, four images, index counters and ItemList updates, two sitemap entries, and this roadmap entry.
