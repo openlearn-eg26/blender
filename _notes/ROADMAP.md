@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 363 projects, 861 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 364 projects, 863 lesson pages.
 
 ## How a project ships
 
@@ -2291,5 +2291,22 @@ Model and limits: one representative three-phase squirrel-cage induction motor. 
 Topic check: searched the index, roadmap and lesson corpus for induction/asynchronous motor, squirrel-cage rotor, rotating magnetic field and three-phase motor. No dedicated lesson or project was found. Project 347 teaches a brushed DC motor with a split commutator; Project 360 teaches a wound-field alternator and rectifier. Neither teaches a cage rotor that develops torque from currents induced by a rotating stator field.
 
 Sources: <a href="https://www.maec.msu.edu/application/files/9817/8785/4714/Tech_Note_312_Induction_Motors.pdf">Michigan State Electrical Tech Note 312</a>; <a href="https://www.maec.msu.edu/application/files/5316/4555/7425/Tech_Note_314_ac_Motor_Characteristics.pdf">Michigan State Electrical Tech Note 314</a>; <a href="https://static.weg.net/medias/downloadcenter/ha0/h5f/WEG-motors-specification-of-electric-motors-50039409-brochure-english-web.pdf">WEG Electric Motors Specification Guide</a>; <a href="https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1011-92_VOL4.pdf">DOE Fundamentals Handbook, Electrical Science Vol. 4</a>; <a href="https://archive.nptel.ac.in/content/storage2/courses/108103009/module6/lec18/4.html">NPTEL Lecture 18 on induction-motor drives</a>; <a href="https://my.ece.utah.edu/~ece3600/Notes_Induction_Motors_F22.pdf">University of Utah induction-motor notes</a>; <a href="https://web.eecs.utk.edu/~kaisun/ECE325/ECE325_6-InductionMotors_1.pdf">University of Tennessee ECE 325 lecture slides</a>; <a href="https://www.rose-hulman.edu/class/ee/HTML/NSF/CCLI_EMD_DUE_0088904/PDFS/lecture_notes_11.pdf">Rose-Hulman electrical machines lecture notes</a>. Source scope and limits are in the research ledger.
+
+Upload: one commit with two lessons, four images, index counters and ItemList updates, two sitemap entries, and this roadmap entry.
+
+
+## Project 364: A laminated-core transformer (23 December 2026)
+
+Lessons: Inside a Laminated-Core Transformer (lesson 737, lessons/transformer-parts.html) and How Turns Set Transformer Voltage (lesson 738, lessons/transformer-turns-ratio.html). Both pages contain a labeled 700x473 Blender render below the h1, descriptive alt text, and a 560x330 index card.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540 at 16 samples with denoising; final images are 700x473 and cards 560x330. The parts view shows a simplified rectangular stack of insulated steel laminations and separate orange primary and blue secondary windings on opposite core legs. The second view marks the changing core-flux path and labels an illustrative 8:4 turns ratio. Colors, winding counts and proportions are teaching cues, not a product specification or to scale.
+
+Model and limits: one conventional two-winding laminated-core transformer. Changing primary flux links the secondary; in the ideal model, Vs/Vp = Ns/Np. Eight primary turns and four secondary turns illustrate a one-half voltage ratio. Real transformer output and losses depend on design and load. No actual supply voltage, current, power, operating frequency, installation, wiring or service procedure is specified.
+
+Topic check: searched the complete live index, sitemap, roadmap and lesson corpus at the current origin/main commit for transformer, primary/secondary winding, turns ratio and lamination terms. No dedicated transformer lesson or project was found. A few mentions are incidental to a spot-welder example and a brushed-DC reference; neither teaches the standalone shared-core transformer mechanism.
+
+Sources: <a href="https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1011-92_VOL4.pdf">DOE Electrical Science Handbook, Vol. 4</a>; <a href="https://ocw.mit.edu/courses/res-6-002-electromagnetic-field-theory-a-problem-solving-approach-spring-2008/d515a1f7f5ca88fd7d2950ab8b0b2da9_MITRES_6_002S08_chp06_text.pdf">MIT electromagnetic-field text</a>; <a href="https://ocw.mit.edu/courses/6-007-electromagnetic-energy-from-motors-to-lasers-spring-2011/1b370f1907b6218a026b66b798949100_MIT6_007S11_lec11.pdf">MIT magnetic-circuits lecture</a>; <a href="https://archive.nptel.ac.in/content/storage2/courses/108106071/pdfs/1_3.pdf">NPTEL transformer construction notes</a>; <a href="https://archive.nptel.ac.in/content/storage2/courses/108106071/pdfs/1_4.pdf">NPTEL ideal-transformer notes</a>; <a href="https://www.site.uottawa.ca/~rhabash/elg3311ch2.pdf">University of Ottawa transformer chapter</a>; <a href="https://www.ti.com/lit/ml/slup126/slup126.pdf">Texas Instruments power-transformer design note</a>. Detailed claim notes and source scope are in the task research ledger.
+
+AI review: unavailable. Gemini is prohibited on the owner's Google accounts and the saved ChatGPT session is locked at sign-in; this project was checked against primary technical sources.
 
 Upload: one commit with two lessons, four images, index counters and ItemList updates, two sitemap entries, and this roadmap entry.
