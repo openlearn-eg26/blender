@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 361 projects, 857 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 362 projects, 859 lesson pages.
 
 ## How a project ships
 
@@ -2263,3 +2263,18 @@ Topic check: searched index, sitemap, roadmap and lesson HTML for heat pipe (joi
 Sources: <a href="https://ntrs.nasa.gov/api/citations/20150018080/downloads/20150018080.pdf">Jentung Ku, NASA introduction to heat pipes</a>; <a href="https://nescacademy.nasa.gov/downloadFile/1233">Eugene Ungar, NASA introductory course</a>; <a href="https://www.1-act.com/thermal-solutions/passive/heat-pipes/heat-pipes-101/">Advanced Cooling Technologies overview</a>; <a href="https://fti.neep.wisc.edu/fti.neep.wisc.edu/neep602/SPRING00/lecture19.pdf">University of Wisconsin heat-pipe principles</a>; <a href="http://elearn.psgcas.ac.in/nptel/courses/video/112105221/lec39.pdf">IIT Kharagpur lecture on capillary pressure</a>; <a href="https://www.mdpi.com/1996-1073/18/9/2213">Caruana and Guilizzoni, review of capillary-wick heat pipes</a>; <a href="https://celsiainc.com/heat-sink-blog/heat-pipe-design-guide/">Celsia heat-pipe design guide</a>; <a href="https://tfaws.nasa.gov/wp-content/uploads/Heat-Pipes-Short-Course.pdf">Anderson and Tarau, TFAWS short course</a>. Research notes are kept outside the public site repository.
 
 Upload: one commit with two new English lesson pages, four JPEGs, index/count and ItemList updates, two sitemap entries, and this roadmap entry.
+
+
+## Project 362: A fixed Rzeppa CV joint (23 December 2026)
+
+Lessons: Inside a Fixed Rzeppa CV Joint (lesson 733, lessons/rzeppa-cv-joint-parts.html) and Why a Rzeppa Joint Runs at Constant Speed (lesson 734, lessons/cv-joint-bisecting-plane.html). Both pages have a labeled 700x473 Blender image under the h1 with descriptive alt text and a 560x330 index card.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540 at 14 samples with denoising; labeled outputs are 700x473, with 560x330 cards. The parts view presents a cutaway of a representative fixed six-ball Rzeppa joint: outer bell/race, inner race, cage and balls. The second view articulates the shafts and marks the ball-cage plane. Shapes, colors and proportions are explanatory, not to scale.
+
+Model and limits: one simplified fixed Rzeppa-type joint with six balls. The cage keeps the ball centers in the angle-bisector (homokinetic) plane; ideal geometry gives equal instantaneous input/output speeds. Real joints vary in race geometry, articulation and plunge arrangement; design tolerances and operating limits differ. The project makes no product, fit, torque, angle, grease, installation or service claims.
+
+Topic check: Project 246 teaches the distinct Cardan/Hooke cross joint and its speed fluctuation, including a brief contrast with ball-type CV joints. It does not teach the Rzeppa part layout or the bisecting-plane mechanism; no dedicated Rzeppa/CV-joint project exists earlier in the index or roadmap. This project adds that mechanism rather than repeating the Cardan lessons.
+
+Sources: <a href="https://mechanics.ju.se/MachineElements/couplings.html">Jönköping University, Applied Mechanics</a>; <a href="https://automotiveenginemechanics.tpub.com/TM-9-8000/TM-9-80000557.htm">TM 9-8000 automotive vehicle manual, §28-7</a>; <a href="https://ntnamericas.com/wp-content/uploads/2020/04/5603E.pdf">NTN constant-velocity-joint catalog</a>; <a href="https://digitalcommons.njit.edu/cgi/viewcontent.cgi?article=2280&context=theses">Philip M. Remington, NJIT thesis on constant-velocity coupling errors</a>; <a href="https://spicerparts.com/videos/driveline-vibrations-and-theory-of-non-uniform-velocity">Dana/Spicer, driveline vibration and non-uniform velocity</a>; <a href="https://patents.google.com/patent/US2010899A/en">Alfred H. Rzeppa, U.S. Patent 2,010,899</a>. The catalog and patent are product/design examples, not universal specifications.
+
+Upload: one commit with two lesson pages, four images, index counters and ItemList updates, two sitemap entries and this roadmap entry.
