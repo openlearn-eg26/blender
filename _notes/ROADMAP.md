@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 357 projects, 849 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 358 projects, 851 lesson pages.
 
 ## How a project ships
 
@@ -2201,5 +2201,20 @@ Model: one simplified externally equalized thermostatic expansion valve. Bulb ch
 Topic check: searched the index, sitemap, roadmap and lesson corpus for thermostatic/thermal expansion valve, refrigerant metering valve, superheat, sensing bulb, evaporator pressure and whole-word TXV/TEV. No existing page or project teaches this mechanism. Project 351 covers a float-operated tank-fill valve; Project 352 a solenoid fuel injector; neither controls refrigerant flow from evaporator-outlet superheat.
 
 Sources: <a href="https://assets.danfoss.com/documents/latest/50825/AX266348279899en-000101.pdf">Danfoss Fitters Notes</a>; <a href="https://www.parker.com/content/dam/Parker-com/Literature/Sporlan/Sporlan-pdf-files/Sporlan-pdf-010/10-9.pdf">Parker/Sporlan Bulletin 10-9</a>; <a href="https://www.danfoss.com/en-us/service-and-support/case-stories/dcs/how-thermostatic-expansion-valves-work/">Danfoss TXV explanation</a>; <a href="http://elearn.psgcas.ac.in/nptel/courses/video/112105128/lec31.pdf">NPTEL/IIT Kharagpur Lecture 31</a>; <a href="https://www.ideals.illinois.edu/items/11892/bitstreams/43262/data.pdf">University of Illinois ACRC TR-138</a>; <a href="https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=1820&amp;context=iracc">Purdue-hosted 2006 paper on bulb-charge response</a>; <a href="https://assets.danfoss.com/documents/latest/56993/BE000086418785en-000501.pdf">Danfoss refrigeration-plant guide</a>; <a href="https://docs.johnsoncontrols.com/ductedsystems/r/TempMaster/en-US/Application-Guide-Variable-Air-Volume-for-Rooftop-Units/2020-11-03/Components-and-operation/Thermostatic-expansion-valve-TXV">Johnson Controls application guide</a>. Detailed source scope and the differing pressure-balance models are in the task research notes.
+
+Upload: one commit with two lessons, four images, index.html, sitemap.xml and this roadmap.
+
+
+## Project 358: A twin-tube shock absorber (23 December 2026)
+
+Lessons: Inside a Twin-Tube Shock Absorber (lesson 725, lessons/twin-tube-shock-absorber.html) and How Compression and Rebound Damping Work (lesson 726, lessons/shock-absorber-compression-rebound.html). Both use labeled Blender renders at 700x473 below the h1, with written alt text.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540, 14 samples with denoising; exported to 700x473 images and 560x330 cards. Parts view labels a conventional twin-tube oil damper: working and reserve tubes, rod guide/seal, piston valving and base compression valve. The second view compares rod-in compression and rod-out rebound with schematic arrows for one Monroe-described twin-tube flow route. Geometry and arrows are not to scale or measured.
+
+Model: one conventional twin-tube hydraulic shock absorber. In this example, compression moves some oil through the piston inlet and the remaining rod-displaced oil through the restricted base compression valve into the reserve tube. On rebound, the piston inlet closes, oil flows through the piston valve system, and reserve oil replenishes the lower chamber through the base-valve inlet. Twin-tube valving varies; rod-displaced/full-displaced arrangements, monotube and bypass designs differ. No vehicle-specific rates, fitment, dimensions, pressure, tuning, installation, inspection or repair instructions are claimed.
+
+Topic check: searched index, sitemap, roadmap and all lesson HTML for shock absorber, shock damping, hydraulic/suspension damper, twin-tube damper and suspension-strut terms. No dedicated shock-absorber or hydraulic-damper project was found. The only direct “shock absorber” mention in an existing lesson is an incidental comparison in the leaf-spring-stack lesson; it teaches the leaf spring and does not show hydraulic damping or shock valving. Projects 262 (sprag clutch), 263 (flyball governor) and 349 (torque converter) were excluded as existing topics.
+
+Sources: <a href="https://www.monroe.com/en-eu/support/technical-tips/cv/basics-of-commercial-vehicle-shocks.html">Monroe twin-tube shock overview</a>; <a href="https://monroe.com.au/trade-corner/tech-info/shock-absorbers/shock-absorber-design/">Monroe shock-absorber design guide</a>; <a href="https://monroe.com.au/trade-corner/tech-info/shock-absorbers/shock-absorber-construction/">Monroe construction and valving guide</a>; <a href="https://publications.lib.chalmers.se/records/fulltext/211571/211571.pdf">Chalmers University thesis on shock-absorber modelling</a>; <a href="https://bibliotekanauki.pl/articles/280494.pdf">Ferdek and Łuczko, 2012 twin-tube hydraulic damper study</a>; <a href="https://www.diva-portal.org/smash/get/diva2:1844980/FULLTEXT01.pdf">2023 KTH/Öhlins damper dynamics study</a>; <a href="https://jtam.pl/pdf-101737-33310?filename=Nonlinear-modeling-and-an.pdf">Ferdek and Łuczko, 2018 monotube bypass study</a>. Scope notes and source limitations are in the task research workspace.
 
 Upload: one commit with two lessons, four images, index.html, sitemap.xml and this roadmap.
