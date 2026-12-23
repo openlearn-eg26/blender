@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 358 projects, 851 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 360 projects, 855 lesson pages.
 
 ## How a project ships
 
@@ -2233,3 +2233,18 @@ Topic check: the index, sitemap, roadmap headings and lesson corpus were searche
 Sources: <a href="https://copeland.custhelp.com/app/answers/detail/a_id/996/~/copeland-scroll-compressor-operation">Copeland scroll-compressor operation</a>; <a href="https://assets.danfoss.com/documents/latest/89869/AB217586428474en-000801.pdf">Danfoss scroll refrigeration application guidelines</a>; <a href="https://www2.mat.dtu.dk/people/J.Gravesen/pub/11-2001-SIAM-Review-43-1.pdf">Gravesen and Henriksen, SIAM Review, scroll geometry</a>; <a href="https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2454&amp;context=icec">Purdue-hosted scroll-compression process model</a>; <a href="https://www.mdpi.com/2075-1702/10/8/623">2022 study of scroll kinematics and Oldham coupling</a>; <a href="https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2644&amp;context=icec&amp;httpsredir=1">2004 study of Oldham coupling geometry</a>. Claim limits and source notes are in the task research ledger.
 
 Upload: one commit with two lessons, four image assets, index/count and ItemList updates, sitemap entries and this roadmap.
+
+
+## Project 360: A car alternator (23 December 2026)
+
+Lessons: Inside a Car Alternator (lesson 729, lessons/car-alternator-parts.html) and How a Car Alternator Makes DC (lesson 730, lessons/car-alternator-rectifier.html). Both include a labeled 700x473 Blender render under the heading, with written alt text; each also has a 560x330 index card.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540 at 14 samples with denoising; the labeled output is 700x473. The parts view shows one simplified wound-field claw-pole alternator, with a belt pulley, rotor field/claw poles, stationary stator windings, bearings, fans, rectifier diodes and brush/regulator module. The second render diagrams three stator phases feeding a typical six-diode full-wave bridge, with a separate regulator/field-current loop. Both images are schematic and not to scale.
+
+Model: one conventional wound-field automotive alternator. The rotor field moves inside the stationary three-phase stator. The bridge converts its alternating output to one-polarity, pulsating DC. The regulator changes rotor field current to control output in this example; regulation and rectification do different jobs. Modern alternator and vehicle-control systems vary. No voltage/output rating, fitment, vehicle wiring, test or repair instructions are claimed.
+
+Topic check: searched index, sitemap, roadmap and lesson HTML for alternator, vehicle/automotive generator, stator winding, rectifier diode, diode bridge, three-phase generator, car charging system and claw-pole terms. No dedicated alternator or rectifier lesson existed; the brushed DC motor lesson covers a different mechanism.
+
+Sources: <a href="https://assets.denso-am.eu/production/attachments/Starter-Alternator-Technical-Manual-English.pdf">DENSO Aftermarket technical manual</a>; <a href="https://www.hella.com/forvia-us/assets/documents/BI_Alternators_2026.pdf">HELLA alternator information</a>; <a href="https://www.bosch-classic.com/de/media/pdfs/downloads/lehrtafeln/en/generator_lehrtafel_bosch_en.pdf">Bosch alternator cutaway poster</a>; <a href="https://www.mahle-aftermarket.com/media/homepage/facelift/media-center/workshop/schadensbroschuere_generatoren_2020_en_final_low_.pdf">MAHLE alternator guide</a>; <a href="https://www.denso-am.eu/products/rotating-electrics/alternator">DENSO alternator overview</a>; <a href="https://per.mit.edu/wp-content/uploads/2024/02/JPtpemay04p618.pdf">Perreault and Caliskan, MIT/IEEE</a>; <a href="https://exxotest.com/content/uploads/2018/03/GU_DT-M008_EN.pdf">Exxotest alternator teaching guide</a>; <a href="https://workforce.libretexts.org/Bookshelves/Electronics_Technology/Electric_Circuits_VI_-_Experiments_%28Kuphaldt%29/04%3A_AC_Circuits/4.08%3A_Automotive_Alternator">Workforce LibreTexts alternator lesson</a>. Source ledger and notes are in the task's research workspace. AI review was unavailable: the current ChatGPT session remains gated and I did not sign in or try another AI. Primary technical sources were checked instead.
+
+Upload: one commit with two lesson pages, four JPEG images, index.html, sitemap.xml and this roadmap entry.
