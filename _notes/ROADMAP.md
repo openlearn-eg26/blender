@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 360 projects, 855 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 361 projects, 857 lesson pages.
 
 ## How a project ships
 
@@ -2248,3 +2248,18 @@ Topic check: searched index, sitemap, roadmap and lesson HTML for alternator, ve
 Sources: <a href="https://assets.denso-am.eu/production/attachments/Starter-Alternator-Technical-Manual-English.pdf">DENSO Aftermarket technical manual</a>; <a href="https://www.hella.com/forvia-us/assets/documents/BI_Alternators_2026.pdf">HELLA alternator information</a>; <a href="https://www.bosch-classic.com/de/media/pdfs/downloads/lehrtafeln/en/generator_lehrtafel_bosch_en.pdf">Bosch alternator cutaway poster</a>; <a href="https://www.mahle-aftermarket.com/media/homepage/facelift/media-center/workshop/schadensbroschuere_generatoren_2020_en_final_low_.pdf">MAHLE alternator guide</a>; <a href="https://www.denso-am.eu/products/rotating-electrics/alternator">DENSO alternator overview</a>; <a href="https://per.mit.edu/wp-content/uploads/2024/02/JPtpemay04p618.pdf">Perreault and Caliskan, MIT/IEEE</a>; <a href="https://exxotest.com/content/uploads/2018/03/GU_DT-M008_EN.pdf">Exxotest alternator teaching guide</a>; <a href="https://workforce.libretexts.org/Bookshelves/Electronics_Technology/Electric_Circuits_VI_-_Experiments_%28Kuphaldt%29/04%3A_AC_Circuits/4.08%3A_Automotive_Alternator">Workforce LibreTexts alternator lesson</a>. Source ledger and notes are in the task's research workspace. AI review was unavailable: the current ChatGPT session remains gated and I did not sign in or try another AI. Primary technical sources were checked instead.
 
 Upload: one commit with two lesson pages, four JPEG images, index.html, sitemap.xml and this roadmap entry.
+
+
+## Project 361: A grooved-wick heat pipe (23 December 2026)
+
+Lessons: Inside a Grooved-Wick Heat Pipe (lesson 731, lessons/heat-pipe-components.html) and How the Wick Returns Liquid (lesson 732, lessons/heat-pipe-cycle.html). Both have a labeled 700x473 Blender render under the h1 with written alt text and a 560x330 index card.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540 at 16 samples with denoising; final labeled images are 700x473. The first is an original cutaway of a sealed axial heat pipe: envelope, grooved wick, vapor core, evaporator heat source and condenser fins. The second marks the two opposite fluid paths: vapor travels through the core toward the condenser; liquid returns along inner grooves toward the evaporator. Arrows, colors and proportions are explanatory, not to scale.
+
+Model and limits: one representative grooved-wick heat pipe. Its center passage carries vapor, while the capillary grooves return condensate. Real wick, working-fluid and envelope designs differ, and orientation/flow limits are design-dependent. No working fluid, temperature, pressure, wattage, size, application rating, installation, charging or service advice is claimed.
+
+Topic check: searched index, sitemap, roadmap and lesson HTML for heat pipe (joined, hyphenated and spaced), thermosiphon/thermosyphon, vapor/vapour chamber, phase-change tube, capillary heat and wick. No heat-pipe lesson or project exists. The lone wick match is a candle wick. Project 346's shell-and-tube exchanger transfers heat across a wall between separate fluid paths; it does not teach this sealed two-phase capillary device.
+
+Sources: <a href="https://ntrs.nasa.gov/api/citations/20150018080/downloads/20150018080.pdf">Jentung Ku, NASA introduction to heat pipes</a>; <a href="https://nescacademy.nasa.gov/downloadFile/1233">Eugene Ungar, NASA introductory course</a>; <a href="https://www.1-act.com/thermal-solutions/passive/heat-pipes/heat-pipes-101/">Advanced Cooling Technologies overview</a>; <a href="https://fti.neep.wisc.edu/fti.neep.wisc.edu/neep602/SPRING00/lecture19.pdf">University of Wisconsin heat-pipe principles</a>; <a href="http://elearn.psgcas.ac.in/nptel/courses/video/112105221/lec39.pdf">IIT Kharagpur lecture on capillary pressure</a>; <a href="https://www.mdpi.com/1996-1073/18/9/2213">Caruana and Guilizzoni, review of capillary-wick heat pipes</a>; <a href="https://celsiainc.com/heat-sink-blog/heat-pipe-design-guide/">Celsia heat-pipe design guide</a>; <a href="https://tfaws.nasa.gov/wp-content/uploads/Heat-Pipes-Short-Course.pdf">Anderson and Tarau, TFAWS short course</a>. Research notes are kept outside the public site repository.
+
+Upload: one commit with two new English lesson pages, four JPEGs, index/count and ItemList updates, two sitemap entries, and this roadmap entry.
