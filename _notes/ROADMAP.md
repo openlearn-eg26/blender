@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 372 projects, 879 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 373 projects, 881 lesson pages.
 
 ## How a project ships
 
@@ -2446,3 +2446,20 @@ Sources: <a href="https://assets.omega.com/l-omega/manuals/manualpdf/xDE-M1173.p
 AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
 
 Upload: one commit with two lessons, four images, index counters and ItemList updates, two sitemap entries and this roadmap entry.
+
+
+## Project 373: A knife gate valve (23 December 2026)
+
+Lessons: Inside a Knife Gate Valve (lesson 755, lessons/knife-gate-parts.html) and How a Knife Gate Valve Isolates Flow (lesson 756, lessons/knife-gate-isolation.html). Both pages have a labeled original 700x473 Blender render below the h1, descriptive alt text and a 560x330 index card.
+
+Renders: Blender 4.5.17 Cycles, 800x540 at 14 samples with denoising; final images are 700x473 and cards 560x330. The cutaway view shows a raised handwheel-operated gate; the second view shows it crossing the bore. The gate color is an illustration cue. Teaching models, not to scale.
+
+Model and limits: a simplified packed-stem, handwheel-operated, non-rising-stem unidirectional example. Knife gate designs vary: manufacturers document rising stems, bidirectional seats, seat cartridges and packingless sleeves as alternatives. Some are designed for slurry or suspended solids, but not every model suits every medium. The lessons omit ratings, material selection, sizing, installation, maintenance and operating procedures.
+
+Topic check: searched the current index, sitemap, roadmap and lesson corpus for knife gate, gate knife, slurry gate, knife valve and related terms. No dedicated knife gate topic existed; gate-valve mentions were within butterfly-valve lessons.
+
+Sources: <a href="https://www.orbinox.com/sites/default/files/descargas/man-ek-hk_en_10_2024.pdf">ORBINOX EK/HK knife gate valve IOM</a>; <a href="https://www.dezurik.com/wp-content/uploads/2024/10/D10523.pdf">DeZURIK KGI Iron Knife Gate Valve IOM</a>; <a href="https://www.henrypratt.com/sites/henrypratt.com/files/uploads/media/24148-fig_93_knife_gate_valve_operation_manual-rev-web.pdf">Pratt Figure 93 knife gate valve manual</a>; <a href="https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/unidirectional-knife-gates-valves-series-940-om-en-us.pdf">Bray Series 940 unidirectional knife gate IOM</a>; <a href="https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/en_iom_740.pdf">Bray Series 740 bidirectional knife gate IOM</a>; <a href="https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-KSL-LA-Slurry-Knife-Gate-Valve-Bulletin-52.00-1A_DEC2025-1.pdf">DeZURIK KSL-LA slurry valve bulletin</a>; <a href="https://msshq.org/page/SP81">MSS SP-81 official scope</a>.
+
+AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
+
+Upload: one commit with two lessons, four images, homepage counters and ItemList updates, two sitemap entries and this roadmap entry.
