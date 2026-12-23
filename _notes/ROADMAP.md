@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 375 projects, 885 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 376 projects, 887 lesson pages.
 
 ## How a project ships
 
@@ -2493,6 +2493,23 @@ Model and limits: one common AC-excited three-coil LVDT arrangement. Other desig
 Topic check: searched the index, sitemap, roadmap and full lesson corpus for LVDT, linear variable differential transformer, differential transformer, inductive displacement transducer and related position-sensor terms. None were present before this project. The existing Bourdon tube gauge is a distinct pressure-measuring mechanism.
 
 Sources: <a href='https://www.te.com/content/dam/te-com/documents/sensors/global/lvdt-tutorial.pdf'>TE Connectivity LVDT technical guide</a>; <a href='https://assets.omega.com/manuals/test-and-measurement-equipment/displacement/displacement-transducers/M1120.pdf'>Omega LD-series LVDT operator manual</a>; <a href='https://assets.omega.com/manuals/M5106.pdf'>Omega LD340 AC LVDT user guide</a>; <a href='https://www.sensata.com/sites/default/files/a/sensata-lvdt%20sensors-datasheet.pdf'>Sensata LVDT sensor datasheet</a>; <a href='https://www.analog.com/en/resources/analog-dialogue/articles/linear-variable-differential-transformers.html'>Analog Devices LVDT technical article</a>; <a href='https://www.ni.com/en/shop/data-acquisition/measuring-position-and-displacement-with-lvdts.html'>National Instruments LVDT measurement white paper</a>; <a href='https://www.crlsensors.com/pdf/techpapers_linearvariable.pdf'>Columbia Research Labs LVDT technology paper</a>; <a href='https://alliancesensors.com/faq/lvdt-position-sensor-faq'>Alliance Sensors LVDT technical FAQ</a>.
+
+AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
+
+Upload: one commit with two lessons, four images, updated homepage counters and ItemList, two sitemap entries and this roadmap entry.
+
+
+## Project 376: A Pelton impulse turbine (23 December 2026)
+
+Lessons: Inside a Pelton Impulse Turbine (lesson 761, lessons/pelton-turbine-parts.html) and How a Pelton Turbine Turns a Jet (lesson 762, lessons/pelton-jet-bucket-action.html). Both pages have an original labeled 700x473 Blender render below the heading, descriptive alt text and a 560x330 index card.
+
+Renders: Blender 4.5.17 Cycles, 800x540 at 14 samples with denoising; final images are 700x473 and cards 560x330. The first view shows a simplified one-nozzle runner and split bucket. The second shows an incoming jet, a central splitter and qualitative paths through two curved bucket halves. Not to scale.
+
+Model and limits: one illustrative impulse-turbine arrangement. Real machines vary in nozzle count, shaft orientation, casing and bucket geometry. The lessons do not provide ratings, dimensions, efficiency, head or discharge values, or design, installation, operation or maintenance procedures.
+
+Topic check: searched current index, sitemap, roadmap and the full lesson corpus for Pelton, impulse turbine, water turbine, hydroturbine and related terms. No dedicated Pelton turbine project was present; the one historical mention was a prior topic-check note, not a Pelton lesson.
+
+Sources: <a href='https://www.voith.com/corp-en/VH_Pelton-turbines_20_vvk_VH3371_en.pdf'>Voith Pelton turbines technical brochure</a>; <a href='https://litostrojhydro.ca/wp-content/uploads/2023/05/Litostroj-Power_Pelton.pdf'>Litostroj Power Pelton turbine brochure</a>; <a href='https://mhylab.com/images/public/images/Hydroscoop%20Plaquettes/PROMO-DPR-1612Rev0%20Mhylab_TurbinesPelton_2016_ENG.pdf'>Mhylab Pelton Turbines brochure</a>; <a href='https://downloads.unido.org/ot/48/19/4819457/15001-20000_17119.pdf'>UNIDO Guidelines for Application of Small Hydraulic Turbines</a>; <a href='https://eprints.lancs.ac.uk/id/eprint/131009/4/2018petleyphd.pdf'>Lancaster University Pelton flow dissertation</a>; <a href='https://conference.ioe.edu.np/publications/ioegc12/IOEGC-12-128-12185.pdf'>Tribhuvan University study of Pelton bucket splitter flow</a>; <a href='https://www.erlach-erlach.com/en/pelton-turbine/'>Erlach Pelton turbine technical overview</a>; <a href='https://www.erlach-erlach.com/downloads/2012_Viennahydro_Erlach_New-Pelton-Concept_Full-Paper.md'>Erlach New Pelton Concept paper</a>.
 
 AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
 
