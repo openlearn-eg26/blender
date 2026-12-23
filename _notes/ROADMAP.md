@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 356 projects, 847 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 357 projects, 849 lesson pages.
 
 ## How a project ships
 
@@ -2186,5 +2186,20 @@ Model: one symmetric open bevel-gear differential. The drive pinion turns a ring
 Topic check: searched the index, sitemap, roadmap and lesson corpus for open differential, differential gear, car/automotive differential, bevel differential and differential carrier. No dedicated automotive differential topic was found. Project 304 teaches bevel-gear pitch geometry and Project 305 a differential screw; neither covers the carrier/spider/side-gear mechanism.
 
 Sources: <a href="https://mechanics.ju.se/MachineElements/transmissions.html">Jönköping University Applied Mechanics</a>; <a href="https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/symposia_1/downloads_11/Schaeffler_Kolloquium_2010_06_en.pdf">Schaeffler Symposium 2010 differential paper</a>; <a href="https://web.mit.edu/2.972/www/reports/differential/differential.html">MIT 2.972 differential explainer</a>; <a href="https://archive.nptel.ac.in/content/storage2/courses/108103009/module3/lec8/5.html">NPTEL drivetrain lesson</a>; <a href="https://www.math.stonybrook.edu/~tony/whatsnew/column/antikyth-junk2/diff5.html">Stony Brook University mathematical explanation</a>; <a href="http://turbolab.hanyang.ac.kr/2021_Spring_DME3051_Afternoon_Differential%20Gears_61pg.pdf">Hanyang University differential-gear presentation</a>. Source claim limits and audit notes are in the task research workspace.
+
+Upload: one commit with two lessons, four images, index.html, sitemap.xml and this roadmap.
+
+
+## Project 357: A thermostatic expansion valve (23 December 2026)
+
+Lessons: Inside a Thermostatic Expansion Valve (lesson 723, lessons/thermostatic-expansion-valve.html) and How a TXV Responds to Superheat (lesson 724, lessons/txv-superheat-response.html). Both use labeled 700x473 Blender renders under the h1 with written alt text.
+
+Renders: Blender 4.5.17 LTS Cycles, 800x540 at 14 samples with denoising; exported to 700x473 lesson images and 560x330 cards. The first shows a representative externally equalized valve feeding a short schematic evaporator coil, with outlet bulb, capillary, diaphragm power element, spring, needle/seat and separate equalizer. The second compares lower and higher outlet-superheat states with smaller and larger illustrative metering gaps. The arrows and geometry are explanatory, not measured.
+
+Model: one simplified externally equalized thermostatic expansion valve. Bulb charge pressure tends to open its metering valve; spring and evaporator-outlet pressure oppose it. Higher outlet superheat raises the bulb signal; lower superheat reduces it. Actual valve designs can use internal equalization, balanced ports or additional pressure forces, and control response is dynamic. No refrigerant-specific pressure/temperature values, sizing, fitment, charging, installation, inspection or repair instructions are claimed.
+
+Topic check: searched the index, sitemap, roadmap and lesson corpus for thermostatic/thermal expansion valve, refrigerant metering valve, superheat, sensing bulb, evaporator pressure and whole-word TXV/TEV. No existing page or project teaches this mechanism. Project 351 covers a float-operated tank-fill valve; Project 352 a solenoid fuel injector; neither controls refrigerant flow from evaporator-outlet superheat.
+
+Sources: <a href="https://assets.danfoss.com/documents/latest/50825/AX266348279899en-000101.pdf">Danfoss Fitters Notes</a>; <a href="https://www.parker.com/content/dam/Parker-com/Literature/Sporlan/Sporlan-pdf-files/Sporlan-pdf-010/10-9.pdf">Parker/Sporlan Bulletin 10-9</a>; <a href="https://www.danfoss.com/en-us/service-and-support/case-stories/dcs/how-thermostatic-expansion-valves-work/">Danfoss TXV explanation</a>; <a href="http://elearn.psgcas.ac.in/nptel/courses/video/112105128/lec31.pdf">NPTEL/IIT Kharagpur Lecture 31</a>; <a href="https://www.ideals.illinois.edu/items/11892/bitstreams/43262/data.pdf">University of Illinois ACRC TR-138</a>; <a href="https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=1820&amp;context=iracc">Purdue-hosted 2006 paper on bulb-charge response</a>; <a href="https://assets.danfoss.com/documents/latest/56993/BE000086418785en-000501.pdf">Danfoss refrigeration-plant guide</a>; <a href="https://docs.johnsoncontrols.com/ductedsystems/r/TempMaster/en-US/Application-Guide-Variable-Air-Volume-for-Rooftop-Units/2020-11-03/Components-and-operation/Thermostatic-expansion-valve-TXV">Johnson Controls application guide</a>. Detailed source scope and the differing pressure-balance models are in the task research notes.
 
 Upload: one commit with two lessons, four images, index.html, sitemap.xml and this roadmap.
