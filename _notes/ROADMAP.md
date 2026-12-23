@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 376 projects, 887 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 377 projects, 889 lesson pages.
 
 ## How a project ships
 
@@ -2512,5 +2512,20 @@ Topic check: searched current index, sitemap, roadmap and the full lesson corpus
 Sources: <a href='https://www.voith.com/corp-en/VH_Pelton-turbines_20_vvk_VH3371_en.pdf'>Voith Pelton turbines technical brochure</a>; <a href='https://litostrojhydro.ca/wp-content/uploads/2023/05/Litostroj-Power_Pelton.pdf'>Litostroj Power Pelton turbine brochure</a>; <a href='https://mhylab.com/images/public/images/Hydroscoop%20Plaquettes/PROMO-DPR-1612Rev0%20Mhylab_TurbinesPelton_2016_ENG.pdf'>Mhylab Pelton Turbines brochure</a>; <a href='https://downloads.unido.org/ot/48/19/4819457/15001-20000_17119.pdf'>UNIDO Guidelines for Application of Small Hydraulic Turbines</a>; <a href='https://eprints.lancs.ac.uk/id/eprint/131009/4/2018petleyphd.pdf'>Lancaster University Pelton flow dissertation</a>; <a href='https://conference.ioe.edu.np/publications/ioegc12/IOEGC-12-128-12185.pdf'>Tribhuvan University study of Pelton bucket splitter flow</a>; <a href='https://www.erlach-erlach.com/en/pelton-turbine/'>Erlach Pelton turbine technical overview</a>; <a href='https://www.erlach-erlach.com/downloads/2012_Viennahydro_Erlach_New-Pelton-Concept_Full-Paper.md'>Erlach New Pelton Concept paper</a>.
 
 AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
+
+Upload: one commit with two lessons, four images, updated homepage counters and ItemList, two sitemap entries and this roadmap entry.
+
+
+## Project 377: A thermoelectric cooler module (23 December 2026)
+
+Lessons: Inside a Thermoelectric Cooler Module (lesson 763, lessons/thermoelectric-cooler-parts.html) and How a Peltier Module Moves Heat (lesson 764, lessons/peltier-heat-movement.html). Both pages have an original labeled 700x473 Blender render below the heading, descriptive alt text and a 560x330 index card.
+
+Renders: Blender 4.5.17 Cycles, 800x540 at 14 samples with denoising; final images are 700x473 and cards 560x330. The first view is an exploded, simplified arrangement of ceramic plates, alternating P/N legs and conductive tabs. The second marks one qualitative heat-flow direction between contrasting faces. Not to scale.
+
+Model and limits: a representative single-stage thermoelectric cooler module, not a manufacturer's exact layout. The view illustrates one current-direction example. Reversing current reverses heat-movement direction. The lessons provide no ratings, electrical values, temperatures, performance estimates, wiring, controller design, heat-sink sizing, mounting, installation, operating or safety procedures.
+
+Topic check: searched the current index, sitemap, roadmap and full lesson corpus for Peltier, thermoelectric cooler, thermoelectric module, TEC and thermoelectric generator terms. No dedicated project was present. Project 368 is a thermocouple, which senses a temperature difference; this project covers a powered heat-pumping module.
+
+Sources: <a href='https://thermal.ferrotec.com/technology/thermoelectric-reference-guide/thermalref01/'>Ferrotec Intro to Thermoelectric Cooling</a>; <a href='https://thermal.ferrotec.com/technology/thermoelectric-reference-guide/thermalref02/'>Ferrotec Basic Thermoelectric Principles</a>; <a href='https://lairdthermal.com/sites/default/files/ckfinder/files/resources/Handbooks/Thermoelectric-Handbook-1120.pdf'>Laird Thermal Systems Thermoelectric Handbook</a>; <a href='https://www.sameskydevices.com/catalog/resource/peltier-app-note.pdf'>Same Sky CUI Devices Peltier Application Note</a>; <a href='https://www.coherent.com/resources/datasheet/materials/related-resources/thermoelectrics/thermoelectric-cooling-systems-design-guide-br.pdf'>Coherent Thermoelectric Cooling Systems Design Guide</a>; <a href='https://www.tec-microsystems.com/Download/Docs/TEC_FAQ_TCM.pdf'>TEC Microsystems Thermoelectric Coolers FAQ</a>; <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5698447/'>Scientific Reports TEC equivalent-model research paper</a>; <a href='https://www.physics.utoronto.ca/~phy224_324/experiments/thermoelectricity/Thermoelectricity.pdf'>University of Toronto Thermoelectricity laboratory handout</a>.
 
 Upload: one commit with two lessons, four images, updated homepage counters and ItemList, two sitemap entries and this roadmap entry.
