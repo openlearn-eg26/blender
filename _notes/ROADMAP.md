@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 378 projects, 891 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 381 projects, 897 lesson pages.
 
 ## How a project ships
 
@@ -2572,3 +2572,18 @@ Topic check: at the baseline commit, scanned the homepage index, sitemap, roadma
 Sources: <a href='https://www.endress.com/en/support-overview/learning-center/flow-measuring-principle-emf'>Endress+Hauser electromagnetic flow measuring principle</a> (2024); <a href='https://library.e.abb.com/public/7416d018e1570f39c1257b0c0055154a/OI_FEX300_FEX500-EN-D-07_2011.pdf'>ABB ProcessMaster/HygienicMaster manual</a> (2011); <a href='https://www.usbr.gov/tsc/techreferences/mands/wmm/chap14_06.html'>U.S. Bureau of Reclamation Water Measurement Manual, Chapter 14, Section 6</a>; <a href='https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=5000143K.TXT'>U.S. EPA/NBS recommended practice for wastewater plants</a> (1984); <a href='https://publications.aiche.org/system/files/cep/2010/5/Understanding-Electromagnetic-Flowmeters/files/20100542.pdf'>AIChE, Understanding Electromagnetic Flowmeters</a> (2010, by an ABB employee); <a href='https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=9345&context=etd'>Utah State University dissertation on electromagnetic flowmeters</a> (2021). The government manuals are used only for the general principle/conductivity requirement, not their procedures or product performance claims. The ABB manual describes an older product family; the AIChE author is affiliated with ABB; the dissertation's application is water measurement.
 
 Upload: one commit with two lessons, four images, updated homepage counters and ItemList, two sitemap entries and this roadmap entry.
+
+
+## Project 381: An ultrasonic transit-time flowmeter (24 December 2026)
+
+Lessons: Inside an Ultrasonic Transit-Time Flowmeter (lesson 771, lessons/ultrasonic-flowmeter-parts.html) and How Transit-Time Measurement Reveals Flow (lesson 772, lessons/ultrasonic-flowmeter-transit-time.html). Both pages include an original labeled 700x473 Blender render below the h1 and a 560x330 project card image.
+
+Renders: Blender 4.5.18 Cycles, 800x540 at 24 samples with denoising; exported at 700x473 and 560x330. One image shows a simplified pipe section with a paired sensor arrangement, one diagonal acoustic path and a schematic signal converter. The second compares pulse travel with and against fluid flow along the same path. Labels are large enough to read on a phone. Not to scale or measured data.
+
+Model and limits: one illustrative inline, single-path arrangement. Actual meter families can use several paths, different sensor geometry, or clamp-on sensors outside the pipe. The lessons distinguish transit-time from Doppler measurement and give no formulas, timing values, performance claims, selection advice, installation, setup or operating procedures.
+
+Topic check: searched the current homepage index, sitemap, roadmap and every lesson for ultrasonic flowmeter, ultrasonic flow meter, transit-time flowmeter, acoustic flowmeter, Doppler flowmeter and clamp-on flowmeter variants. No dedicated ultrasonic-flowmeter project or lesson was present; Project 380's earlier topic-check note names ultrasonic-flowmeter variants as a related search term and also found no matching topic. Wankel rotary engine was rejected as a candidate because Project 350 already covers it.
+
+Sources: <a href='https://www.endress.com/en/support-overview/learning-center/flow-principle-animation-ultrasonic'>Endress+Hauser ultrasonic flow measuring principle overview</a> (2024); <a href='https://www.endress.com/en/support-overview/learning-center/flow-measuring-principle-ultrasonic-methods'>Endress+Hauser overview of ultrasonic measurement methods</a> (2024); <a href='https://bdih-download.endress.com/file/97eeb0a2263d7eaca7b74de35181ca8d/TI01504DEN_0224-00.pdf'>Endress+Hauser Proline Prosonic Flow P 500 technical information</a> (2024, clamp-on product family); <a href='https://www.emerson.com/is/content/emerson/en/measurement-instrumentation/technical/products/flow-ultrasonic/documents/doc-rosemount-00809-0200-3810.pdf'>Emerson Rosemount 3810 Series manual</a> (Rev. AD, 2025); <a href='https://cdn.krohne.com/pick2/tagged_docs/TD_OPTISONIC3400_en_260631_4002037608_R08.pdf'>KROHNE OPTISONIC 3400 datasheet</a> (June 2026); <a href='https://cdn.krohne.com/dlc/BR_ULTRASONIC_en_72.pdf'>KROHNE Fundamentals of Ultrasonic Flow Measurement</a> (2000/2001, older technical paper); <a href='https://strathprints.strath.ac.uk/70115/1/Kang_etal_IEEE_IUS_2019_A_novel_mathematical_model_for_transit_time_ultrasonic.pdf'>Warwick and Strathclyde researchers, A Novel Mathematical Model for Transit-Time Ultrasonic Flow Measurement</a> (2019). Product manuals and datasheets are used only for the principle and examples of layout variation; no product figures are repeated.
+
+Upload: one commit with two lessons, four images, updated homepage counts and ItemList, two sitemap entries and this roadmap entry.
