@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 367 projects, 869 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 368 projects, 871 lesson pages.
 
 ## How a project ships
 
@@ -2357,6 +2357,23 @@ Model and limits: one minimal four-coil permanent-magnet stepper with a one-pole
 Topic check: searched index, sitemap, roadmap and lessons for stepper, step angle, brushless and reluctance. No stepper lesson existed; Projects 347 and 363 cover brushed DC and induction motors.
 
 Sources: <a href="https://hibp.ecse.rpi.edu/~connor/education/IEE/lectures/Lecture_8_Stepper_motors.pdf">RPI Lecture 8: Stepper Motors</a>; <a href="https://users.ece.utexas.edu/~valvano/Datasheets/StepperBasic.pdf">Valvano / Industrial Circuits stepper basics</a>; <a href="https://www.ece.rice.edu/~jdw/435/slides/slides3.pdf">Rice ELEC 435 permanent-magnet stepper slides</a>; <a href="https://www.orientalmotor.com/stepper-motors/technology/stepper-motor-basics.html">Oriental Motor stepper motor basics</a>; <a href="https://www.faulhaber.com/fileadmin/Import/Media/AN001_EN.pdf">Faulhaber stepper motor basics</a>; <a href="https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ApplicationNotes/ApplicationNotes/00907a.pdf">Microchip AN907 stepping motor fundamentals</a>; <a href="https://www.orientalmotor.eu/system/files/document/tech/technicalmanual_stepping_10e.pdf">Oriental Motor stepper technical manual</a>.
+
+AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
+
+Upload: one commit with two lessons, four images, index counters and ItemList updates, two sitemap entries and this roadmap entry.
+
+
+## Project 368: A thermocouple (23 December 2026)
+
+Lessons: Inside a Thermocouple Circuit (lesson 745, lessons/thermocouple-parts.html) and How a Thermocouple Makes a Voltage (lesson 746, lessons/thermocouple-voltage.html). Both pages have a labeled 700x473 Blender render below the h1, descriptive alt text and a 560x330 index card.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540 at 16 samples with denoising; images 700x473, cards 560x330. The first shows two dissimilar wires joined at a bead, running to a voltmeter at rest. The second shows the junction heated and the needle deflected. Shapes and proportions are explanatory, not to scale.
+
+Model and limits: one simplified thermocouple circuit. The voltage reflects the temperature difference between the measuring junction and the reference end at the meter; cold-junction compensation is mentioned, not detailed. No thermocouple type, range, voltage value or wiring advice is given.
+
+Topic check: searched index, sitemap, roadmap and lessons for thermocouple, Seebeck, voltmeter, thermistor and pyrometer. None existed. Project 301 teaches a bimetallic strip, which senses temperature by bending, not by voltage.
+
+Sources: <a href="https://www.allaboutcircuits.com/technical-articles/thermocouple-basics-using-the-seebeck-effect-for-temperature-measurement/">All About Circuits: thermocouple basics</a>; <a href="https://www.analog.com/media/en/technical-documentation/application-notes/an-369.pdf">Analog Devices AN-369</a>; <a href="https://www.ti.com/lit/an/sbaa274a/sbaa274a.pdf">Texas Instruments: basic guide to thermocouple measurements</a>; <a href="https://www.us.endress.com/en/support-overview/learning-center/thermocouples-explained">Endress+Hauser: thermocouples explained</a>; <a href="https://www.me.psu.edu/cimbala/me345/Lectures/Temperature_measurement.pdf">Penn State ME 345 temperature measurement lecture</a>; <a href="https://public.websites.umich.edu/~bkerkez/courses/cee575/Handouts/theormocouples.pdf">University of Michigan thermocouple theory handout</a>; <a href="https://www.analog.com/en/resources/technical-articles/cold-junction-compensation-in-thermocouple-guide.html">Analog Devices: cold-junction compensation guide</a>.
 
 AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
 
