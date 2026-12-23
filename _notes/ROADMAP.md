@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 377 projects, 889 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 378 projects, 891 lesson pages.
 
 ## How a project ships
 
@@ -2527,5 +2527,20 @@ Model and limits: a representative single-stage thermoelectric cooler module, no
 Topic check: searched the current index, sitemap, roadmap and full lesson corpus for Peltier, thermoelectric cooler, thermoelectric module, TEC and thermoelectric generator terms. No dedicated project was present. Project 368 is a thermocouple, which senses a temperature difference; this project covers a powered heat-pumping module.
 
 Sources: <a href='https://thermal.ferrotec.com/technology/thermoelectric-reference-guide/thermalref01/'>Ferrotec Intro to Thermoelectric Cooling</a>; <a href='https://thermal.ferrotec.com/technology/thermoelectric-reference-guide/thermalref02/'>Ferrotec Basic Thermoelectric Principles</a>; <a href='https://lairdthermal.com/sites/default/files/ckfinder/files/resources/Handbooks/Thermoelectric-Handbook-1120.pdf'>Laird Thermal Systems Thermoelectric Handbook</a>; <a href='https://www.sameskydevices.com/catalog/resource/peltier-app-note.pdf'>Same Sky CUI Devices Peltier Application Note</a>; <a href='https://www.coherent.com/resources/datasheet/materials/related-resources/thermoelectrics/thermoelectric-cooling-systems-design-guide-br.pdf'>Coherent Thermoelectric Cooling Systems Design Guide</a>; <a href='https://www.tec-microsystems.com/Download/Docs/TEC_FAQ_TCM.pdf'>TEC Microsystems Thermoelectric Coolers FAQ</a>; <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5698447/'>Scientific Reports TEC equivalent-model research paper</a>; <a href='https://www.physics.utoronto.ca/~phy224_324/experiments/thermoelectricity/Thermoelectricity.pdf'>University of Toronto Thermoelectricity laboratory handout</a>.
+
+Upload: one commit with two lessons, four images, updated homepage counters and ItemList, two sitemap entries and this roadmap entry.
+
+
+## Project 378: An air-operated double-diaphragm pump (23 December 2026)
+
+Lessons: Inside an Air-Operated Double-Diaphragm Pump (lesson 765, lessons/aodd-pump-parts.html) and How an AODD Pump Alternates Flow (lesson 766, lessons/aodd-pump-cycle.html). Both pages have an original labeled 700x473 Blender render below the heading, descriptive alt text and a 560x330 index card.
+
+Renders: Blender 4.5.17 Cycles, 800x540 at 16 samples with denoising; final images are 700x473 and cards 560x330. The cutaway uses one simplified air-distribution valve, two linked diaphragms, two liquid chambers, shared inlet and discharge manifolds, and four ball checks. The cycle view shows one illustrative phase with one chamber discharging while the other draws in liquid. Not to scale.
+
+Model and limits: a representative AODD arrangement only. Manufacturer layouts, air-valve internals, check-valve style, manifolds and housings vary. No ratings, dimensions, pressure, output, fluid compatibility, installation, operation, troubleshooting, maintenance or safety procedures are provided.
+
+Topic check: searched the current index, sitemap, roadmap and every lesson for AODD, air-operated double-diaphragm pump, double-diaphragm pump, pneumatic diaphragm pump, diaphragm pump and membrane pump. No dedicated diaphragm-pump project was present. Existing projects cover axial-piston, gerotor, centrifugal, peristaltic, scroll-compressor and external-gear mechanisms.
+
+Sources: <a href='http://wwwd.graco.com/training/concept_and_theory/Double%20Dia.%20Pumps%20v3.pdf'>Double Diaphragm Pumps</a>; <a href='https://www.arozone.com/en/technologies/how-diaphragm-pumps-work/'>How Pneumatic Diaphragm Pumps Work | ARO</a>; <a href='https://wilden-pumps.co.uk/sites/default/files/2018-10/ENGLISH_PUG_II_Complete_Web_14.pdf'>4946 WIL PUG II.indb</a>; <a href='https://www.psgdover.com/docs/default-source/wilden-docs/brochures/wilden-pro-flo-series-brochure.pdf'>Working Principle of Wilden AODD Pumps</a>; <a href='https://www.sandpiperpump.com/about/why-aodd'>Air-Operated Double-Diaphragm (AODD) Pumping Technology│SANDPIPER</a>; <a href='https://publications.aiche.org/system/files/cep/2002/8/Numerical-Simulation-of-Reciprocating-Pumps-and-Air-Operated-Motors/files/20020854.pdf'>Numerical Simulation of Reciprocating Pumps and Air-Operated Motors</a>; <a href='https://www.mdpi.com/2073-8994/15/11/2091'>A Review of the Development and Research Status of Symmetrical Diaphragm Pumps</a>.
 
 Upload: one commit with two lessons, four images, updated homepage counters and ItemList, two sitemap entries and this roadmap entry.
