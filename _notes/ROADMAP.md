@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 370 projects, 875 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 371 projects, 877 lesson pages.
 
 ## How a project ships
 
@@ -2408,6 +2408,23 @@ Model and limits: absorbed photons can create mobile electron-hole pairs. The bu
 Topic check: searched the current index, sitemap, roadmap and all lesson pages for solar, photovoltaic, PV cell, photocell, photodiode and related terms. None were present before this project.
 
 Sources: <a href="https://docs.nlr.gov/docs/legosti/old/1448.pdf">NREL/SERI, Basic Photovoltaic Principles and Methods</a>; <a href="https://ocw.mit.edu/courses/2-627-fundamentals-of-photovoltaics-fall-2013/c40219d98304b76ab5344ce6b13784d8_qIJx2PRGKqw.pdf">MIT OpenCourseWare, Solar Cell Operation</a>; <a href="https://www.cei.washington.edu/education/science-of-solar/solar-cell-basics/">University of Washington Clean Energy Institute, Solar Cell Basics</a>; <a href="https://www.eia.gov/energyexplained/solar/photovoltaics-and-electricity.php">U.S. Energy Information Administration, Photovoltaics and Electricity</a>; <a href="https://www.energy.gov/cmei/systems/articles/pv-cells-101-primer-solar-photovoltaic-cell">Department of Energy, PV Cells 101 primer</a>; <a href="https://www.energy.gov/cmei/systems/solar-photovoltaic-cell-basics">Department of Energy, Solar Photovoltaic Cell Basics</a>; <a href="https://www.nrel.gov/news/video/text-silicon-pv">National Renewable Energy Laboratory, Silicon PV lecture text</a>; <a href="https://docs.nlr.gov/docs/legosti/old/16319.pdf">NREL/SERI, Photovoltaic Fundamentals</a>.
+
+AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
+
+Upload: one commit with two lessons, four images, index counters and ItemList updates, two sitemap entries and this roadmap entry.
+
+
+## Project 371: A strain-gauge load cell (23 December 2026)
+
+Lessons: Inside a Bending-Beam Load Cell (lesson 751, lessons/bending-beam-load-cell.html) and How Strain Changes Gauge Resistance (lesson 752, lessons/strain-gauge-resistance.html). Both pages have a labeled 700x473 Blender render below the h1, descriptive alt text and a 560x330 index card.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540 at 16 samples with denoising; final images are 700x473 and cards 560x330. The parts view shows a fixed mount, elastic bending beam, bonded foil-gauge grid and load pad. The second view exaggerates downward beam deflection and shows the upper gauge surface stretching.
+
+Model and limits: one simplified cantilever-style bending-beam load cell. Force flexes the elastic element, surface strain transfers to the bonded gauge and its electrical resistance changes. Other load-cell forms and gauge layouts exist. No capacity, rated output, wiring, readout circuit, installation, calibration or test procedure is given.
+
+Topic check: before this entry, the current index, sitemap, roadmap and lesson corpus had no load-cell, strain-gauge or Wheatstone-bridge lesson or project.
+
+Sources: <a href="https://www.instmc.org/_userfiles/pages/files/npl%20gpg/guide_to_the_measurement_of_force.pdf">NPL and InstMC, Guide to the Measurement of Force</a>; <a href="https://public.websites.umich.edu/bkerkez/courses/cee575/Handouts/2omega-straingage.pdf">University of Michigan-hosted Practical Strain Gage Measurements</a>; <a href="https://courses.washington.edu/me354a/straingage.pdf">University of Washington Notes on Strain Gages</a>; <a href="https://www.hbm.com/fileadmin/mediapool/files/technical-articles-technotes-white-papers/charac_force_final_en_complete.pdf">HBM, Important Characteristics of Force Transducers</a>; <a href="https://www.ni.com/en/shop/data-acquisition/sensor-fundamentals/measuring-load-with-bridge-based-sensors.html">National Instruments, Measuring Load with Bridge-Based Sensors</a>; <a href="https://www.intertechnology.com/Vishay/pdfs/StudentManual.pdf">Vishay Micro-Measurements, Strain Gage Technology Student Manual</a>; <a href="https://archive.nptel.ac.in/content/storage2/courses/112103174/module2/lec4/4.html">NPTEL, Strain Gauge as a Force Sensor</a>; <a href="https://www.flintec.com/uk/learn/weight-sensor/load-cell">Flintec, What Is a Load Cell and How Does It Work?</a>.
 
 AI review: unavailable (ChatGPT session locked, Gemini prohibited); checked against primary technical sources.
 
