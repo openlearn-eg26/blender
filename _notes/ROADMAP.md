@@ -2761,3 +2761,16 @@ Sources: <a href="https://www.energy.gov/cmei/fuels/hydrogen-production-electrol
 
 Upload: two lesson pages, four images, homepage project section, counters and ItemList, two sitemap URLs and this roadmap entry.
 
+
+
+## Project 394: A Savonius wind rotor (2026-12-24)
+
+Lessons 797 and 798: `lessons/savonius-rotor-parts.html` and `lessons/savonius-drag-path.html`. The project adds two Blender 4.5.18 LTS Cycles teaching images at 700x473 and 560x330 card crops. The first labels the vertical shaft and two opposing curved cups. The second marks one wind direction and the qualitative difference between drag on a concave advancing face and a rounded return face. Arrows are explanatory, not airflow or force simulation.
+
+Topic check before selection: checked the current live index and sitemap and scanned the local index, roadmap and all 921 lesson files for Savonius, vertical-axis wind, vertical axis wind, drag-based wind rotor, wind turbine, windmill, wind rotor and half-cylinder phrases. No Savonius rotor or wind-turbine lesson was found. Project 385 is a turbine flowmeter, Project 308 a gerotor pump, and Project 67 a wind chime; none is the same wind-driven drag rotor. The cyclone-separator candidate was discarded because Project 162 already covers it.
+
+Scope: one simple two-cup rotor viewed as a teaching mechanism. No dimensions, performance figures, generator or electrical system, product design, construction, installation, operating, maintenance or safety directions. The scheme is not to scale, and the airflow/drag arrows are qualitative.
+
+Sources: <a href="https://journals.sagepub.com/doi/10.1177/0957650913480992" rel="noopener noreferrer">Roy and Saha, Review of experimental investigations into the design, performance and optimization of the Savonius rotor (2013)</a>; <a href="https://www.mdpi.com/1996-1073/17/15/3708" rel="noopener noreferrer">Chitura, Mukumba and Lethole, Enhancing the Performance of Savonius Wind Turbines: A Review of Advances Using Multiple Parameters (Energies, 2024)</a>; <a href="https://link.springer.com/article/10.1007/s42452-025-07627-5" rel="noopener noreferrer">Sengupta, Rakshit and Majumder, A comprehensive review on various approaches for performance improvement of Savonius wind turbines (Discover Applied Sciences, 2025)</a>; <a href="https://ocw.mit.edu/courses/ec-711-d-lab-energy-spring-2011/184c0fc86a104f97fddefdc5bd119127_MITEC_711S11_lab5.pdf" rel="noopener noreferrer">MIT OpenCourseWare, D-Lab Energy, Lab 5 Instructions: Build Your Own Wind Turbine (handout credits the Pembina Institute)</a>; <a href="https://revistas.utp.edu.co/index.php/revistaciencia/article/download/20411/14691/69551" rel="noopener noreferrer">Design, assembly and experimental tests of a Savonius type wind turbine (Scientia et Technica, Universidad Tecnológica de Pereira, 2019)</a>.
+
+No Gemini or ChatGPT review was made or claimed.
