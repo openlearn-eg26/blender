@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 381 projects, 897 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 382 projects, 899 lesson pages.
 
 ## How a project ships
 
@@ -2587,3 +2587,19 @@ Topic check: searched the current homepage index, sitemap, roadmap and every les
 Sources: <a href='https://www.endress.com/en/support-overview/learning-center/flow-principle-animation-ultrasonic'>Endress+Hauser ultrasonic flow measuring principle overview</a> (2024); <a href='https://www.endress.com/en/support-overview/learning-center/flow-measuring-principle-ultrasonic-methods'>Endress+Hauser overview of ultrasonic measurement methods</a> (2024); <a href='https://bdih-download.endress.com/file/97eeb0a2263d7eaca7b74de35181ca8d/TI01504DEN_0224-00.pdf'>Endress+Hauser Proline Prosonic Flow P 500 technical information</a> (2024, clamp-on product family); <a href='https://www.emerson.com/is/content/emerson/en/measurement-instrumentation/technical/products/flow-ultrasonic/documents/doc-rosemount-00809-0200-3810.pdf'>Emerson Rosemount 3810 Series manual</a> (Rev. AD, 2025); <a href='https://cdn.krohne.com/pick2/tagged_docs/TD_OPTISONIC3400_en_260631_4002037608_R08.pdf'>KROHNE OPTISONIC 3400 datasheet</a> (June 2026); <a href='https://cdn.krohne.com/dlc/BR_ULTRASONIC_en_72.pdf'>KROHNE Fundamentals of Ultrasonic Flow Measurement</a> (2000/2001, older technical paper); <a href='https://strathprints.strath.ac.uk/70115/1/Kang_etal_IEEE_IUS_2019_A_novel_mathematical_model_for_transit_time_ultrasonic.pdf'>Warwick and Strathclyde researchers, A Novel Mathematical Model for Transit-Time Ultrasonic Flow Measurement</a> (2019). Product manuals and datasheets are used only for the principle and examples of layout variation; no product figures are repeated.
 
 Upload: one commit with two lessons, four images, updated homepage counts and ItemList, two sitemap entries and this roadmap entry.
+
+## Project 382: A vortex flowmeter (24 December 2026)
+
+Lessons: Inside a Vortex Flowmeter (lesson 773, lessons/vortex-flowmeter-parts.html) and How Vortex Shedding Becomes a Flow Signal (lesson 774, lessons/vortex-flowmeter-signal.html). Both pages include an original labeled 700x473 Blender render below the heading, descriptive alt text and a 560x330 index card.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540 base renders at 24 samples with denoising; final images are 700x473 and cards are 560x330. The parts view shows a simplified cutaway inline tube, one shedder bar, one piezo pickup and an integrated signal converter. The principle view adds a qualitative flow arrow, alternating wake rings and a schematic pulse display. The rings are an educational diagram, not CFD or measured data. Not to scale.
+
+Model and limits: one simplified inline vortex meter with a piezoelectric pickup example. Sensor technologies, body geometries, converter locations and product layouts vary. The lessons explain the qualitative shedding-frequency signal chain but include no formulas, measured values, product performance, sizing, selection, calibration, installation, setup, operation or maintenance instructions.
+
+Topic check: searched the baseline homepage index, sitemap, roadmap and every lesson for vortex flowmeter, vortex flow meter, vortex shedding, bluff body and swirl meter terms. No dedicated matching project or lesson was present. The neighboring Coriolis, electromagnetic and transit-time ultrasonic projects cover distinct sensing principles.
+
+Sources: <a href="https://www.yokogawa.com/library/resources/tutorials/vortex-flowmeters-measurement-principle-and-measured-fluids/">Yokogawa vortex-flowmeter principle tutorial</a>; <a href="https://www.endress.com/en/support-overview/learning-center/flow-measuring-principle-vortex">Endress+Hauser vortex measuring principle</a>; <a href="https://www.endress.com/en/support-overview/learning-center/flow-measuring-principle-vortex-sensors">Endress+Hauser vortex sensor overview</a>; <a href="https://www.emerson.com/is/content/emerson/en/measurement-instrumentation/technical/products/flow--vortex/documents/dl-micro-motion-8800-7201612.pdf">Emerson Rosemount 8800D reference manual</a> (model-family example); <a href="https://library.e.abb.com/public/b8f39cd08cab4427a8ff5e0a9fd5ca55/DS_FSV430_450_EN_J.pdf">ABB VortexMaster data sheet</a>; <a href="https://cdn.krohne.com/pick2/tagged_docs/TD_OPTISWIRL4200_en_250217_4003952212_R12.pdf">KROHNE OPTISWIRL 4200 technical datasheet</a> (model-family variation example); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8309587/">2021 peer-reviewed study on shedder shape and meter behavior</a>. Sources are used for the general mechanism and scoped design variations, not product specifications.
+
+AI review: unavailable (Gemini is restricted on the owner's account; no separate ChatGPT review session available); checked against the linked technical sources.
+
+Upload: two lessons, four image files, updated homepage counters and ItemList, two sitemap entries and this roadmap entry.
