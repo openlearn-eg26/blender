@@ -2803,3 +2803,16 @@ Sources: <a href="https://standexdetect.com/resources/reed-technology-academy/re
 No Gemini or ChatGPT review was used.
 
 Upload: two lesson pages, four images, homepage section and counters, ItemList, two sitemap entries and this roadmap entry.
+
+
+## Project 397: A water-jet eductor (2026-12-24)
+
+Lessons 803 and 804: `lessons/water-jet-eductor-parts.html` and `lessons/water-jet-eductor-flow.html`. Both use original Blender 4.5.18 LTS Cycles renders, exported as 700x473 lesson images with 560x330 cards. The cutaway identifies a motive inlet, converging nozzle, suction port, mixing throat, diffuser and discharge. The second render uses qualitative colored arrows to show motive water, secondary liquid, mixing and the widening outlet. Both figures are simplified teaching schematics, not product designs.
+
+Model and limits: one liquid-liquid water-jet eductor example. Motive water accelerates through a nozzle; a lower-pressure region near its exit draws in a secondary liquid; the streams mix in the throat and pass through a diffuser, where velocity decreases and pressure is recovered. Eductor shapes and applications vary. No dimensions, pressure/flow values, sizing, performance claims, construction instructions, installation steps or operating/safety directions are included.
+
+Topic check: refreshed public main at `8a7cb14` after Project 396. Searched the index, sitemap, roadmap and all 928 lesson pages for eductor, ejector, water-jet pump, jet pump, jet injector, steam ejector, motive/secondary fluid, Coanda-effect, Venturi-ejector and airlift-pump variants. No matching lesson was found. Project 383 is a Venturi flowmeter, a measuring device rather than an eductor pump.
+
+Sources: <a href="https://www.s-k.com/eductors-syphons/water-jet-eductor/" rel="noopener noreferrer">Schutte &amp; Koerting, Water Jet Eductor</a>; <a href="https://www.venturipumps.com/eductor.html" rel="noopener noreferrer">Venturi Pumps, Liquid Jet Eductors</a>; <a href="http://brennen.caltech.edu/fluidbook/fluidmachinery/pumps/jetpumps.pdf" rel="noopener noreferrer">C. E. Brennen, Caltech, Introduction to Jet Pumps</a>; <a href="https://primetechejectors.com/pdf/liquid_sampling/liquid_jet_eductor.pdf" rel="noopener noreferrer">PrimeTech, Liquid Jet Eductor</a>; <a href="https://www.koerting.de/en/academy.html?file=files%2Fkoerting%2Fdownloads%2Fdownloads_en%2F000-Jet+pumps-EN.pdf" rel="noopener noreferrer">K&#246;rting, The Basics of Jet Ejectors</a>; <a href="https://www.thermopedia.com/content/902/?get_similar_search=arht" rel="noopener noreferrer">Andrew J. Green, Thermopedia, Jet Pumps and Ejectors</a>; <a href="http://kcl.digimat.in/nptel/courses/video/103106220/lec55.pdf" rel="noopener noreferrer">IIT Madras/NPTEL, Lecture 55: Hydraulic Engine Pump Fundamentals</a>; <a href="https://www.morrisejectors.com/operation.html" rel="noopener noreferrer">Morris Ejector Technologies, Principle of Operation</a>. Manufacturer manuals, university fluid-mechanics material and an engineering encyclopedia support the qualitative sequence only; product details and numerical performance are not reused.
+
+No AI review was used.
