@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 383 projects, 901 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 384 projects, 903 lesson pages.
 
 ## How a project ships
 
@@ -2616,5 +2616,20 @@ Model and limits: The pages explain only the simplified Venturi differential-pre
 Topic check: the synced baseline index, sitemap, roadmap and lesson corpus had no dedicated Venturi flowmeter topic. The existing Venturi reference is part of a forge-burner application; Project 342's Pitot-static probe is a separate arrangement. The candidate check was performed before building.
 
 Sources: <a href='https://daniel.com/wp-content/uploads/2024/10/DANIEL-Venturi-Meter-Product-Guide.pdf'>Daniel Venturi Tube Product Guide</a> (2024; geometry and tap locations); <a href='https://www.krohne.com/en-uk/products/flow-measurement/flowmeters/differential-pressure-flowmeters/venturi-flowmeter'>KROHNE Venturi flowmeter overview</a> (instrument assembly example); <a href='https://wyattflow.com/products/resources/operating-principle-venturi/'>Wyatt Engineering operating principle</a> (qualitative constriction and pressure change); <a href='https://www.iso.org/standard/79181.html'>ISO 5167-4:2022 scope</a> (Venturi tubes as differential-pressure devices in full circular conduits); <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC11021958/'>Wells and Sharifian, Heliyon</a> (2024, short-meter design scoped to incompressible and isothermal flow); <a href='https://www.emerson.com/is/content/emerson/en/measurement-instrumentation/marketing/products/dp-flow/documents/dl-rmt-00807-2600-0000.pdf'>Emerson Venturi Tubes flyer</a> (2023, geometry and general DP principle). Vendor documents support layout and terminology only; no performance or accuracy claims are repeated.
+
+Upload: two lessons, four image files, updated homepage counters and ItemList, two sitemap entries and this roadmap entry.
+
+
+## Project 384: An orifice-plate flowmeter (24 December 2026)
+
+Lessons: Inside an Orifice-Plate Flowmeter (lesson 777, lessons/orifice-flowmeter-parts.html) and How an Orifice Plate Measures Flow (lesson 778, lessons/orifice-flowmeter-principle.html). Both pages have an original labeled 700x473 Blender render and a 560x330 index card. Cards preserve the full view in a centered 16:9-safe frame.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540 at 24 samples with denoising; exported at 700x473 and 560x330. One cutaway illustration shows a simplified full-bore pipe, one concentric sharp-edged plate with a centered opening, an upstream and downstream pressure tap pair, colored impulse lines and a schematic differential-pressure transmitter. The principle view adds schematic flow arrows and qualitative transmitter bars. Not to scale or measured data; the arrows are explanatory marks, not a flow simulation.
+
+Model and limits: one representative orifice-plate arrangement only. Plate profiles, tap arrangements and assemblies vary. The pages explain only the qualitative restriction, pressure-difference and transmitter signal chain. No formula, coefficients, measured values, product-performance claims, comparative accuracy/loss claims, sizing, selection, calibration, installation, operating, maintenance, troubleshooting or safety guidance is provided.
+
+Topic check: scanned the synced homepage index, sitemap, roadmap and all lesson files for orifice plate, orifice flowmeter, restriction plate, sharp-edged plate, DP primary element and metering-orifice variants. No dedicated project or lesson was found. Three incidental references are unrelated applications: a forge-burner jet orifice, fuel-injector spray geometry and shock-absorber damping orifices. Projects 379-383 cover Coriolis, electromagnetic, ultrasonic transit-time, vortex and Venturi meters, which use distinct sensing elements/principles.
+
+Sources: <a href="https://www.iso.org/standard/79180.html" rel="noopener noreferrer">ISO 5167-2:2022</a>; <a href="https://www.uk.endress.com/en/endress-hauser-group/endresshauser-at-a-glance/Endress-Hauser-UK/dp-flow/Orifice-Assemblies" rel="noopener noreferrer">Endress+Hauser Orifice Assemblies</a>; <a href="https://bdih-download.endress.com/files/DLA/005056A500261EDEB9F288DD82E1125D/DP%20flow%20selector.pdf" rel="noopener noreferrer">Endress+Hauser DP-flow selector</a>; <a href="https://www.yokogawa.com/us/solutions/products-and-services/measurement/field-instruments-products/pressure-transmitters/dp-flow/" rel="noopener noreferrer">Yokogawa Differential Pressure (DP) Flow</a>; <a href="https://library.e.abb.com/public/327051e6df35a31fc1257de300391afa/DS_FPD150_160-EN.pdf" rel="noopener noreferrer">ABB FPD150/160 Orifice Plates and Flange Unions</a>; <a href="https://www.me.psu.edu/cimbala/me345/Lectures/Volume_flow_rate_measurement.pdf" rel="noopener noreferrer">Penn State course note</a>; <a href="https://web.mst.edu/~cottrell/me240/resources/fluid_flow/fluid_flow.pdf" rel="noopener noreferrer">Missouri S&amp;T course note</a>. ISO 5167-2:2022 is used for topic scope only; no normative requirements are reproduced. Vendor sources are limited to generic layout and variation, not performance or accuracy claims. University teaching notes support only the qualitative principle; formulae and coefficients are omitted.
 
 Upload: two lessons, four image files, updated homepage counters and ItemList, two sitemap entries and this roadmap entry.
