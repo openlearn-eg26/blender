@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 382 projects, 899 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 383 projects, 901 lesson pages.
 
 ## How a project ships
 
@@ -2601,5 +2601,20 @@ Topic check: searched the baseline homepage index, sitemap, roadmap and every le
 Sources: <a href="https://www.yokogawa.com/library/resources/tutorials/vortex-flowmeters-measurement-principle-and-measured-fluids/">Yokogawa vortex-flowmeter principle tutorial</a>; <a href="https://www.endress.com/en/support-overview/learning-center/flow-measuring-principle-vortex">Endress+Hauser vortex measuring principle</a>; <a href="https://www.endress.com/en/support-overview/learning-center/flow-measuring-principle-vortex-sensors">Endress+Hauser vortex sensor overview</a>; <a href="https://www.emerson.com/is/content/emerson/en/measurement-instrumentation/technical/products/flow--vortex/documents/dl-micro-motion-8800-7201612.pdf">Emerson Rosemount 8800D reference manual</a> (model-family example); <a href="https://library.e.abb.com/public/b8f39cd08cab4427a8ff5e0a9fd5ca55/DS_FSV430_450_EN_J.pdf">ABB VortexMaster data sheet</a>; <a href="https://cdn.krohne.com/pick2/tagged_docs/TD_OPTISWIRL4200_en_250217_4003952212_R12.pdf">KROHNE OPTISWIRL 4200 technical datasheet</a> (model-family variation example); <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8309587/">2021 peer-reviewed study on shedder shape and meter behavior</a>. Sources are used for the general mechanism and scoped design variations, not product specifications.
 
 AI review: unavailable (Gemini is restricted on the owner's account; no separate ChatGPT review session available); checked against the linked technical sources.
+
+Upload: two lessons, four image files, updated homepage counters and ItemList, two sitemap entries and this roadmap entry.
+
+
+## Project 383: A Venturi flowmeter (24 December 2026)
+
+Lessons: Inside a Venturi Flowmeter (lesson 775, lessons/venturi-flowmeter-parts.html) and How a Venturi Flowmeter Uses Pressure (lesson 776, lessons/venturi-flowmeter-principle.html). Both pages include an original labeled 700x473 Blender render below the heading and a 560x330 project card. The cards fit the full labeled frame with side padding to avoid clipping on the wider card ratio.
+
+Renders: Blender 4.5.18 LTS Cycles, 800x540 at 24 samples with denoising; exported at 700x473 and 560x330. The parts view shows one simplified inline Venturi tube with a converging inlet, cylindrical throat, diffuser, upstream and throat pressure taps, and a schematic differential-pressure transmitter. The principle view adds qualitative flow arrows and callouts for the two sampled pressures. Not to scale; no values are displayed.
+
+Model and limits: The pages explain only the simplified Venturi differential-pressure principle. Flow speed rises through the narrower throat and, in the incompressible-flow explanation, local static pressure falls; the pressure difference is used to infer flow. Product layouts and measurement conditions vary. No formulas, performance specifications, sizing, selection, calibration, installation, operating, maintenance or safety guidance is included.
+
+Topic check: the synced baseline index, sitemap, roadmap and lesson corpus had no dedicated Venturi flowmeter topic. The existing Venturi reference is part of a forge-burner application; Project 342's Pitot-static probe is a separate arrangement. The candidate check was performed before building.
+
+Sources: <a href='https://daniel.com/wp-content/uploads/2024/10/DANIEL-Venturi-Meter-Product-Guide.pdf'>Daniel Venturi Tube Product Guide</a> (2024; geometry and tap locations); <a href='https://www.krohne.com/en-uk/products/flow-measurement/flowmeters/differential-pressure-flowmeters/venturi-flowmeter'>KROHNE Venturi flowmeter overview</a> (instrument assembly example); <a href='https://wyattflow.com/products/resources/operating-principle-venturi/'>Wyatt Engineering operating principle</a> (qualitative constriction and pressure change); <a href='https://www.iso.org/standard/79181.html'>ISO 5167-4:2022 scope</a> (Venturi tubes as differential-pressure devices in full circular conduits); <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC11021958/'>Wells and Sharifian, Heliyon</a> (2024, short-meter design scoped to incompressible and isothermal flow); <a href='https://www.emerson.com/is/content/emerson/en/measurement-instrumentation/marketing/products/dp-flow/documents/dl-rmt-00807-2600-0000.pdf'>Emerson Venturi Tubes flyer</a> (2023, geometry and general DP principle). Vendor documents support layout and terminology only; no performance or accuracy claims are repeated.
 
 Upload: two lessons, four image files, updated homepage counters and ItemList, two sitemap entries and this roadmap entry.
