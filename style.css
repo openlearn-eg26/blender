@@ -53,3 +53,5 @@ figure img{box-shadow:0 6px 22px rgba(30,40,70,.14);border:0;border-radius:14px}
 
 /* Preserve the full-frame Project 386 cards within the existing 16:9 tile. */
 .lc img[src*="386-card-labels-21px"]{object-fit:contain;background:#e7ebee}
+
+.lc img[src*="387-card-final"]{object-fit:contain;background:#e7ebee}
