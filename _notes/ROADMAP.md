@@ -2667,7 +2667,7 @@ Upload: two lesson pages, four images, updated homepage counters and ItemList, t
 
 ## Project 387: A tapered roller bearing (24 December 2026)
 
-Lessons: Inside a Tapered Roller Bearing (lesson 783, lessons/tapered-roller-bearing-parts.html) and How Tapered Rollers Carry Combined Loads (lesson 784, lessons/tapered-roller-bearing-loads.html). Both use a labeled 700x473 teaching illustration and a 560x330 project card, with the full illustration contained in the card frame.
+Lessons: Inside a Tapered Roller Bearing (lesson 783, lessons/tapered-roller-bearing-parts.html) and How Tapered Rollers Carry Combined Loads (lesson 784, lessons/tapered-roller-bearing-loads.html). Both use a labeled 700x473 AI-generated 3D schematic illustration and a 560x330 project card, with the full illustration contained in the card frame. These are not Blender screenshots or renders.
 
 Model and limits: the diagrams identify the cup (outer ring), cone (inner ring), tapered rollers and cage; the load lesson shows radial and axial directions and the common-apex geometry as conceptual cues. A single-row tapered roller bearing can carry combined radial and axial loads, with axial capacity in one direction for a single row. Designs and arrangements vary. No dimensions, ratings, sizing, product selection, mounting, adjustment, operating or safety guidance is given. The diagrams are not to scale or product designs.
 
