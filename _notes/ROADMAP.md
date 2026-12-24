@@ -2788,3 +2788,18 @@ Sources: <a href="https://www.ti.com/lit/ta/sszt164/sszt164.pdf" rel="noopener n
 No Gemini or ChatGPT review was made or claimed.
 
 Upload: two lesson pages, four images, homepage project section, 925-page counter, 395-project ItemList, two sitemap URLs and this roadmap entry.
+
+
+## Project 396: A magnetic reed switch (2026-12-24)
+
+Lessons 801 and 802: `lessons/reed-switch-parts.html` and `lessons/reed-switch-cycle.html`. Both use original Blender 4.5.18 LTS Cycles teaching schematics with 700x473 lesson renders and 560x330 cards. The parts lesson outlines one sealed capsule so its two normally-open reed blades and their open tips remain visible. The second image contrasts an open gap with a closed contact in a qualitative nearby-magnet example.
+
+Model and limits: one simplified normally-open reed contact. An external magnetic field magnetizes the springy ferromagnetic reeds so the overlapping tips attract; when the field is moved away, the reeds return and the contact gap opens. Reed constructions and normally-open/normally-closed contact arrangements vary. No numeric sensitivity, threshold, voltage/current rating, dimensions, field simulation, wiring, circuit hookup, construction, testing, installation, product selection or safety directions are included. Images are schematics, not product designs.
+
+Topic check: refreshed public main `2544a48` and checked the index, sitemap, roadmap and all 925 lesson HTML files for reed switch, reed-switch, reed sensor, magnetic reed, reed contact, magnetic contact switch, magnetically operated and magnetically actuated terms. No dedicated reed-switch project or lesson was present. Project 395 teaches a Hall-effect semiconductor switch; this project shows a mechanically moving contact.
+
+Sources: <a href="https://standexdetect.com/resources/reed-technology-academy/reed-switch-characteristics/reed-switch-operational-characteristics/" rel="noopener noreferrer">Standex Detect, Reed Switch Operational Characteristics</a>; <a href="https://www.pic-gmbh.com/en/tech-center" rel="noopener noreferrer">PIC GmbH, Reed Switch Tech Center</a>; <a href="https://hsisensingsensors.com/wp-content/uploads/2020/10/HSI_Reed_Switch_Applicaton_Notes.pdf" rel="noopener noreferrer">HSI Sensing, Reed Switch Application Notes (v122013)</a>; <a href="https://cototechnology.com/library/appnote/reed-switch-tech-app-info.pdf" rel="noopener noreferrer">Coto Technology, Switches Technical &amp; Applications Information (2017)</a>; <a href="https://faculty.uobasrah.edu.iq/uploads/teaching/1635647007.pdf" rel="noopener noreferrer">University of Basrah, Binary State Sensors &amp; Actuators, section 4.1.4</a>; <a href="https://btu.edu.eg/wp-content/uploads/2020/03/Lecture-3_Proximity-Sensor-Introduction.pdf" rel="noopener noreferrer">Beni Suef Technological University, Basic Mechatronics Workshop, Lecture 3</a>; <a href="https://www.deeterelectronics.com/reed-switch-how-it-works/" rel="noopener noreferrer">Deeter Electronics, What Is a Reed Switch and How Does It Work?</a>; <a href="https://www.explainthatstuff.com/howreedswitcheswork.html" rel="noopener noreferrer">Chris Woodford, How Reed Switches Work (updated 2025)</a>. Manufacturer technical material, university teaching sources and an independent educational explanation support only the generic construction and qualitative motion; product specifications and practical electrical guidance were excluded.
+
+No Gemini or ChatGPT review was used.
+
+Upload: two lesson pages, four images, homepage section and counters, ItemList, two sitemap entries and this roadmap entry.
