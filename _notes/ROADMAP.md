@@ -2652,7 +2652,7 @@ Upload: two lesson pages, four images, homepage counters and ItemList, two sitem
 
 ## Project 386: An oval-gear flowmeter (24 December 2026)
 
-Lessons: Inside an Oval-Gear Flowmeter (lesson 781, lessons/oval-gear-flowmeter-parts.html) and How Oval Gears Measure Volume (lesson 782, lessons/oval-gear-flowmeter-principle.html). Both pages have an original labeled 700x473 render and a 560x330 card. The cards fit the full illustration into their wider frame so the labels remain in view.
+Lessons: Inside an Oval-Gear Flowmeter (lesson 781, lessons/oval-gear-flowmeter-parts.html) and How Oval Gears Measure Volume (lesson 782, lessons/oval-gear-flowmeter-principle.html). Both pages have an original labeled 700x473 render and a 560x330 card. The cards fit the full illustration into their wider frame. After a 390px check, the callout type was enlarged to 21px on the 800px render frame and the mobile view was checked again for label legibility.
 
 Renders: Blender 4.5.18 LTS Cycles, 800x540 at 24 samples with denoising, labeled and exported at 700x473 plus 560x330. One open-front teaching cutaway shows a simplified chamber with two intermeshing oval rotors, inlet and outlet connections, one example external pickup and an indicator. The principle image marks illustrative pockets, direction cues and a pulse trace. It is not to scale or measured data; the pockets and pulse trace do not show an exact count.
 
