@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 424 projects, 983 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 425 projects, 985 lesson pages.
 
 ## How a project ships
 
@@ -3139,3 +3139,14 @@ Lessons 857 and 858: `lessons/converging-lens-parts.html` and `lessons/convergin
 Sources: OpenStax University Physics Volume 3, Thin Lenses; OpenStax College Physics 2e, Image Formation by Lenses; The Physics Classroom, Converging Lenses: Ray Diagrams; Institute of Physics, Lenses and mirrors with rays; BBC Bitesize, Lenses and ray diagrams; University of Toronto, The Lens Optics Experiment. They agree on the qualitative focal-point diagram and support lens-shape variation and the idealized nature of thin-lens ray tracing. The Toronto resource's old browser notes are not relied on.
 
 Upload: two lesson pages, four image assets, homepage project card and counters, ItemList entry, sitemap locs and this roadmap entry.
+
+
+## Project 425: A dry electrostatic precipitator (2026-12-25)
+
+Lessons 859 and 860: `lessons/dry-electrostatic-precipitator-parts.html` and `lessons/electrostatic-particle-collection.html`. The cutaway shows one simplified dry plate-wire ESP with a discharge wire, collection plate, rapper and hopper. The second figure distinguishes gas flow along the channel from schematic particle migration toward the collector. Real ESPs use multiple configurations; wet units clean the collecting surfaces differently. No installation, voltage, dimensions, operating steps, efficiency or removal-performance claim is included. Four original Blender 4.5.18 LTS Cycles images: 700x473 lesson renders and 560x330 cards.
+
+Topic audit: the current homepage index, roadmap and lesson corpus had no electrostatic precipitator project or lesson before this entry. Topics already ruled out as duplicative include the two-mirror periscope (Project 415), the Wheatstone bridge within the strain-gauge/load-cell coverage (Project 371), and the thermoelectric cooler module (Project 377).
+
+Sources: U.S. EPA, Monitoring by Control Technique: Electrostatic Precipitators; U.S. EPA Air Pollution Control Cost Manual, Chapter 3; Penn State ME 433 lecture notes; University of Washington electrostatic precipitator course notes; NPTEL particulate-emission-control lecture; Ontario Open Textbook chapter. These agency and academic sources support the qualitative charging, migration, collection and dry-rapping sequence. Older agency/course materials are used only for basic mechanism, not current performance or design details.
+
+Upload: two lesson pages, four images, homepage card and counters, ItemList entry, sitemap locations and this roadmap entry.
