@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 422 projects, 979 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 423 projects, 981 lesson pages.
 
 ## How a project ships
 
@@ -3121,3 +3121,12 @@ Learn the parts of a sling psychrometer, then compare dry- and wet-bulb readings
 Sources: NOAA National Weather Service psychrometer glossary; Hong Kong Observatory sling psychrometer explainer; Japan Meteorological Agency humidity measurement guide; NASA GLOBE relative humidity protocol; U.S. Geological Survey observing instructions; UC Davis psychrometer relationships; American Journal of Physics (2024) and Sensors (2017) research; World Meteorological Organization WMO-No. 8 guide page and its provisional 2026 update. The 2026 WMO update is provisional; final approval was not established.
 
 Upload: two lesson pages, four original images, homepage/ItemList, sitemap and this roadmap entry.
+
+
+## Project 423: A cup anemometer (2026-12-25)
+
+Lessons 855 and 856: `lessons/cup-anemometer-parts.html` and `lessons/cup-anemometer-speed-reading.html`. The first identifies a conceptual three-cup rotor, hub, generic sensor housing and support mast; the second illustrates, qualitatively, how stronger airflow generally produces faster rotation and how a sensor plus instrument calibration turns the rotation signal into a speed reading. Cup count and geometry vary; wind direction is measured separately. No universal conversion, accuracy, performance, installation or operating claim is made. The paired airflow image is explanatory, not a measurement. Four original Blender 4.5.18 LTS Cycles images: 700x473 lesson renders and 560x330 cards.
+
+Sources: Met Office, How we measure wind; Royal Meteorological Society, Measuring Wind Speed: What is an anemometer?; Japan Meteorological Agency, Measurement of Surface Wind; Pindado et al., The Cup Anemometer, a Fundamental Meteorological Instrument for the Wind Energy Industry (Sensors, 2014). These sources support the generic cup/spindle mechanism, the calibrated rotation-to-speed relationship, separate direction sensing, design variation and instrument/exposure caveats.
+
+Upload: two lesson pages, four image assets, homepage project card and counters, ItemList entry, sitemap locs and this roadmap entry.
