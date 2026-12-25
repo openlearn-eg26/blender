@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 425 projects, 985 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 426 projects, 987 lesson pages.
 
 ## How a project ships
 
@@ -3150,3 +3150,14 @@ Topic audit: the current homepage index, roadmap and lesson corpus had no electr
 Sources: U.S. EPA, Monitoring by Control Technique: Electrostatic Precipitators; U.S. EPA Air Pollution Control Cost Manual, Chapter 3; Penn State ME 433 lecture notes; University of Washington electrostatic precipitator course notes; NPTEL particulate-emission-control lecture; Ontario Open Textbook chapter. These agency and academic sources support the qualitative charging, migration, collection and dry-rapping sequence. Older agency/course materials are used only for basic mechanism, not current performance or design details.
 
 Upload: two lesson pages, four images, homepage card and counters, ItemList entry, sitemap locations and this roadmap entry.
+
+
+## Project 426: A machine screw jack (2026-12-25)
+
+Lessons 861 and 862: `lessons/machine-screw-jack-parts.html` and `lessons/machine-screw-jack-motion.html`. The illustrations show one translating-screw machine jack: a worm shaft turns a threaded drive sleeve around a vertical lifting screw; an anti-rotation guide keeps the screw from turning so it travels axially and carries the saddle. Other screw jacks use different arrangements, including traveling nuts and rotating lifting screws. This is not the two-pitch differential screw press in Project 305. No product model, dimensions, load rating, ratio, speed, efficiency, self-locking behavior, operating or safety instructions are claimed. Four original Blender 4.5.18 LTS Cycles images: 700x473 lesson renders and 560x330 cards.
+
+Topic audit: checked the current index and lesson corpus for screw jack, machine screw jack, jack screw, hydraulic jack and other jack forms. The only earlier exact phrase is the Project 305 topic-audit note, which says no screw jack existed then; Project 305 itself is a two-pitch differential screw press.
+
+Sources: GROB Antriebstechnik, Screw Jack and Types of Screw Jacks; Thomson Linear, Machine Screw Jacks; Columbus McKinnon, Screw Jacks 101; Joyce/Dayton, Jack It Up!; Engineering LibreTexts, Screw Threads; MIT FUNdaMENTALS of Design, Topic 6; OpenStax Physics, Simple Machines. The manufacturer sources support named variants/components; academic and open-text sources support the qualitative screw/lead and force-distance principles. No vendor ratings or performance figures are reused.
+
+Upload: two lesson pages, four image assets, homepage project card and counters, ItemList entry, sitemap locations and this roadmap entry.
