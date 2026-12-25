@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 423 projects, 981 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 424 projects, 983 lesson pages.
 
 ## How a project ships
 
@@ -3128,5 +3128,14 @@ Upload: two lesson pages, four original images, homepage/ItemList, sitemap and t
 Lessons 855 and 856: `lessons/cup-anemometer-parts.html` and `lessons/cup-anemometer-speed-reading.html`. The first identifies a conceptual three-cup rotor, hub, generic sensor housing and support mast; the second illustrates, qualitatively, how stronger airflow generally produces faster rotation and how a sensor plus instrument calibration turns the rotation signal into a speed reading. Cup count and geometry vary; wind direction is measured separately. No universal conversion, accuracy, performance, installation or operating claim is made. The paired airflow image is explanatory, not a measurement. Four original Blender 4.5.18 LTS Cycles images: 700x473 lesson renders and 560x330 cards.
 
 Sources: Met Office, How we measure wind; Royal Meteorological Society, Measuring Wind Speed: What is an anemometer?; Japan Meteorological Agency, Measurement of Surface Wind; Pindado et al., The Cup Anemometer, a Fundamental Meteorological Instrument for the Wind Energy Industry (Sensors, 2014). These sources support the generic cup/spindle mechanism, the calibrated rotation-to-speed relationship, separate direction sensing, design variation and instrument/exposure caveats.
+
+Upload: two lesson pages, four image assets, homepage project card and counters, ItemList entry, sitemap locs and this roadmap entry.
+
+
+## Project 424: A converging lens (2026-12-25)
+
+Lessons 857 and 858: `lessons/converging-lens-parts.html` and `lessons/converging-lens-focus.html`. Lesson 857 identifies a biconvex example and an optical axis; lesson 858 traces selected parallel rays toward a schematic far-side focal point. The ray paths use the thin-lens convention, which shows the net bend at the lens plane instead of modeling refraction separately at both surfaces. A biconvex lens is only one converging shape. No focal-length value, prescription, lens specification, image-quality or exact-performance claim is made. The figures are conceptual and not to scale. Four original Blender 4.5.18 LTS Cycles renders: 700x473 lesson views and 560x330 cards.
+
+Sources: OpenStax University Physics Volume 3, Thin Lenses; OpenStax College Physics 2e, Image Formation by Lenses; The Physics Classroom, Converging Lenses: Ray Diagrams; Institute of Physics, Lenses and mirrors with rays; BBC Bitesize, Lenses and ray diagrams; University of Toronto, The Lens Optics Experiment. They agree on the qualitative focal-point diagram and support lens-shape variation and the idealized nature of thin-lens ray tracing. The Toronto resource's old browser notes are not relied on.
 
 Upload: two lesson pages, four image assets, homepage project card and counters, ItemList entry, sitemap locs and this roadmap entry.
