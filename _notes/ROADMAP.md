@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 426 projects, 987 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 427 projects, 989 lesson pages.
 
 ## How a project ships
 
@@ -3159,5 +3159,16 @@ Lessons 861 and 862: `lessons/machine-screw-jack-parts.html` and `lessons/machin
 Topic audit: checked the current index and lesson corpus for screw jack, machine screw jack, jack screw, hydraulic jack and other jack forms. The only earlier exact phrase is the Project 305 topic-audit note, which says no screw jack existed then; Project 305 itself is a two-pitch differential screw press.
 
 Sources: GROB Antriebstechnik, Screw Jack and Types of Screw Jacks; Thomson Linear, Machine Screw Jacks; Columbus McKinnon, Screw Jacks 101; Joyce/Dayton, Jack It Up!; Engineering LibreTexts, Screw Threads; MIT FUNdaMENTALS of Design, Topic 6; OpenStax Physics, Simple Machines. The manufacturer sources support named variants/components; academic and open-text sources support the qualitative screw/lead and force-distance principles. No vendor ratings or performance figures are reused.
+
+Upload: two lesson pages, four image assets, homepage project card and counters, ItemList entry, sitemap locations and this roadmap entry.
+
+
+## Project 427: A coated optical fiber (2026-12-25)
+
+Lessons 863 and 864: `lessons/optical-fiber-parts.html` and `lessons/optical-fiber-guidance.html`. Lesson 863 identifies the central core, surrounding cladding and protective buffer coating in one individual coated step-index fiber. Lesson 864 explains that total internal reflection can occur when light travels from a higher-index core toward lower-index cladding above the critical angle, measured from the normal. Its ray path is schematic and not to scale; real fibers guide electromagnetic fields in modes. This is one fiber, not a universal whole-cable design. No dimensions, product specifications, performance figures, installation advice or zero-loss claims are included. Four original Blender 4.5.18 LTS Cycles renders: 700x473 lesson views and 560x330 cards.
+
+Topic audit: checked the project index, lesson corpus and roadmap. No dedicated optical-fiber or waveguide project was present. Project 343 is a slotted optical encoder, and Project 424 is a converging lens, both with different mechanisms and learning goals. The Geneva-drive candidate was rejected because lessons 521-522 already cover it.
+
+Sources: Fiber Optic Association, Optical Fiber and Total Internal Reflection in Optical Fiber; Corning, Just the Technical Facts; Delft University of Technology, Fiber Optics; University of Tennessee, Optical Fibers; OpenStax, Total Internal Reflection; MIT OpenCourseWare, Fundamentals of Photonics: Optical Fibers; FOA, Fiber Optic Cables. These technical-association, manufacturer and university/textbook sources support the layer names, index relationship, angle convention and ray-model caveat. Cable variation is why the illustration stays scoped to an individual fiber.
 
 Upload: two lesson pages, four image assets, homepage project card and counters, ItemList entry, sitemap locations and this roadmap entry.
