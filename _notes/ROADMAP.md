@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 446 projects, 1,027 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 449 projects, 1,033 lesson pages.
 
 ## How a project ships
 
@@ -3391,3 +3391,13 @@ Novelty audit: public main at `3ded335` had 447 projects and 1,029 lesson pages.
 Sources: <a href="https://collection.sciencemuseumgroup.org.uk/objects/co59825/polar-planimeter-amslers" rel="noopener noreferrer">Science Museum Group, Amsler planimeter</a>; <a href="https://americanhistory.si.edu/collections/object/nmah_1214993" rel="noopener noreferrer">Smithsonian National Museum of American History, Amsler Type 3 planimeter</a>; <a href="https://persweb.wabash.edu/facstaff/footer/Planimeter/Polar&amp;Linear.htm" rel="noopener noreferrer">Wabash College, Polar and Linear Planimeters</a>; <a href="https://dornsife.usc.edu/sergey-lototsky/wp-content/uploads/sites/211/2024/04/HowPlanimetersWork-WabashCollege.pdf" rel="noopener noreferrer">Wabash College, How Planimeters Work</a>; <a href="https://www.tandfonline.com/doi/full/10.1080/07468342.2020.1702852" rel="noopener noreferrer">John Eggers, A Closer Look at the Compensating Polar Planimeter</a>; <a href="https://library.fubsypoly.com/wheatley-1903-polar-planimeter-keuffel-esser.pdf" rel="noopener noreferrer">J. Y. Wheatley, Keuffel &amp; Esser polar planimeter manual</a>. The manual filename and its 1908 copyright notice differ, so no exact edition year is claimed. Patent 672581A describes a different design and is not used to define the common Amsler layout.
 
 Upload: two English lessons, four original Blender images, homepage card and counters, ItemList entry, sitemap locations, and this roadmap entry.
+
+## Project 449: A marine sextant (2026-12-26)
+
+Lessons 907 and 908: `lessons/sextant-parts.html` and `lessons/sextant-angle.html`. Four original Blender 4.5.18 LTS Cycles images: two 700x473 lesson renders and separate 560x330 cards. The generic model shows a curved graduated limb, pivoting index arm, telescope and schematic mirror panels. The second image overlays a blue direct-view path and a coral double-reflected path. These are qualitative teaching illustrations, not a measured replica, full optical ray trace, or navigation result.
+
+Novelty audit: public main at `5f7be38` had 448 projects and 1,031 lesson pages. Searches of the homepage, ItemList, sitemap, roadmap and lesson corpus for sextant, octant, index mirror, horizon glass, marine sextant and related terms found no prior sextant project. Projects 415 (periscope), 417 (aneroid barometer), 418 (magnetic compass) and 442 (Newtonian telescope) teach different mechanisms.
+
+Sources: <a href="https://catalogue.museogalileo.it/indepth/Sextant.html" rel="noopener noreferrer">Museo Galileo, Sextant</a>; <a href="https://www.rmg.co.uk/collections/objects/rmgc-object-43315" rel="noopener noreferrer">Royal Museums Greenwich, sextant specimen record</a>; <a href="https://educators.mysticseaport.org/artifacts/instrument_sextant/" rel="noopener noreferrer">Mystic Seaport Museum, Sextant</a>; <a href="https://shop.cassens-plath.de/en/blog/functional-principle-of-a-sextant" rel="noopener noreferrer">Cassens &amp; Plath, Functional Principle of a Sextant</a>; <a href="https://maritimesa.org/nautical-science-grade-11/2020/10/20/the-marine-sextant/" rel="noopener noreferrer">Maritime SA, The Marine Sextant</a>; <a href="https://navyadministration.tpub.com/14220/css/The-Marine-Sextant-Continued-230.htm" rel="noopener noreferrer">Sextant training text reproduction</a>; <a href="https://www.gresham.ac.uk/watch-now/mariners-instruments" rel="noopener noreferrer">Gresham College, The Mariners’ Instruments</a>. The museum record documents one circa-1783 specimen; its micrometer, shades, scale range and dimensions are not generalized. The training page is a third-party text mirror, not current policy.
+
+Upload: two English lessons, four original Blender images, homepage card and counters, ItemList entry, sitemap locations and this roadmap entry.
