@@ -57,4 +57,4 @@ figure img{box-shadow:0 6px 22px rgba(30,40,70,.14);border:0;border-radius:14px}
 .lc img[src*="387-card-final"]{object-fit:contain;background:#e7ebee}
 
 @media(min-width:701px){#project-426 .lc{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(min-width:701px){#project-427,#project-428,#project-429,#project-430,#project-431,#project-432,#project-433{scroll-margin-top:110px}#project-427 .lc,#project-428 .lc,#project-429 .lc,#project-430 .lc,#project-431 .lc,#project-432 .lc,#project-433 .lc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:701px){#project-427,#project-428,#project-429,#project-430,#project-431,#project-432,#project-433,#project-434{scroll-margin-top:110px}#project-427 .lc,#project-428 .lc,#project-429 .lc,#project-430 .lc,#project-431 .lc,#project-432 .lc,#project-433 .lc,#project-434 .lc{grid-template-columns:repeat(2,minmax(0,1fr))}}
