@@ -3665,3 +3665,18 @@ Sources: <a href="https://multimedia.3m.com/mws/media/2211245O/3m-littmann-anato
 AI review: not done. Claims were grounded in the listed manufacturer, technical and research sources.
 
 Upload: two English lesson pages, six artwork files (two 700x473, two 560x330, two 350x237), one homepage project with two lesson cards, updated visible and structured-data counts, two sitemap URLs and this roadmap entry. Research plan, notes, source ledger and visual assets are under `/workspace/_research/stethoscope-470/`.
+
+
+## Project 471: A Lockstitch Sewing Machine (2026-12-27)
+
+Lessons 951 and 952: `lessons/lockstitch-machine-parts.html` and `lessons/lockstitch-formation.html`. Two original Blender 4.5.18 LTS Cycles renders at 700x473, two 560x330 cards and dedicated 350x237 phone compositions. Lesson 951 labels one simplified single-needle rotary-hook machine's upper thread path, take-up lever, needle/bar, presser foot, feed dog, hook and bobbin. Lesson 952 shows the needle carrying upper thread through cloth, a loop forming on the rise, the hook carrying it around the bobbin thread, and the take-up and feed setting the next stitch.
+
+Scope: one schematic rotary-hook lockstitch example, not a universal machine layout. Hook, bobbin-holder and feed systems vary, and other machines form chainstitches or use shuttle arrangements. This is a qualitative mechanism lesson, not operation, machine setup, timing, troubleshooting or repair guidance. No product, speed, tension, clearance or performance specifications are claimed.
+
+Novelty audit: refreshed catalog from accepted commit `cc06eedb19300ec984969bb355621ca0a0445afe` contained 470 projects and 453 roadmap entries, with no missing IDs. Searches for sewing machine, lockstitch, bobbin, rotary hook, shuttle hook and stitch formation found no matching project or lesson; a mention in unrelated kinematic background is not a sewing-machine lesson.
+
+Sources: <a href="https://www.juki.co.jp/jp/muse/sew/stitch.html" rel="noopener noreferrer">JUKI Sewing Machine Museum, Stitch Formation</a>; <a href="https://www.juki.co.jp/jp/muse/sew/mech01.html" rel="noopener noreferrer">JUKI Sewing Machine Museum, Hook Mechanism</a>; <a href="https://vidyamitra.inflibnet.ac.in/data-server/eacharya-documents/56b0853a8ae36ca7bfe81449_INFIEP_79/84/ET/79-84-ET-V1-S1__unit_2.pdf" rel="noopener noreferrer">INFLIBNET, Single Needle Lock Stitch Machine</a>; <a href="https://web.mit.edu/2.972/www/reports/sewing_machine/sewing_machine.htm-1" rel="noopener noreferrer">MIT 2.972, Sewing-Machine Stitching Mechanism</a>; <a href="https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=2494&context=extension_curall" rel="noopener noreferrer">Utah State University Extension, Creating a Well-Constructed Machine Stitch</a>; <a href="https://www.diamondneedle.com/documents/Union%20Special%20Manual-1/301-STITCH-BOOK.pdf" rel="noopener noreferrer">Union Special, Lockstitch Formation Type 301</a>.
+
+AI review: not done. Claims were cross-checked against manufacturer, university and technical-training material.
+
+Upload: two English lesson pages, six original image files (two 700x473, two 560x330, two 350x237), one homepage project with two lesson cards, updated visible and structured-data counts, two sitemap URLs and this roadmap entry. Research plan, source ledger, findings, render script and assets are under `/workspace/_research/lockstitch-471/`.
