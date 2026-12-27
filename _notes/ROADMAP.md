@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 464 projects, 1,063 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 482 projects, 1,099 lesson pages.
 
 ## How a project ships
 
@@ -3754,3 +3754,8 @@ Lessons 969 and 970: `lessons/tandem-wiper-linkage.html` and `lessons/wiper-link
 ## Project 481: A Fixed-Angle Laboratory Centrifuge (2026-12-27)
 
 Lessons 971 and 972: `lessons/fixed-angle-centrifuge-parts.html` and `lessons/centrifuge-separation.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two 560x330 project cards, dedicated 350x237 phone compositions, and HTML figure keys below each image. The pair uses a generic fixed-angle laboratory centrifuge and explains the outward/down-wall path to a pellet with supernatant remaining above it. The artwork is schematic; it states no exact rotor angle, speed, force, capacity or sample-specific result. Research and citations: `/workspace/_research/blender-481/sources.md`.
+
+
+## Project 482: A Desktop Tape Dispenser (2026-12-27)
+
+Lessons 973 and 974: `lessons/desktop-tape-dispenser-parts.html` and `lessons/desktop-tape-dispenser-feed-cut.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two 560x330 cards, dedicated 350x237 phone compositions, and HTML figure keys below each image. The pair shows one generic weighted desktop arrangement and follows tape as it unwinds toward a serrated cutter. It does not claim universal dispenser layouts or dimensions. Research: `/workspace/_research/blender-482-next/sources.md`.
