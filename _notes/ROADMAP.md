@@ -3729,3 +3729,7 @@ Assets: two English lesson pages, six original JPEGs (two 700x473, two 560x330, 
 
 ## Project 475: A Fused-Filament 3D Printer Hot End
 Lessons 959 and 960: `lessons/fdm-printer-hotend-parts.html` and `lessons/filament-extrusion-process.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two 560x330 homepage cards, and dedicated 350x237 phone layouts. Lesson 959 labels a representative heatsink, heatbreak, heater block, heater cartridge, temperature sensor, and nozzle. Lesson 960 follows a direct-drive example from the feed mechanism through the heated zone and nozzle to a deposited bead. The HTML key cards follow each figure; a single matching HTML caption is shared by desktop and phone.
+
+
+## Project 476: An Optical Computer Mouse
+Lessons 961 and 962: `lessons/optical-mouse-parts.html` and `lessons/optical-mouse-motion.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two 560x330 cards, and dedicated 350x237 phone compositions. Lesson 961 labels one representative wired mouse's left button, scroll wheel, circuit board, optical sensor, lens and IR LED. Lesson 962 follows illumination, a surface detail, imaging through the lens and relative movement estimation. Research and claim scope: `/workspace/_research/optical-mouse-476/sources.md`.
