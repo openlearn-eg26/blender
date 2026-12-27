@@ -3710,3 +3710,18 @@ Sources: ETH Zürich Bridge Design Lectures; American Institute of Steel Constru
 AI review: not done. Claims were cross-checked against fetched university, government and professional engineering sources. A source claim about current span ranges was excluded as date- and context-dependent.
 
 Upload: two English lesson pages, six original image files (two 700x473, two 560x330, two 350x237), a homepage section with both cards, updated visible and structured-data counts, sitemap URLs and this roadmap entry. Research materials and art-generation source are under `/workspace/_research/cable-stayed-bridge-473/`.
+
+
+## Project 474: A Ductless Mini-Split Air Conditioner (2026-12-27)
+
+Lessons 957 and 958: `lessons/ductless-mini-split-parts.html` and `lessons/mini-split-cooling-cycle.html`. Two original Blender 4.5.18 LTS Cycles renders at 700x473, two 560x330 homepage cards and two dedicated 350x237 phone layouts. Lesson 957 labels the indoor head, evaporator coil, blower, refrigerant line set, outdoor coil and compressor. Lesson 958 follows the cooling-mode refrigerant cycle through the evaporator, compressor, condenser and metering device, with separate arrows for heat entering from room air and being rejected outdoors.
+
+Scope: generic single-zone ductless cooling example. Some mini-splits are cooling-only and many are reversible heat pumps; the illustrations show cooling only and omit the reversing valve. The metering-device location, refrigerant type, controls and exact physical layout vary. This is not installation, sizing, wiring, charging, repair, safety or service guidance. The visual arrows are qualitative and not measured values.
+
+Novelty audit: the catalog through Project 473 has no air-conditioning, refrigeration or mini-split project. Existing compressors and pumps cover unrelated mechanisms.
+
+Sources: U.S. DOE Energy Saver; PNNL Building America Solution Center; ENERGY STAR; Trane; Carrier; Mitsubishi Electric; UCF Florida Solar Energy Center; Virtual Labs/engineering coursework. The exact fetched URLs, dates and claim scope are in `/workspace/_research/split-ac-474/sources.md`.
+
+AI review: not done. Per parent instruction, Gemini is off limits; no AI-consultation action was available. The actual Blender renders and screenshots will be inspected directly.
+
+Assets: two English lesson pages, six original JPEGs (two 700x473, two 560x330, two 350x237), a homepage section with two cards, visible and structured-data counters, sitemap URLs and this roadmap entry. Source and render scripts are under `/workspace/_research/split-ac-474/`.
