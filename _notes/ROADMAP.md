@@ -3741,3 +3741,7 @@ Lessons 963 and 964: `lessons/mechanical-keyboard-switch.html` and `lessons/keyb
 
 ## Project 478: A USB Flash Drive
 Lessons 965 and 966: `lessons/usb-flash-drive-parts.html` and `lessons/nand-flash-bit.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two 560x330 cards, and dedicated 350x237 phone compositions. Lesson 965 shows one representative USB-A layout; lesson 966 explains one conceptual charge-storage NAND cell, with variation caveats. Research and citations: `/workspace/_research/usb-flash-478/sources.md`.
+
+
+## Project 479: A Trigger Spray Bottle
+Lessons 967 and 968: `lessons/trigger-sprayer-parts.html` and `lessons/trigger-sprayer-pump-cycle.html`. Original 700x473 figures, 560x330 cards, dedicated 350x237 phone figures, and HTML key cards below each figure. The lessons describe one representative hand-trigger pump with a combined inlet/discharge check unit and note that layouts vary. Research and citations: `/workspace/_research/blender-479/sources.md`.
