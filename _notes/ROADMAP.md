@@ -3733,3 +3733,7 @@ Lessons 959 and 960: `lessons/fdm-printer-hotend-parts.html` and `lessons/filame
 
 ## Project 476: An Optical Computer Mouse
 Lessons 961 and 962: `lessons/optical-mouse-parts.html` and `lessons/optical-mouse-motion.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two 560x330 cards, and dedicated 350x237 phone compositions. Lesson 961 labels one representative wired mouse's left button, scroll wheel, circuit board, optical sensor, lens and IR LED. Lesson 962 follows illumination, a surface detail, imaging through the lens and relative movement estimation. Research and claim scope: `/workspace/_research/optical-mouse-476/sources.md`.
+
+
+## Project 477: A Mechanical Keyboard
+Lessons 963 and 964: `lessons/mechanical-keyboard-switch.html` and `lessons/keyboard-matrix-scanning.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two 560x330 cards, and dedicated 350x237 mobile compositions. Lesson 963 shows one representative MX-style contact switch; lesson 964 explains a common row/column scan arrangement without presenting it as universal. Research and citations: `/workspace/_research/keyboard-477/sources.md`.
