@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 462 projects, 1,059 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 464 projects, 1,063 lesson pages.
 
 ## How a project ships
 
@@ -3572,3 +3572,13 @@ Novelty audit: the current homepage, sitemap, roadmap and lesson corpus had no s
 Sources: <a href="https://openbooks.lib.msu.edu/collegephysics/chapter/heat-transfer-methods/" rel="noopener noreferrer">Michigan State University, Heat Transfer Methods</a>; <a href="https://www.physics.sydney.edu.au/super/physics_tut/activities/Thermal_Physics/Thermos_Flask.pdf" rel="noopener noreferrer">University of Sydney Physics, Thermos Flask</a>; <a href="https://physicsmuseum.uq.edu.au/vacuum-flask" rel="noopener noreferrer">University of Queensland Physics Museum, Vacuum Flask</a>; <a href="https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask" rel="noopener noreferrer">Royal Institution / Faraday Museum, James Dewar's Vacuum Flask</a>; <a href="https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%c2%ae-products" rel="noopener noreferrer">Thermos, How Vacuum Insulation Works</a>.
 
 Upload: two English lesson pages, six original image assets, dedicated mobile versions, lesson navigation, homepage project card and counters, one ItemList entry, two sitemap URLs, and this roadmap entry.
+
+## Project 464: A Newton's cradle (2026-12-27)
+
+Lessons 937 and 938: `lessons/newtons-cradle-parts.html` and `lessons/newtons-cradle-transfer.html`. Two original Blender 4.5.18 LTS Cycles lesson renders (700x473), two 560x330 homepage cards, and two dedicated 350x237 mobile illustrations. Lesson 937 labels the rigid frame, paired strings, equal-size spheres and contact row. Lesson 938 shows one ball released and one moving out in the ideal equal-sphere, nearly elastic case.
+
+Scope: an idealized head-on collision illustrates momentum and kinetic-energy transfer; real cradles may differ due to gaps, alignment, contact stiffness and losses, and their swings fade. The image is an explanatory schematic, not a measured or guaranteed outcome.
+
+Novelty audit: homepage and lesson scan found no Newton's-cradle topic; loosely related collision pages discuss Blender simulations rather than the equal-sphere mechanism.
+
+Sources: <a href="https://physicslabs.colorado.edu/demos/mechanics/linear-momentum-and-collisions/collisions-in-one-dimension/newtons-cradle/" rel="noopener noreferrer">University of Colorado Boulder, Newton's Cradle</a>; <a href="https://lecdem.physics.umd.edu/tools-and-resources/lecdem-blog/541-demo-highlight-newton-s-cradle-blog.html" rel="noopener noreferrer">University of Maryland, Newton's Cradle</a>; <a href="https://learning.physics.iastate.edu/newtons-cradle" rel="noopener noreferrer">Iowa State University, Newton's Cradle</a>; <a href="https://openstax.org/books/college-physics-2e/pages/8-4-elastic-collisions-in-one-dimension" rel="noopener noreferrer">OpenStax, Elastic Collisions in One Dimension</a>; <a href="https://eric.ed.gov/?id=EJ1286996" rel="noopener noreferrer">ERIC record, Cross and Gauld, Physics Education (2021) abstract</a>.
