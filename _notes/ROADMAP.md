@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 482 projects, 1,099 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 483 projects, 1,101 lesson pages.
 
 ## How a project ships
 
@@ -3759,3 +3759,8 @@ Lessons 971 and 972: `lessons/fixed-angle-centrifuge-parts.html` and `lessons/ce
 ## Project 482: A Desktop Tape Dispenser (2026-12-27)
 
 Lessons 973 and 974: `lessons/desktop-tape-dispenser-parts.html` and `lessons/desktop-tape-dispenser-feed-cut.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two 560x330 cards, dedicated 350x237 phone compositions, and HTML figure keys below each image. The pair shows one generic weighted desktop arrangement and follows tape as it unwinds toward a serrated cutter. It does not claim universal dispenser layouts or dimensions. Research: `/workspace/_research/blender-482-next/sources.md`.
+
+
+## Project 483: A Hand-Crank Burr Coffee Grinder (2026-12-27)
+
+Lessons 975 and 976: `lessons/hand-crank-burr-grinder-parts.html` and `lessons/hand-crank-burr-grinder-motion.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two 560x330 cards, dedicated 350x237 phone compositions, and HTML figure keys below each image. The pair shows one generic manual conical-burr layout and a qualitative path from hopper through burrs to grounds cup; it claims no dimensions, brand design, universal layout, measured grind or brew result. Research: `/workspace/_research/blender-483/sources.md`.
