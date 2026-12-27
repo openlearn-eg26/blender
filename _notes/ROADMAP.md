@@ -3680,3 +3680,18 @@ Sources: <a href="https://www.juki.co.jp/jp/muse/sew/stitch.html" rel="noopener 
 AI review: not done. Claims were cross-checked against manufacturer, university and technical-training material.
 
 Upload: two English lesson pages, six original image files (two 700x473, two 560x330, two 350x237), one homepage project with two lesson cards, updated visible and structured-data counts, two sitemap URLs and this roadmap entry. Research plan, source ledger, findings, render script and assets are under `/workspace/_research/lockstitch-471/`.
+
+
+## Project 472: A Crystal Radio (2026-12-27)
+
+Lessons 953 and 954: `lessons/crystal-radio-parts.html` and `lessons/crystal-radio-signal.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two 560x330 homepage cards and two dedicated 350x237 phone compositions. Lesson 953 labels one simple passive AM receiver's antenna/return, coil and variable capacitor, detector diode, filter capacitor and sensitive earpiece. Lesson 954 follows antenna reception, LC tuning, diode and filter detection, and earpiece output.
+
+Scope: one conceptual passive diode-detected AM crystal set, not a universal circuit or wiring diagram. Circuit topology, antenna coupling, detector and filtering vary. The waveforms are qualitative. No construction, antenna dimensions, signal frequency, component values, reception range, volume or performance claims are included.
+
+Novelty audit: regenerated catalog from accepted Project 471 revision `820edcd4d952e777f0f856eb10d0ed3504bfb909` showed 471 homepage projects and 454 roadmap entries, with no missing IDs. Searches for crystal radio, radio receiver, AM receiver, tuned circuit, envelope detector, demodulator and rectifier detector found no matching lesson or roadmap topic.
+
+Sources: <a href="https://www.open.edu/openlearn/science-maths-technology/science/physics-and-astronomy/physics/building-crystal-radio-set" rel="noopener noreferrer">The Open University, Building a Crystal Radio Set</a>; <a href="https://physics.umd.edu/courses/Phys276/AnlageSpring15/Experiment7.pdf" rel="noopener noreferrer">University of Maryland Physics, Experiment VII: Building a Crystal Radio</a>; <a href="https://ucscphysicsdemo.sites.ucsc.edu/crystal-radio/" rel="noopener noreferrer">UC Santa Cruz Physics Demonstration Room, Crystal Radio: Receiver</a>; <a href="https://www.arrl.org/files/file/Technology/tis/info/pdf/129756.pdf" rel="noopener noreferrer">American Radio Relay League, The Crystal Radio</a>; <a href="https://www.allaboutcircuits.com/textbook/semiconductors/chpt-9/radio-circuits" rel="noopener noreferrer">All About Circuits, Radio Circuits</a>; <a href="https://www.electronics-notes.com/articles/history/radio-receivers/crystal-radio-set-components-parts.php" rel="noopener noreferrer">Electronics Notes, Crystal Radio Components</a>; <a href="https://www.sciencebuddies.org/science-fair-projects/project-ideas/Elec_p014/electricity-electronics/crystal-radio" rel="noopener noreferrer">Science Buddies, Build Your Own Crystal Radio</a>.
+
+AI review: not done. Claims were checked against university, educational, technical and radio-organization sources.
+
+Upload: two English lesson pages, six image files (two 700x473, two 560x330 and two 350x237), one homepage project section with two cards, updated visible and structured-data counters, two sitemap URLs and this roadmap entry. Research plan, source ledger, findings, Blender renderer, composition script and exports are under `/workspace/_research/crystal-radio-472/`.
