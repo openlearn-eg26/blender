@@ -3745,3 +3745,7 @@ Lessons 965 and 966: `lessons/usb-flash-drive-parts.html` and `lessons/nand-flas
 
 ## Project 479: A Trigger Spray Bottle
 Lessons 967 and 968: `lessons/trigger-sprayer-parts.html` and `lessons/trigger-sprayer-pump-cycle.html`. Original 700x473 figures, 560x330 cards, dedicated 350x237 phone figures, and HTML key cards below each figure. The lessons describe one representative hand-trigger pump with a combined inlet/discharge check unit and note that layouts vary. Research and citations: `/workspace/_research/blender-479/sources.md`.
+
+
+## Project 480: A Tandem Windshield Wiper Mechanism
+Lessons 969 and 970: `lessons/tandem-wiper-linkage.html` and `lessons/wiper-linkage-sweep.html`. Two original Blender 4.5.18 LTS Cycles figures at 700x473, two 560x330 homepage cards, dedicated 350x237 phone compositions, and HTML key cards below the figures. The lessons scope one tandem pushrod transmission and note that other wiper layouts differ. Research and citations: `/workspace/_research/blender-480/sources.md`.
