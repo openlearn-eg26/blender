@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 449 projects, 1,033 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 460 projects, 1,055 lesson pages.
 
 ## How a project ships
 
@@ -3523,3 +3523,15 @@ Novelty audit: current public main `c324cfb` had 458 projects and 1,051 lesson p
 Sources: <a href="https://ucscphysicsdemo.sites.ucsc.edu/atwood-machine/" rel="noopener noreferrer">UCSC Physics Demonstration Room</a>; <a href="https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/12.33.html" rel="noopener noreferrer">UC Santa Barbara lecture demonstration</a>; <a href="https://lecdem.physics.umd.edu/c/c4/786-c4-21.html" rel="noopener noreferrer">University of Maryland demonstration catalog</a>; <a href="https://learning.physics.iastate.edu/atwoods-machine" rel="noopener noreferrer">Iowa State University demonstration</a>; <a href="https://physicslabs.colorado.edu/demos/mechanics/newtons-second-law/force-mass-and-acceleration/simple-atwood-machine/" rel="noopener noreferrer">University of Colorado Boulder demonstration</a>; <a href="https://physics.bu.edu/~duffy/semester1/c5_atwood.html" rel="noopener noreferrer">Boston University physics teaching page</a>; <a href="https://openstax.org/books/university-physics-volume-1/pages/6-problems" rel="noopener noreferrer">OpenStax University Physics</a>; <a href="https://www.physicsclassroom.com/video-tutorial/newtons-laws/atwood-machines" rel="noopener noreferrer">The Physics Classroom</a>; <a href="https://scienceres-edcp-educ.sites.olt.ubc.ca/files/2015/01/sec_phys_dynamics_forces_atwood.pdf" rel="noopener noreferrer">UBC Science and Mathematics Education Research Group</a>.
 
 Upload: two English lesson pages, four original image assets, lesson navigation, homepage project card and counter updates, one ItemList entry, two sitemap URLs, and this roadmap entry.
+
+## Project 460: A Pinhole Camera (2026-12-27)
+
+Lessons 929 and 930: `lessons/pinhole-camera-parts.html` and `lessons/pinhole-image-inversion.html`. Four original Blender 4.5.18 LTS Cycles illustrations: two 700x473 lesson renders and two 560x330 homepage cards. Lesson 929 identifies a dark enclosure, small aperture and screen. Lesson 930 traces top-to-bottom and bottom-to-top rays crossing at the aperture.
+
+Scope: explain a simple lensless projection and the geometric reason for inversion. The larger-aperture brightness/blur tradeoff is qualitative and limited to the cited demonstrations; no universal optimum is claimed. The figures are schematic and not to scale. No construction or solar-viewing instructions are included.
+
+Novelty audit: public main `c826afb` had 459 projects and 1,053 lesson pages. Searches across project titles, the lesson corpus, homepage, sitemap and roadmap found no pinhole-camera or camera-obscura topic. Existing lens, periscope, telescope, kaleidoscope and camera-related lessons teach different mechanisms or operations.
+
+Sources: <a href="https://physicslabs.colorado.edu/demos/optics/geometrical-optics/pinhole/introducing-a-pinhole/" rel="noopener noreferrer">University of Colorado Boulder, Introducing a Pinhole</a>; <a href="https://physicslabs.colorado.edu/demos/optics/geometrical-optics/pinhole/digital-pinhole-camera/" rel="noopener noreferrer">University of Colorado Boulder, Digital Pinhole Camera</a>; <a href="https://science.anu.edu.au/engagement/science-lab-experiments-home-school/make-pinhole-camera" rel="noopener noreferrer">Australian National University, Pinhole Camera activity</a>; <a href="https://www.exploratorium.edu/snacks/poking-fun-at-light-rays" rel="noopener noreferrer">Exploratorium Teacher Institute, Poking Fun at Light Rays</a>; <a href="https://www.exploratorium.edu/bob-miller/light-walk/make-a-pinhole-viewer" rel="noopener noreferrer">Exploratorium, Making a Pinhole Viewer</a>; <a href="https://spark.iop.org/ray-diagram-pinhole-camera" rel="noopener noreferrer">Institute of Physics Spark, A Ray Diagram for a Pinhole Camera</a>; <a href="https://www.nsta.org/lesson-plan/why-image-upside-down" rel="noopener noreferrer">National Science Teaching Association, Why Is the Image Upside Down?</a>; <a href="https://open.oregonstate.education/physicsforteachers/chapter/using-powerful-ideas-to-develop-an-explanation-for-intriguing-phenomena/" rel="noopener noreferrer">Oregon State University, Exploring Physical Phenomena</a>; <a href="https://micro.magnet.fsu.edu/optics/activities/students/cameraphoto.html" rel="noopener noreferrer">Florida State University, Cameras and Photography</a>.
+
+Upload: two English lesson pages, four original image assets, homepage project card and counters, one ItemList entry, two sitemap URLs, and this roadmap entry.
