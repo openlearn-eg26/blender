@@ -3749,3 +3749,8 @@ Lessons 967 and 968: `lessons/trigger-sprayer-parts.html` and `lessons/trigger-s
 
 ## Project 480: A Tandem Windshield Wiper Mechanism
 Lessons 969 and 970: `lessons/tandem-wiper-linkage.html` and `lessons/wiper-linkage-sweep.html`. Two original Blender 4.5.18 LTS Cycles figures at 700x473, two 560x330 homepage cards, dedicated 350x237 phone compositions, and HTML key cards below the figures. The lessons scope one tandem pushrod transmission and note that other wiper layouts differ. Research and citations: `/workspace/_research/blender-480/sources.md`.
+
+
+## Project 481: A Fixed-Angle Laboratory Centrifuge (2026-12-27)
+
+Lessons 971 and 972: `lessons/fixed-angle-centrifuge-parts.html` and `lessons/centrifuge-separation.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two 560x330 project cards, dedicated 350x237 phone compositions, and HTML figure keys below each image. The pair uses a generic fixed-angle laboratory centrifuge and explains the outward/down-wall path to a pellet with supernatant remaining above it. The artwork is schematic; it states no exact rotor angle, speed, force, capacity or sample-specific result. Research and citations: `/workspace/_research/blender-481/sources.md`.
