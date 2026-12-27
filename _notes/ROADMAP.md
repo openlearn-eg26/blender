@@ -3550,7 +3550,7 @@ Upload: two English lesson pages, four original image assets, lesson navigation,
 
 ## Project 462: A Heliostat (2026-12-27)
 
-Lessons 933 and 934: `lessons/heliostat-parts.html` and `lessons/heliostat-aiming.html`. Four original Blender 4.5.18 LTS Cycles renders: two 700x473 lesson illustrations and two 560x330 cards, plus 350x237 mobile previews. Lesson 933 identifies one mirror facet, a representative two-axis support and base, with a separate tower receiver shown as the system target. Lesson 934 shows the incoming and reflected rays, the angle-bisecting mirror normal, and the fixed receiver.
+Lessons 933 and 934: `lessons/heliostat-parts.html` and `lessons/heliostat-aiming.html`. Two original Blender 4.5.18 LTS Cycles renders (700x473 lesson illustrations), two 560x330 scene-plus-detail cards, and two 350x237 mobile previews. Lesson 933 identifies one mirror facet, a representative two-axis support and base, with a separate tower receiver shown as the system target. Lesson 934 shows the incoming and reflected rays, the angle-bisecting mirror normal, and the fixed receiver.
 
 Scope: the tower receiver is not part of a single heliostat. Two-axis tower systems are common, but axis, base, drive and control designs vary. The reflection diagram is schematic, not to scale, calibrated, or a real-time tracking trace; it is not construction guidance.
 
@@ -3558,4 +3558,4 @@ Novelty audit: at local public revision `00e7f840eb268e58386f2abdc35ef936adf823b
 
 Sources: <a href="https://www.energy.gov/cmei/systems/heliocon" rel="noopener noreferrer">U.S. Department of Energy, HelioCon</a>; <a href="https://www.energy.gov/cmei/systems/solar-collectors" rel="noopener noreferrer">U.S. Department of Energy, Solar Collectors</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8374198/" rel="noopener noreferrer">Method to determine the tracking angles of heliostats, MethodsX</a>; <a href="https://www.heliocon.org/resource_download/An_Overview_of_Heliostats_and_Concentrating_Solar_Power_Tower_Plants.pdf" rel="noopener noreferrer">National Renewable Energy Laboratory, An Overview of Heliostats and Concentrating Solar Power Tower Plants</a>; <a href="https://elib.dlr.de/136762/1/1-s2.0-S0038092X20306447-main%5B1%5D.pdf" rel="noopener noreferrer">Review of heliostat calibration and tracking control methods</a>; <a href="https://www.osti.gov/servlets/purl/3387198" rel="noopener noreferrer">A Critical Review of Heliostat Design for Concentrating Solar Thermal Technologies</a>.
 
-Upload: two English lesson pages, four original image assets plus two mobile previews, lesson navigation, homepage project card and counters, one ItemList entry, two sitemap URLs, and this roadmap entry.
+Upload: two English lesson pages, two original lesson renders, two scene-plus-detail cards and two mobile previews, lesson navigation, homepage project card and counters, one ItemList entry, two sitemap URLs, and this roadmap entry.
