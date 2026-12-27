@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 483 projects, 1,101 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 484 projects, 1,103 lesson pages.
 
 ## How a project ships
 
@@ -3764,3 +3764,8 @@ Lessons 973 and 974: `lessons/desktop-tape-dispenser-parts.html` and `lessons/de
 ## Project 483: A Hand-Crank Burr Coffee Grinder (2026-12-27)
 
 Lessons 975 and 976: `lessons/hand-crank-burr-grinder-parts.html` and `lessons/hand-crank-burr-grinder-motion.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two 560x330 cards, dedicated 350x237 phone compositions, and HTML figure keys below each image. The pair shows one generic manual conical-burr layout and a qualitative path from hopper through burrs to grounds cup; it claims no dimensions, brand design, universal layout, measured grind or brew result. Research: `/workspace/_research/blender-483/sources.md`.
+
+
+## Project 484: A Vehicle-Sensitive Seat-Belt Retractor (2026-12-27)
+
+Lessons 977 and 978: `lessons/seat-belt-retractor-parts.html` and `lessons/vehicle-sensitive-retractor-locking.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two dedicated 350x237 phone compositions, two 560x330 cards, and HTML figure keys below each figure. The pair explains one documented vehicle-sensitive inertia-reel design, without claiming all retractors share its sensor geometry or providing installation, testing or repair instructions. Research: `/workspace/_research/blender-484/sources.md`.
