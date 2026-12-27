@@ -2,7 +2,7 @@
 
 Learn Blender from Scratch: https://openlearn-eg26.github.io/blender/
 
-What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 460 projects, 1,055 lesson pages.
+What each project taught, in ship order. Generated from the site index and kept in the repository so a lost working copy can be rebuilt from it. 461 projects, 1,057 lesson pages.
 
 ## How a project ships
 
@@ -3535,3 +3535,15 @@ Novelty audit: public main `c826afb` had 459 projects and 1,053 lesson pages. Se
 Sources: <a href="https://physicslabs.colorado.edu/demos/optics/geometrical-optics/pinhole/introducing-a-pinhole/" rel="noopener noreferrer">University of Colorado Boulder, Introducing a Pinhole</a>; <a href="https://physicslabs.colorado.edu/demos/optics/geometrical-optics/pinhole/digital-pinhole-camera/" rel="noopener noreferrer">University of Colorado Boulder, Digital Pinhole Camera</a>; <a href="https://science.anu.edu.au/engagement/science-lab-experiments-home-school/make-pinhole-camera" rel="noopener noreferrer">Australian National University, Pinhole Camera activity</a>; <a href="https://www.exploratorium.edu/snacks/poking-fun-at-light-rays" rel="noopener noreferrer">Exploratorium Teacher Institute, Poking Fun at Light Rays</a>; <a href="https://www.exploratorium.edu/bob-miller/light-walk/make-a-pinhole-viewer" rel="noopener noreferrer">Exploratorium, Making a Pinhole Viewer</a>; <a href="https://spark.iop.org/ray-diagram-pinhole-camera" rel="noopener noreferrer">Institute of Physics Spark, A Ray Diagram for a Pinhole Camera</a>; <a href="https://www.nsta.org/lesson-plan/why-image-upside-down" rel="noopener noreferrer">National Science Teaching Association, Why Is the Image Upside Down?</a>; <a href="https://open.oregonstate.education/physicsforteachers/chapter/using-powerful-ideas-to-develop-an-explanation-for-intriguing-phenomena/" rel="noopener noreferrer">Oregon State University, Exploring Physical Phenomena</a>; <a href="https://micro.magnet.fsu.edu/optics/activities/students/cameraphoto.html" rel="noopener noreferrer">Florida State University, Cameras and Photography</a>.
 
 Upload: two English lesson pages, four original image assets, homepage project card and counters, one ItemList entry, two sitemap URLs, and this roadmap entry.
+
+## Project 461: A horizontal sundial (2026-12-27)
+
+Lessons 931 and 932: `lessons/horizontal-sundial-parts.html` and `lessons/horizontal-sundial-solar-time.html`. Four original Blender 4.5.18 LTS Cycles illustrations: two 700x473 lesson renders and two 560x330 homepage cards. Lesson 931 identifies the level dial plate, polar gnomon and hour lines. Lesson 932 shows how the gnomon shadow marks apparent solar time and why horizontal hour lines are not equally spaced.
+
+Scope: a Northern Hemisphere horizontal sundial illustrated at 30 degrees north. NIST Circular 402 gives the line-angle relation `tan(A) = tan(a) sin(L)`, where A is the hour-line angle from noon, a is the solar hour angle, and L is latitude. At 30 degrees north, the 9 and 3 lines are 26.6 degrees from the noon line, while the 10 and 2 lines are 16.1 degrees away. A sundial reads apparent solar time, which can differ from civil clock time because of the Equation of Time and longitude relative to a time-zone reference meridian.
+
+Novelty audit: public main `190f0f0` had 460 projects and 1,055 lesson pages. Searches across the index, sitemap, roadmap and lesson HTML found no sundial, gnomon, solar-time or horizontal-hour-line lesson. The nearby astrolabe, Fresnel lens, kaleidoscope, pinhole camera and other instrument lessons teach distinct mechanisms.
+
+Sources: <a href="https://solar.physics.montana.edu/YPOP/Classroom/Lessons/Sundials/dialprint.html" rel="noopener noreferrer">Montana State University, Making a Horizontal Sundial</a>; <a href="https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular402.pdf" rel="noopener noreferrer">U.S. Bureau of Standards, Circular 402: Sundials</a>; <a href="https://www.ias.ac.in/article/fulltext/reso/016/01/0029-0037" rel="noopener noreferrer">Indian Academy of Sciences, Sundials: Ancestors of Our Clocks</a>; <a href="https://aa.usno.navy.mil/faq/eqtime" rel="noopener noreferrer">U.S. Naval Observatory, The Equation of Time</a>; <a href="https://sundialsoc.org.uk/all-about-sundials/reading-a-sundial/" rel="noopener noreferrer">British Sundial Society, Reading a Sundial</a>; <a href="https://aerospace.windward.hawaii.edu/sundial/timetelling-with-a-sundial.html" rel="noopener noreferrer">University of Hawai'i Aerospace, Timetelling with a Sundial</a>.
+
+Upload: two English lesson pages, four original image assets, lesson navigation, homepage project card and counter updates, one ItemList entry, two sitemap URLs, and this roadmap entry.
