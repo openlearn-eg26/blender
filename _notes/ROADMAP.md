@@ -3737,3 +3737,7 @@ Lessons 961 and 962: `lessons/optical-mouse-parts.html` and `lessons/optical-mou
 
 ## Project 477: A Mechanical Keyboard
 Lessons 963 and 964: `lessons/mechanical-keyboard-switch.html` and `lessons/keyboard-matrix-scanning.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two 560x330 cards, and dedicated 350x237 mobile compositions. Lesson 963 shows one representative MX-style contact switch; lesson 964 explains a common row/column scan arrangement without presenting it as universal. Research and citations: `/workspace/_research/keyboard-477/sources.md`.
+
+
+## Project 478: A USB Flash Drive
+Lessons 965 and 966: `lessons/usb-flash-drive-parts.html` and `lessons/nand-flash-bit.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two 560x330 cards, and dedicated 350x237 phone compositions. Lesson 965 shows one representative USB-A layout; lesson 966 explains one conceptual charge-storage NAND cell, with variation caveats. Research and citations: `/workspace/_research/usb-flash-478/sources.md`.
