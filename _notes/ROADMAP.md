@@ -3650,3 +3650,18 @@ AI review: not done. The project used the verified source set and does not inclu
 Visual QA: parent feedback after Project 468 acceptance called out a floating badge on a nearly clear cover. The touchscreen cover uses a subtle cool tint and a visible dark rim; badge 1 is tethered to the rim, and all other markers sit on the part they name, clear of words. Final mobile artwork uses larger labels and separate layouts.
 
 Upload: two English lessons, six artwork files (two 700x473, two 560x330, two 350x237), two homepage cards, updated visible and structured-data counts, two sitemap URLs and this roadmap entry. Research plan, source ledger, findings and visual assets are in `/workspace/_research/touchscreen-469/`.
+
+
+## Project 470: An Acoustic Stethoscope (2026-12-27)
+
+Lessons 949 and 950: `lessons/stethoscope-parts.html` and `lessons/stethoscope-sound-path.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two 560x330 project cards and dedicated 350x237 phone compositions. Lesson 949 labels the diaphragm, bell, selector stem, flexible tube, eartubes and eartips on one generic two-sided acoustic stethoscope. Lesson 950 follows a qualitative diaphragm-side path from contact vibration through the sound tube and headset to the eartips.
+
+Scope: a generic two-sided acoustic example, not a particular model or a universal design. One-sided heads, tunable diaphragms and other chestpiece arrangements exist. The process figure is conceptual; contact coupling and model design affect response. No clinical technique, body sounds, diagnostic guidance, measurements, performance ranking, disassembly or repair instructions are included.
+
+Novelty audit: regenerated catalog from accepted revision `560fcbc57b232c8b043393e357be94e19369b7f5` showed 469 homepage projects and 452 roadmap entries. Searches for stethoscope, auscultation, phonendoscope, chestpiece, earpiece and acoustic listening device found no matching project in the catalog or source tree.
+
+Sources: <a href="https://multimedia.3m.com/mws/media/2211245O/3m-littmann-anatomy-of-a-stethoscope.pdf" rel="noopener noreferrer">3M Littmann, Anatomy of a Stethoscope</a>; <a href="https://www.littmann.in/3M/en_IN/littmann-stethoscopes-in/education/how-to-choose/anatomy/" rel="noopener noreferrer">3M Littmann, Stethoscope Anatomy</a>; <a href="https://array.aami.org/doi/full/10.2345/i0899-8205-40-5-367.1" rel="noopener noreferrer">AAMI, Acoustic Stethoscopes</a>; <a href="https://publications.rwth-aachen.de/record/769342/files/769342.pdf" rel="noopener noreferrer">A Theory for Stethoscope Acoustics</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6339642/" rel="noopener noreferrer">In vitro acoustic analysis and comparison of popular stethoscopes</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7305673/" rel="noopener noreferrer">Frequency Responses of Conventional and Amplified Stethoscopes</a>; <a href="https://www.hillrom.com/content/dam/hillrom-aem/us/en/sap-documents/LIT/80029/80029250LITPDF.pdf" rel="noopener noreferrer">Welch Allyn/Hillrom, Double and Triple Head Stethoscopes</a>.
+
+AI review: not done. Claims were grounded in the listed manufacturer, technical and research sources.
+
+Upload: two English lesson pages, six artwork files (two 700x473, two 560x330, two 350x237), one homepage project with two lesson cards, updated visible and structured-data counts, two sitemap URLs and this roadmap entry. Research plan, notes, source ledger and visual assets are under `/workspace/_research/stethoscope-470/`.
