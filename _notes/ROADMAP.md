@@ -3695,3 +3695,18 @@ Sources: <a href="https://www.open.edu/openlearn/science-maths-technology/scienc
 AI review: not done. Claims were checked against university, educational, technical and radio-organization sources.
 
 Upload: two English lesson pages, six image files (two 700x473, two 560x330 and two 350x237), one homepage project section with two cards, updated visible and structured-data counters, two sitemap URLs and this roadmap entry. Research plan, source ledger, findings, Blender renderer, composition script and exports are under `/workspace/_research/crystal-radio-472/`.
+
+
+## Project 473: A Cable-Stayed Bridge (2026-12-27)
+
+Lessons 955 and 956: `lessons/cable-stayed-bridge-parts.html` and `lessons/cable-stayed-bridge-load-path.html`. Two original custom 3D-style structural illustrations at 700x473, two 560x330 homepage cards and two dedicated 350x237 phone compositions. Lesson 955 identifies the deck/girder, pylons, direct stay cables, cable-to-deck anchor regions, and piers/foundations. Lesson 956 follows a qualitative load path: downward deck load; stay tension; forces through pylons and supports; and continued deck bending/compression.
+
+Scope: one conceptual two-pylon fan-stay example, not a universal bridge geometry or a design guide. Bridge layouts, supports, stiffness and force distribution vary. No dimensions, load ratings, construction sequence, safety or design instructions, or calculated force magnitudes are included. The arrows are conceptual.
+
+Novelty audit: the refreshed local catalog through Project 472 and full current lesson corpus contained no bridge or cable-stayed-bridge project. Existing cable clip, cable gland, cable tie and cable-carrier projects are unrelated product mechanisms. The new project adds a structural bridge topic, not another cable-handling product.
+
+Sources: ETH Zürich Bridge Design Lectures; American Institute of Steel Construction; Johns Hopkins University; University of Warwick engineering material; Florida Department of Transportation Bridge Mechanics; University of Manchester structural concepts; Instituto Superior Técnico, University of Lisbon; Bridge Engineering Handbook excerpt. Exact URLs and source limits are listed in `/workspace/_research/cable-stayed-bridge-473/sources.md`.
+
+AI review: not done. Claims were cross-checked against fetched university, government and professional engineering sources. A source claim about current span ranges was excluded as date- and context-dependent.
+
+Upload: two English lesson pages, six original image files (two 700x473, two 560x330, two 350x237), a homepage section with both cards, updated visible and structured-data counts, sitemap URLs and this roadmap entry. Research materials and art-generation source are under `/workspace/_research/cable-stayed-bridge-473/`.
