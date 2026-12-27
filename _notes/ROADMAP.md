@@ -3725,3 +3725,7 @@ Sources: U.S. DOE Energy Saver; PNNL Building America Solution Center; ENERGY ST
 AI review: not done. Per parent instruction, Gemini is off limits; no AI-consultation action was available. The actual Blender renders and screenshots will be inspected directly.
 
 Assets: two English lesson pages, six original JPEGs (two 700x473, two 560x330, two 350x237), a homepage section with two cards, visible and structured-data counters, sitemap URLs and this roadmap entry. Source and render scripts are under `/workspace/_research/split-ac-474/`.
+
+
+## Project 475: A Fused-Filament 3D Printer Hot End
+Lessons 959 and 960: `lessons/fdm-printer-hotend-parts.html` and `lessons/filament-extrusion-process.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two 560x330 homepage cards, and dedicated 350x237 phone layouts. Lesson 959 labels a representative heatsink, heatbreak, heater block, heater cartridge, temperature sensor, and nozzle. Lesson 960 follows a direct-drive example from the feed mechanism through the heated zone and nozzle to a deposited bead. The HTML key cards follow each figure; a single matching HTML caption is shared by desktop and phone.
