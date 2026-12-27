@@ -3769,3 +3769,8 @@ Lessons 975 and 976: `lessons/hand-crank-burr-grinder-parts.html` and `lessons/h
 ## Project 484: A Vehicle-Sensitive Seat-Belt Retractor (2026-12-27)
 
 Lessons 977 and 978: `lessons/seat-belt-retractor-parts.html` and `lessons/vehicle-sensitive-retractor-locking.html`. Two original Blender 4.5.18 LTS Cycles illustrations at 700x473, two dedicated 350x237 phone compositions, two 560x330 cards, and HTML figure keys below each figure. The pair explains one documented vehicle-sensitive inertia-reel design, without claiming all retractors share its sensor geometry or providing installation, testing or repair instructions. Research: `/workspace/_research/blender-484/sources.md`.
+
+
+## Project 485: A Watt-Type Flyball Governor (2026-12-28)
+
+Lessons 979 and 980: `lessons/flyball-governor-parts.html` and `lessons/flyball-governor-speed-response.html`. Two original Blender illustrations at 700x473, two dedicated 350x237 phone compositions, two 560x330 cards, and matching HTML figure keys below each figure. The lessons explain one simplified Watt-type arrangement and its qualitative speed feedback loop. They do not assert exact dimensions, speed, response time, invention year, or perfect regulation. Research: `/workspace/_research/blender-485/sources.md`.
