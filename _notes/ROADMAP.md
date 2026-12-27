@@ -3699,7 +3699,7 @@ Upload: two English lesson pages, six image files (two 700x473, two 560x330 and 
 
 ## Project 473: A Cable-Stayed Bridge (2026-12-27)
 
-Lessons 955 and 956: `lessons/cable-stayed-bridge-parts.html` and `lessons/cable-stayed-bridge-load-path.html`. Two original custom 3D-style structural illustrations at 700x473, two 560x330 homepage cards and two dedicated 350x237 phone compositions. Lesson 955 identifies the deck/girder, pylons, direct stay cables, cable-to-deck anchor regions, and piers/foundations. Lesson 956 follows a qualitative load path: downward deck load; stay tension; forces through pylons and supports; and continued deck bending/compression.
+Lessons 955 and 956: `lessons/cable-stayed-bridge-parts.html` and `lessons/cable-stayed-bridge-load-path.html`. Two original Blender 4.5.18 LTS Cycles structural renders at 700x473, two 560x330 homepage cards and two dedicated 350x237 phone compositions. Python/PIL composes their labels, cards and phone-specific layouts. Lesson 955 identifies the deck/girder, pylons, direct stay cables, cable-to-deck anchor regions, and piers/foundations. Lesson 956 follows a qualitative load path: downward deck load; stay tension; forces through pylons and supports; and continued deck bending/compression.
 
 Scope: one conceptual two-pylon fan-stay example, not a universal bridge geometry or a design guide. Bridge layouts, supports, stiffness and force distribution vary. No dimensions, load ratings, construction sequence, safety or design instructions, or calculated force magnitudes are included. The arrows are conceptual.
 
