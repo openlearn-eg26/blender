@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How a Touchscreen Locates a Finger | Blender 4.5 | Learn Blender from Scratch</title>
+<meta name="description" content="Follow how a finger changes one mutual-capacitance sensor response and how changed X/Y nodes help a controller locate a touch.">
+<link rel="canonical" href="https://openlearn-eg26.github.io/blender/lessons/touchscreen-mutual-capacitance.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="How a Touchscreen Locates a Finger | Learn Blender from Scratch">
+<meta property="og:description" content="Three panels show baseline Tx/Rx coupling, a finger changing the field and a controller locating changed grid nodes.">
+<meta property="og:url" content="https://openlearn-eg26.github.io/blender/lessons/touchscreen-mutual-capacitance.html">
+<meta property="og:image" content="https://openlearn-eg26.github.io/blender/img/l948-touchscreen-touch-sensing.jpg?v=469-touchscreen-v1">
+<meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="../style.css?v=22">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"How a Touchscreen Locates a Finger","description":"Follow how a finger changes one mutual-capacitance sensor response and how changed X/Y nodes help a controller locate a touch.","inLanguage":"en","educationalLevel":"Beginner","learningResourceType":"Lesson","url":"https://openlearn-eg26.github.io/blender/lessons/touchscreen-mutual-capacitance.html","isAccessibleForFree":true,"provider":{"@type":"Organization","name":"Learn Blender from Scratch","url":"https://openlearn-eg26.github.io/blender/"},"isPartOf":{"@type":"WebSite","name":"Learn Blender from Scratch","url":"https://openlearn-eg26.github.io/blender/"},"headline":"How a Touchscreen Locates a Finger"}</script>
+</head>
+<body>
+<header><div class="w"><p class="logo">Learn Blender from Scratch</p><nav><a href="../index.html">Home</a><a href="../shortcuts.html">Shortcuts</a><a href="../glossary.html">Glossary</a><a href="../troubleshooting.html">Troubleshooting</a><a href="../practice.html">Practice</a><a href="../about.html">About</a></nav></div></header>
+<main><div class="w">
+<p class="prog">Project 469, lesson 948</p>
+<h1>How a Touchscreen Locates a Finger</h1>
+<picture style="display:block"><source media="(max-width: 480px)" srcset="../img/l948-touchscreen-touch-sensing-mobile.jpg?v=469-touchscreen-v1"><img src="../img/l948-touchscreen-touch-sensing.jpg?v=469-touchscreen-v1" alt="Three numbered panels show Tx and Rx electrode rows crossing, a fingertip near the cover glass disturbing the field and a selected sensor node connected to a touch-controller chip." width="700" height="473" style="display:block;width:100%;height:auto"></picture>
+<p>At a mutual-capacitance sensor node, transmit (Tx) and receive (Rx) electrodes couple through an electric field. The controller measures the node response before touch. The picture shows that baseline coupling as a simple field cue. Sources: <a href="https://onlinedocs.microchip.com/oxy/GUID-A8A0085D-58D1-4E41-A07D-B93BFDE11AFE-en-US-4/GUID-F186B556-F266-4585-830D-1CCE04045D0E.html" rel="noopener noreferrer">Microchip, Mutual Capacitance Measurement</a>; <a href="https://www.infineon.com/assets/row/public/documents/30/59/infineon-a-differentiated-hmi-solution-using-capacitive-touch-sensing-technology-whitepaper-en.pdf" rel="noopener noreferrer">Infineon, A Differentiated HMI Solution using Capacitive Touch Sensing</a>.</p>
+<p>When a finger nears the cover lens, it disturbs the field between the electrodes. In the measurement examples shown here, less charge reaches the Rx electrode, so the apparent mutual-capacitance response changes. A two-dimensional sensor has X/Y locations; comparing changed nodes helps the controller estimate where the touch occurred. Sources: <a href="https://onlinedocs.microchip.com/oxy/GUID-A8A0085D-58D1-4E41-A07D-B93BFDE11AFE-en-US-4/GUID-F186B556-F266-4585-830D-1CCE04045D0E.html" rel="noopener noreferrer">Microchip, Mutual Capacitance Measurement</a>; <a href="https://www.microchip.com/content/dam/mchp/documents/HMID/ApplicationNotes/ApplicationNotes/QTAN0080%20maXTouch%20Sensor%20Design%20Guide.pdf" rel="noopener noreferrer">Microchip, maXTouch Sensor Design Guide</a>; <a href="https://www.infineon.com/assets/row/public/documents/30/59/infineon-a-differentiated-hmi-solution-using-capacitive-touch-sensing-technology-whitepaper-en.pdf" rel="noopener noreferrer">Infineon, A Differentiated HMI Solution using Capacitive Touch Sensing</a>.</p>
+<p>This is a qualitative mutual-capacitance example. Electrode patterns, signal processing and panel construction vary; projected-capacitive is not the only touchscreen technology. Sources: <a href="https://cad3e.eecs.umich.edu/techbriefs/tb18.pdf" rel="noopener noreferrer">University of Michigan, Touchscreens Tech Brief</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8309784/" rel="noopener noreferrer">Review of Capacitive Touchscreen Technologies</a>.</p>
+<p>Original Blender 4.5.18 LTS Cycles process illustration. Field lines and the controller response are conceptual, not an electrical circuit or measured signal.</p>
+<div class="nav"><a href="capacitive-touchscreen-parts.html">← Previous lesson</a><a href="../index.html#project-469">Back to Project 469 →</a></div>
+</div></main>
+<footer><div class="w">Lessons written from scratch for beginners. Blender is free, open-source software from <a href="https://www.blender.org/">blender.org</a>, and this site is not affiliated with the Blender Foundation. Steps and screenshots are from Blender 4.5 LTS with default settings. Visits are counted anonymously, without cookies.</div></footer><script src="https://openlearn-eg26.github.io/blender/counter.js" defer></script>
+</body>
+</html>
