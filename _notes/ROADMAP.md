@@ -3793,3 +3793,8 @@ Lessons 985 and 986: `lessons/two-note-door-chime-parts.html` and `lessons/two-n
 ## Project 489: A Hydraulic Bottle Jack (2026-12-28)
 
 Lessons 987 and 988: `lessons/hydraulic-bottle-jack-parts.html` and `lessons/hydraulic-bottle-jack-cycle.html`. The pair uses six original vector JPEGs: two figures at 700x473, dedicated 350x237 phone layouts, and two 560x330 cards; each lesson has an HTML figure key. The revised diagrams show one simplified hand-pumped, single-acting jack and a qualitative intake, delivery and release sequence. The 987 pump-piston disc/rod detail and badge placement, and 988 release-valve/riser badge and open return path, were revised and visually checked at all three sizes. The lesson text makes no rated capacity, exact dimensions, pressure, performance or universal-layout claims and is not an operating guide. Research and citations: `/workspace/_research/blender-489/sources.md`. AI review was unavailable; source-backed research and direct visual inspection were used.
+
+
+## Project 490: A Traditional Canal Lock (2026-12-28)
+
+Lessons 989 and 990: `lessons/traditional-canal-lock-parts.html` and `lessons/traditional-canal-lock-raises-boat.html`. Six original vector JPEG exports: two figures at 700x473, dedicated 350x237 phone compositions and two 560x330 cards; each lesson has a matching HTML figure key. The pair shows one simplified traditional gate-paddle lock, noting that other locks may use wall culverts and separate valves. Research and citations: `/workspace/_research/blender-490/sources.md`. AI review was unavailable; source-backed research and direct visual inspection were used.
