@@ -3774,3 +3774,7 @@ Lessons 977 and 978: `lessons/seat-belt-retractor-parts.html` and `lessons/vehic
 ## Project 485: A Watt-Type Flyball Governor (2026-12-28)
 
 Lessons 979 and 980: `lessons/flyball-governor-parts.html` and `lessons/flyball-governor-speed-response.html`. Two original Blender illustrations at 700x473, two dedicated 350x237 phone compositions, two 560x330 cards, and matching HTML figure keys below each figure. The lessons explain one simplified Watt-type arrangement and its qualitative speed feedback loop. They do not assert exact dimensions, speed, response time, invention year, or perfect regulation. Research: `/workspace/_research/blender-485/sources.md`.
+
+## Project 486: A Classroom Diffraction-Grating Spectrometer (2026-12-28)
+
+Lessons 981 and 982: `lessons/diffraction-grating-spectrometer-parts.html` and `lessons/grating-wavelength-dispersion.html`. Two original Blender figures at 700x473, dedicated 350x237 phone layouts, two 560x330 cards, and HTML figure keys below the figures. The lessons explain one simplified grating-based classroom layout and qualitative wavelength separation. They do not claim calibration, measured wavelengths, resolution, or chemical identification; spectrometer layouts vary and some use prisms. Research: `/workspace/_research/blender-486/sources.md`.
