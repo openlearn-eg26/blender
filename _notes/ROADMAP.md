@@ -3798,3 +3798,8 @@ Lessons 987 and 988: `lessons/hydraulic-bottle-jack-parts.html` and `lessons/hyd
 ## Project 490: A Traditional Canal Lock (2026-12-28)
 
 Lessons 989 and 990: `lessons/traditional-canal-lock-parts.html` and `lessons/traditional-canal-lock-raises-boat.html`. Six original vector JPEG exports: two figures at 700x473, dedicated 350x237 phone compositions and two 560x330 cards; each lesson has a matching HTML figure key. The pair shows one simplified traditional gate-paddle lock, noting that other locks may use wall culverts and separate valves. Research and citations: `/workspace/_research/blender-490/sources.md`. AI review was unavailable; source-backed research and direct visual inspection were used.
+
+
+## Project 491: A Cartesian Diver (2026-12-28)
+
+Lessons 991 and 992: `lessons/cartesian-diver-parts.html` and `lessons/cartesian-diver-motion.html`. Six original vector JPEG exports: two figures at 700x473, dedicated 350x237 phone compositions and two 560x330 cards; each lesson has a matching HTML figure key. The pair explains one open-bottom dropper-style diver and notes that other diver constructions differ. Research and citations: `/workspace/_research/blender-491/sources.md`. AI review was unavailable; source-backed research and direct visual inspection were used.
