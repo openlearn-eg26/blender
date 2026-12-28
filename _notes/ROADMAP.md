@@ -3803,3 +3803,8 @@ Lessons 989 and 990: `lessons/traditional-canal-lock-parts.html` and `lessons/tr
 ## Project 491: A Cartesian Diver (2026-12-28)
 
 Lessons 991 and 992: `lessons/cartesian-diver-parts.html` and `lessons/cartesian-diver-motion.html`. Six original vector JPEG exports: two figures at 700x473, dedicated 350x237 phone compositions and two 560x330 cards; each lesson has a matching HTML figure key. The pair explains one open-bottom dropper-style diver and notes that other diver constructions differ. Research and citations: `/workspace/_research/blender-491/sources.md`. AI review was unavailable; source-backed research and direct visual inspection were used.
+
+
+## Project 492: A Float-Type Tide Gauge (2026-12-28)
+
+Lessons 993 and 994: `lessons/float-type-tide-gauge-parts.html` and `lessons/float-type-tide-gauge-recording.html`. Six original vector JPEG exports: two figures at 700x473, dedicated 350x237 phone compositions and two 560x330 cards; each lesson has a matching figure key. The pair explains one older float-operated mechanical tide gauge and distinguishes it from newer sensor types. Sources: `/workspace/_research/blender-492/sources.md`. AI review was unavailable; source-backed research and direct visual inspection were used.
