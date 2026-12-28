@@ -3778,3 +3778,8 @@ Lessons 979 and 980: `lessons/flyball-governor-parts.html` and `lessons/flyball-
 ## Project 486: A Classroom Diffraction-Grating Spectrometer (2026-12-28)
 
 Lessons 981 and 982: `lessons/diffraction-grating-spectrometer-parts.html` and `lessons/grating-wavelength-dispersion.html`. Two original Blender figures at 700x473, dedicated 350x237 phone layouts, two 560x330 cards, and HTML figure keys below the figures. The lessons explain one simplified grating-based classroom layout and qualitative wavelength separation. They do not claim calibration, measured wavelengths, resolution, or chemical identification; spectrometer layouts vary and some use prisms. Research: `/workspace/_research/blender-486/sources.md`.
+
+
+## Project 487: An Overshot Waterwheel (2026-12-28)
+
+Lessons 983 and 984: `lessons/overshot-waterwheel-parts.html` and `lessons/overshot-waterwheel-motion.html`. The set uses two original vector diagrams at 700x473, dedicated 350x237 phone compositions, two 560x330 cards, and matching HTML figure keys. It shows one generic overshot arrangement and a qualitative bucket-to-axle motion sequence; other waterwheel and mill layouts vary. It makes no measured flow, power, efficiency, dimension or universal-layout claim. Research: `/workspace/_research/blender-487/sources.md`.
