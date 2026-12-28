@@ -3788,3 +3788,8 @@ Lessons 983 and 984: `lessons/overshot-waterwheel-parts.html` and `lessons/overs
 ## Project 488: A Wired Two-Note Door Chime (2026-12-28)
 
 Lessons 985 and 986: `lessons/two-note-door-chime-parts.html` and `lessons/two-note-door-chime-motion.html`. The set uses two original vector diagrams at 700x473, dedicated 350x237 phone compositions, two 560x330 cards and matching HTML figure keys. It explains one representative spring-return solenoid-plunger mechanism and notes that doorbell designs vary; it gives no wiring, installation, voltage-rating, measured sound or universal-mechanism claims. Source ledger: `/workspace/_research/blender-488/sources.md`. AI review was unavailable for this project and was not performed.
+
+
+## Project 489: A Hydraulic Bottle Jack (2026-12-28)
+
+Lessons 987 and 988: `lessons/hydraulic-bottle-jack-parts.html` and `lessons/hydraulic-bottle-jack-cycle.html`. The pair uses six original vector JPEGs: two figures at 700x473, dedicated 350x237 phone layouts, and two 560x330 cards; each lesson has an HTML figure key. The revised diagrams show one simplified hand-pumped, single-acting jack and a qualitative intake, delivery and release sequence. The 987 pump-piston disc/rod detail and badge placement, and 988 release-valve/riser badge and open return path, were revised and visually checked at all three sizes. The lesson text makes no rated capacity, exact dimensions, pressure, performance or universal-layout claims and is not an operating guide. Research and citations: `/workspace/_research/blender-489/sources.md`. AI review was unavailable; source-backed research and direct visual inspection were used.
