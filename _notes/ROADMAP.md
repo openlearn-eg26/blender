@@ -3783,3 +3783,8 @@ Lessons 981 and 982: `lessons/diffraction-grating-spectrometer-parts.html` and `
 ## Project 487: An Overshot Waterwheel (2026-12-28)
 
 Lessons 983 and 984: `lessons/overshot-waterwheel-parts.html` and `lessons/overshot-waterwheel-motion.html`. The set uses two original vector diagrams at 700x473, dedicated 350x237 phone compositions, two 560x330 cards, and matching HTML figure keys. It shows one generic overshot arrangement and a qualitative bucket-to-axle motion sequence; other waterwheel and mill layouts vary. It makes no measured flow, power, efficiency, dimension or universal-layout claim. Research: `/workspace/_research/blender-487/sources.md`.
+
+
+## Project 488: A Wired Two-Note Door Chime (2026-12-28)
+
+Lessons 985 and 986: `lessons/two-note-door-chime-parts.html` and `lessons/two-note-door-chime-motion.html`. The set uses two original vector diagrams at 700x473, dedicated 350x237 phone compositions, two 560x330 cards and matching HTML figure keys. It explains one representative spring-return solenoid-plunger mechanism and notes that doorbell designs vary; it gives no wiring, installation, voltage-rating, measured sound or universal-mechanism claims. Source ledger: `/workspace/_research/blender-488/sources.md`. AI review was unavailable for this project and was not performed.
