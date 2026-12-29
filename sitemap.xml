@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://openlearn-eg26.github.io/blender/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://openlearn-eg26.github.io/blender/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://openlearn-eg26.github.io/blender/about.html</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://openlearn-eg26.github.io/blender/faq.html</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://openlearn-eg26.github.io/blender/glossary.html</loc><lastmod>2026-12-05</lastmod></url>
@@ -905,4 +905,6 @@
 <url><loc>https://openlearn-eg26.github.io/blender/lessons/foot-pedal-bin-linkage.html</loc><lastmod>2026-12-29</lastmod></url><url><loc>https://openlearn-eg26.github.io/blender/lessons/how-foot-pedal-opens-bin-lid.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://openlearn-eg26.github.io/blender/lessons/toaster-carriage-parts.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://openlearn-eg26.github.io/blender/lessons/how-toaster-thermostat-releases-carriage.html</loc><lastmod>2026-12-29</lastmod></url>
-<url><loc>https://openlearn-eg26.github.io/blender/lessons/centrifugal-bucket-elevator-parts.html</loc><lastmod>2026-12-29</lastmod></url><url><loc>https://openlearn-eg26.github.io/blender/lessons/centrifugal-bucket-elevator-flow.html</loc><lastmod>2026-12-29</lastmod></url><url><loc>https://openlearn-eg26.github.io/blender/lessons/three-position-semaphore-parts.html</loc><lastmod>2026-12-29</lastmod></url><url><loc>https://openlearn-eg26.github.io/blender/lessons/three-position-semaphore-linkage.html</loc><lastmod>2026-12-29</lastmod></url><url><loc>https://openlearn-eg26.github.io/blender/lessons/handloom-flying-shuttle-parts.html</loc><lastmod>2026-12-29</lastmod></url><url><loc>https://openlearn-eg26.github.io/blender/lessons/flying-shuttle-crosses-shed.html</loc><lastmod>2026-12-29</lastmod></url></urlset>
+<url><loc>https://openlearn-eg26.github.io/blender/lessons/centrifugal-bucket-elevator-parts.html</loc><lastmod>2026-12-29</lastmod></url><url><loc>https://openlearn-eg26.github.io/blender/lessons/centrifugal-bucket-elevator-flow.html</loc><lastmod>2026-12-29</lastmod></url><url><loc>https://openlearn-eg26.github.io/blender/lessons/three-position-semaphore-parts.html</loc><lastmod>2026-12-29</lastmod></url><url><loc>https://openlearn-eg26.github.io/blender/lessons/three-position-semaphore-linkage.html</loc><lastmod>2026-12-29</lastmod></url><url><loc>https://openlearn-eg26.github.io/blender/lessons/handloom-flying-shuttle-parts.html</loc><lastmod>2026-12-29</lastmod></url><url><loc>https://openlearn-eg26.github.io/blender/lessons/flying-shuttle-crosses-shed.html</loc><lastmod>2026-12-29</lastmod></url><url><loc>https://openlearn-eg26.github.io/blender/lessons/watt-parallel-motion-parts.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://openlearn-eg26.github.io/blender/lessons/watt-parallel-motion-path.html</loc><lastmod>2026-12-29</lastmod></url>
+</urlset>
