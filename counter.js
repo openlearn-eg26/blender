@@ -1,3 +1,19 @@
+/* Optional site feedback widget, loaded on every Blender page. */
+(function(){
+  try {
+    if (location.hostname !== 'openlearn-eg26.github.io') return;
+    var base = '/blender/';
+    var css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = base + 'site-feedback.css?v=20270102-1';
+    document.head.appendChild(css);
+    var script = document.createElement('script');
+    script.type = 'module';
+    script.src = base + 'site-feedback.js?v=20270102-1';
+    document.head.appendChild(script);
+  } catch (_) {}
+})();
+
 /* Anonymous visit counter. No cookies, no personal data stored by this site. */
 (function(){try{
 if(navigator.doNotTrack==='1'||location.hostname!=='openlearn-eg26.github.io')return;
